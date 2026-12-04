@@ -5,6 +5,7 @@ export const XP = {
   falsch: 2, // Dranbleiben zählt auch!
   sessionFertig: 30,
   testBestanden: 50,
+  bonus: 15, // Filmszene
 }
 
 /** Level n braucht insgesamt 50·n·(n−1) XP: L2 = 100, L3 = 300, L4 = 600 … */

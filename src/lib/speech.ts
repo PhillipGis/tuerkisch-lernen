@@ -4,22 +4,58 @@ let stimmen: SpeechSynthesisVoice[] = []
 const beobachter = new Set<() => void>()
 
 function ladeStimmen() {
-  if (!('speechSynthesis' in window)) return
+  if (!ttsVerfuegbar()) return
   stimmen = window.speechSynthesis.getVoices()
   beobachter.forEach((f) => f())
 }
 
-if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-  ladeStimmen()
-  window.speechSynthesis.addEventListener?.('voiceschanged', ladeStimmen)
+export function ttsVerfuegbar(): boolean {
+  return typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined'
 }
 
-export function ttsVerfuegbar(): boolean {
-  return typeof window !== 'undefined' && 'speechSynthesis' in window
+/** Diagnosewerte für den Ton-Check in den Einstellungen */
+export const diagnose = {
+  gestartet: 0,
+  beendet: 0,
+  fehler: 0,
+  letzterFehler: '',
+  entsperrt: false,
+  ersatzStimme: false,
+}
+
+// iPhone/Safari spielt Sprache erst ab, nachdem einmal innerhalb einer Berührung gesprochen wurde.
+// Deshalb beim allerersten Antippen eine stumme Äußerung "freischalten".
+function entsperren() {
+  if (diagnose.entsperrt || !ttsVerfuegbar()) return
+  diagnose.entsperrt = true
+  try {
+    const u = new SpeechSynthesisUtterance(' ')
+    u.volume = 0
+    window.speechSynthesis.speak(u)
+  } catch {
+    /* egal */
+  }
+}
+
+if (ttsVerfuegbar()) {
+  ladeStimmen()
+  const synth = window.speechSynthesis as SpeechSynthesis & { addEventListener?: SpeechSynthesis['addEventListener'] }
+  if (synth.addEventListener) synth.addEventListener('voiceschanged', ladeStimmen)
+  else (synth as SpeechSynthesis).onvoiceschanged = ladeStimmen
+  // Manche Browser liefern die Stimmen erst verzögert
+  setTimeout(ladeStimmen, 500)
+  setTimeout(ladeStimmen, 2000)
+  for (const ev of ['pointerdown', 'touchend', 'click', 'keydown']) {
+    window.addEventListener(ev, entsperren, { capture: true, once: true })
+  }
 }
 
 export function tuerkischeStimmen(): SpeechSynthesisVoice[] {
   return stimmen.filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith('tr'))
+}
+
+export function alleStimmenAnzahl(): number {
+  return stimmen.length
 }
 
 export function aufStimmenWarten(f: () => void): () => void {
@@ -27,23 +63,33 @@ export function aufStimmenWarten(f: () => void): () => void {
   return () => beobachter.delete(f)
 }
 
-let einstellungen: { tempo: number; stimme?: string } = { tempo: 0.9 }
-export function sprachEinstellungen(e: { tempo: number; stimme?: string }) {
+let einstellungen: { tempo: number; stimme?: string; ohneTon?: boolean } = { tempo: 0.9 }
+export function sprachEinstellungen(e: { tempo: number; stimme?: string; ohneTon?: boolean }) {
   einstellungen = { ...e }
 }
 
-/** Spricht türkischen Text. Gibt ein Promise zurück, das am Ende auflöst. */
-export function sprich(text: string, opts: { langsam?: boolean } = {}): Promise<void> {
+export function ohneTonModus(): boolean {
+  return !!einstellungen.ohneTon
+}
+
+// Referenz behalten: Chrome räumt die Äußerung sonst manchmal weg, bevor sie fertig ist.
+let aktuelleAeusserung: SpeechSynthesisUtterance | null = null
+
+function bereinigen(text: string): string {
+  return text.replace(/…/g, '').replace(/[–—]/g, ',').replace(/\s+/g, ' ').trim()
+}
+
+/**
+ * Spricht türkischen Text. Löst auf, wenn fertig (oder nach einer Sicherheitszeit).
+ * auto: automatisches Vorlesen – entfällt im Ohne-Ton-Modus. Antippen eines 🔊-Knopfs spielt immer.
+ */
+export function sprich(text: string, opts: { langsam?: boolean; auto?: boolean } = {}): Promise<void> {
+  if (!ttsVerfuegbar() || !text.trim()) return Promise.resolve()
+  if (opts.auto && einstellungen.ohneTon) return Promise.resolve()
+  const synth = window.speechSynthesis
+  const sauber = bereinigen(text)
+
   return new Promise((resolve) => {
-    if (!ttsVerfuegbar()) return resolve()
-    const synth = window.speechSynthesis
-    synth.cancel()
-    const u = new SpeechSynthesisUtterance(text.replace(/[–—]/g, ','))
-    u.lang = 'tr-TR'
-    const tr = tuerkischeStimmen()
-    const gewaehlt = tr.find((v) => v.voiceURI === einstellungen.stimme) ?? tr.find((v) => v.localService) ?? tr[0]
-    if (gewaehlt) u.voice = gewaehlt
-    u.rate = (opts.langsam ? 0.65 : 1) * einstellungen.tempo
     let fertig = false
     const ende = () => {
       if (!fertig) {
@@ -51,12 +97,63 @@ export function sprich(text: string, opts: { langsam?: boolean } = {}): Promise<
         resolve()
       }
     }
-    u.onend = ende
-    u.onerror = ende
-    // Sicherheitsnetz: manche Browser feuern onend nicht zuverlässig
-    setTimeout(ende, 1500 + text.length * 180)
-    synth.speak(u)
+    const los = (mitTuerkisch: boolean) => {
+      const u = new SpeechSynthesisUtterance(sauber)
+      if (mitTuerkisch) {
+        u.lang = 'tr-TR'
+        const tr = tuerkischeStimmen()
+        const gewaehlt = tr.find((v) => v.voiceURI === einstellungen.stimme) ?? tr.find((v) => v.localService) ?? tr[0]
+        if (gewaehlt) u.voice = gewaehlt
+      }
+      u.rate = (opts.langsam ? 0.65 : 1) * einstellungen.tempo
+      u.volume = 1
+      u.pitch = 1
+      u.onstart = () => {
+        diagnose.gestartet++
+      }
+      u.onend = () => {
+        diagnose.beendet++
+        ende()
+      }
+      u.onerror = (e) => {
+        const err = (e as SpeechSynthesisErrorEvent).error ?? 'unbekannt'
+        if (err === 'interrupted' || err === 'canceled') return ende()
+        diagnose.fehler++
+        diagnose.letzterFehler = err
+        // Keine türkische Stimme auf dem Gerät? Dann wenigstens mit der Standardstimme vorlesen.
+        if (mitTuerkisch && (err === 'language-unavailable' || err === 'voice-unavailable' || err === 'synthesis-unavailable')) {
+          diagnose.ersatzStimme = true
+          los(false)
+          return
+        }
+        ende()
+      }
+      aktuelleAeusserung = u
+      try {
+        // Chrome bleibt manchmal im Pause-Zustand hängen
+        synth.resume()
+        synth.speak(u)
+      } catch (err) {
+        diagnose.fehler++
+        diagnose.letzterFehler = String(err)
+        ende()
+      }
+    }
+    // Sicherheitsnetz: manche Browser melden das Ende nicht
+    setTimeout(ende, 2500 + sauber.length * 200 * (opts.langsam ? 1.5 : 1))
+
+    if (synth.speaking || synth.pending) {
+      // Sofortiges speak() nach cancel() wird von Safari/Chrome oft verschluckt → kurz warten
+      synth.cancel()
+      setTimeout(() => los(true), 120)
+    } else {
+      los(true)
+    }
   })
+}
+
+export function aktuellGesprochen(): SpeechSynthesisUtterance | null {
+  return aktuelleAeusserung
 }
 
 export function stopSprechen() {

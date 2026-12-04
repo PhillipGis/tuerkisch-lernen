@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { sprich } from '../lib/speech'
 
 export function AudioButton({ text, langsam, gross, label }: { text: string; langsam?: boolean; gross?: boolean; label?: string }) {
+  // Antippen spielt immer ab – auch im Ohne-Ton-Modus
   const [spielt, setSpielt] = useState(false)
   const abspielen = async (e: React.MouseEvent) => {
     e.stopPropagation()

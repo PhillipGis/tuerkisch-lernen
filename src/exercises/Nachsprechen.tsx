@@ -18,7 +18,7 @@ export function Nachsprechen({ ex, onDone }: ExProps<Extract<Exercise, { typ: 'n
   const mitMikro = settings.spracherkennung && erkennungVerfuegbar()
 
   useEffect(() => {
-    if (settings.autoplay) sprich(ex.tr)
+    if (settings.autoplay) sprich(ex.tr, { auto: true })
     return () => erkennung.current?.stopp()
   }, [ex, settings.autoplay])
 

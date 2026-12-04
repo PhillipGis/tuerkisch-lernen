@@ -1083,3 +1083,168 @@ p {
   align-items: center;
   gap: 4px;
 }
+
+/* ---------- Ergänzungen: Beispielsätze, Wortgruppen, Paare, Film ---------- */
+.im-satz {
+  background: var(--karte);
+  border-radius: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--rand);
+}
+.im-satz-titel {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--leise);
+  margin-bottom: 2px;
+}
+.kontext {
+  text-align: center;
+  color: var(--leise);
+  font-style: italic;
+  margin-top: -6px;
+}
+.wortgruppe {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.wortzeile {
+  background: var(--karte);
+  border: 1px solid var(--rand);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+}
+.wortzeile-kopf {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.wz-tr {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-right: 8px;
+}
+.wz-de {
+  color: var(--leise);
+  font-weight: 600;
+}
+.wz-satz {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--rand);
+}
+.wz-notiz {
+  font-size: 0.85rem;
+  margin-top: 6px;
+  color: var(--leise);
+}
+.wl-satz {
+  margin-top: 4px;
+  font-size: 0.95rem;
+}
+.paare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.paare-spalte {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.paare .option {
+  font-size: 1rem;
+  padding: 10px 10px;
+  text-align: center;
+  min-height: 60px;
+}
+.option.gewaehlt {
+  border-color: var(--akzent);
+  background: var(--primaer-hell);
+}
+.luecke-satz.klein {
+  font-size: 1.4rem;
+}
+.btn.klein,
+.btn.link.klein {
+  font-size: 0.9rem;
+  min-height: 40px;
+}
+.notiz.fehler {
+  background: var(--falsch-hell);
+}
+.check-liste {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.95rem;
+}
+.ton-check {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--rand);
+}
+.ton-check ol {
+  padding-left: 20px;
+  font-size: 0.95rem;
+}
+.ton-check ol li {
+  margin-bottom: 6px;
+}
+.film-kopf {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.film-klappe {
+  font-size: 2.2rem;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  background: #1f1d2b;
+  border-radius: 14px;
+  flex-shrink: 0;
+}
+.film-inspiration {
+  background: var(--karte);
+  border-left: 4px solid #1f1d2b;
+  padding: 10px 12px;
+  border-radius: 0 12px 12px 0;
+  font-size: 0.95rem;
+}
+.film-zitat {
+  background: #1f1d2b;
+  color: #f2f0f7;
+  border-radius: var(--radius);
+  padding: 14px;
+}
+.film-zitat .leise {
+  color: #b9b6c6;
+}
+.film-zitat-tr {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 4px 0;
+}
+.umgangssprache {
+  background: var(--fast-hell);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.umgangssprache-titel {
+  font-weight: 800;
+}
+.schalter span {
+  line-height: 1.3;
+}
