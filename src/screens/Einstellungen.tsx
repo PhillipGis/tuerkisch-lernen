@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { erinnerungIcs, herunterladen } from '../lib/ics'
 import * as db from '../lib/db'
+import { TonCheck } from '../components/TonCheck'
 import { aufStimmenWarten, erkennungVerfuegbar, geraet, sprich, ttsVerfuegbar, tuerkischeStimmen } from '../lib/speech'
 import { useStore, type Settings } from '../store'
 
@@ -111,7 +112,16 @@ export function Einstellungen() {
       </section>
 
       <section className="karte">
-        <h3>🔊 Aussprache</h3>
+        <h3>🔊 Ton & Aussprache</h3>
+        <label className="schalter">
+          <input type="checkbox" checked={settings.ohneTon} onChange={(e) => set('ohneTon', e.target.checked)} />
+          <span>
+            <strong>Ohne Ton üben</strong>
+            <br />
+            <span className="leise klein">Nichts wird automatisch vorgelesen, Hörübungen zeigen den Text. Die 🔊-Knöpfe funktionieren weiterhin.</span>
+          </span>
+        </label>
+        <TonCheck />
         {!ttsVerfuegbar() ? (
           <p>Dein Browser unterstützt keine Sprachausgabe.</p>
         ) : stimmen.length === 0 ? (
@@ -145,7 +155,7 @@ export function Einstellungen() {
           <input type="range" min={0.6} max={1.2} step={0.05} value={settings.tempo} onChange={(e) => set('tempo', Number(e.target.value))} />
         </label>
         <button className="btn" onClick={() => sprich('Merhaba! Türkçe öğreniyorum.')}>
-          ▶️ Testen: „Merhaba! Türkçe öğreniyorum.“
+          ▶️ Tempo testen: „Merhaba! Türkçe öğreniyorum.“
         </button>
         <label className="schalter">
           <input type="checkbox" checked={settings.autoplay} onChange={(e) => set('autoplay', e.target.checked)} />

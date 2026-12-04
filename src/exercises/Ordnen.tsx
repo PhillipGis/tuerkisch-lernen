@@ -28,7 +28,7 @@ export function Ordnen({ ex, onDone }: ExProps<Extract<Exercise, { typ: 'ordnen'
   const pruefen = () => {
     const ok = [ex.tr, ...(ex.trAlt ?? [])].some((l) => normalisiere(l) === normalisiere(satz))
     setErgebnis(ok ? 'richtig' : 'falsch')
-    sprich(ex.tr)
+    sprich(ex.tr, { auto: true })
   }
 
   return (
@@ -51,7 +51,7 @@ export function Ordnen({ ex, onDone }: ExProps<Extract<Exercise, { typ: 'ordnen'
             disabled={gewaehlt.includes(k.id) || !!ergebnis}
             onClick={() => {
               setGewaehlt([...gewaehlt, k.id])
-              sprich(k.wort)
+              sprich(k.wort, { auto: true })
             }}
           >
             {k.wort}

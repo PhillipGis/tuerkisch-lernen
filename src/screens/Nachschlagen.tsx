@@ -34,6 +34,10 @@ export function Woerter({ unitId }: { unitId: string }) {
                   <div>
                     <strong lang="tr">{v.tr}</strong> <AudioButton text={v.tr.replace('…', '')} />
                     <div className="leise">{v.de}</div>
+                    <div className="wl-satz">
+                      <span lang="tr">{v.bsp.tr}</span> <AudioButton text={v.bsp.tr} />
+                      <div className="leise klein">{v.bsp.de}</div>
+                    </div>
                   </div>
                   {st && <span className={`stufe ${st}`}>{STUFE_TEXT[st]}</span>}
                 </li>

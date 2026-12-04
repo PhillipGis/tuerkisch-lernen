@@ -1,6 +1,6 @@
 // Prüft alle Lerninhalte: Struktur, Verweise und Vokalharmonie in Suffix-Übungen.
 import { describe, expect, it } from 'vitest'
-import { CONTENT, DIALOGUES, GRAMMAR, UNITS, VOCAB } from '../lib/content'
+import { CONTENT, DIALOGUES, FILMS, GRAMMAR, UNITS, VOCAB } from '../lib/content'
 import { harmonisiere } from '../lib/turkish'
 import type { Exercise } from '../types'
 
@@ -26,6 +26,12 @@ describe('Lerninhalte', () => {
     }
     const satzIds = Object.values(CONTENT).flatMap((c) => c.lessons.flatMap((l) => l.saetze.map((s) => s.id)))
     expect(new Set(satzIds).size).toBe(satzIds.length)
+  })
+
+  it('deutsche Bedeutungen sind eindeutig (wichtig für "Paare finden")', () => {
+    const alle = [...VOCAB.values()].map((v) => v.de.toLowerCase())
+    const doppelt = alle.filter((d, i) => alle.indexOf(d) !== i)
+    expect(doppelt).toEqual([])
   })
 
   it('jede Vokabel hat Übersetzung und Beispielsatz', () => {
@@ -80,6 +86,23 @@ describe('Lerninhalte', () => {
       // Muster aus der Lösung ableiten: e/a → A, i/ı/u/ü → I
       const muster = ex.loesung.replace(/[ea]/g, 'A').replace(/[iıuü]/g, 'I')
       expect(harmonisiere(vorher, muster), `${ort}: ${ex.satz} → ${ex.loesung}`).toBe(ex.loesung)
+    }
+  })
+
+  it('Filmszenen: Verweise stimmen, jede Lektion hat eine, Rollen haben Ablenker', () => {
+    for (const c of Object.values(CONTENT)) {
+      for (const l of c.lessons) {
+        expect(l.film, `${l.id} ohne Filmszene`).toBeTruthy()
+        expect(FILMS.has(l.film!), l.film).toBe(true)
+      }
+    }
+    for (const f of FILMS.values()) {
+      expect(f.film && f.jahr && f.inspiration, f.id).toBeTruthy()
+      expect(f.zeilen.length, f.id).toBeGreaterThanOrEqual(3)
+      for (const z of f.zeilen.filter((x) => x.ich)) {
+        expect(z.falsch?.length ?? 0, `${f.id}: ${z.tr}`).toBeGreaterThanOrEqual(1)
+        expect(z.falsch, f.id).not.toContain(z.tr)
+      }
     }
   })
 

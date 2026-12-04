@@ -18,3 +18,16 @@ kontrolliert ein Test, dass die Lösung zur Regel passt (z. B. *kitap → -lar*,
 | Dialog „Bis morgen!“ | *Sağ ol, sen de!* als Antwort auf *Kendine iyi bak!* | Klingt das natürlich? |
 | Vokabel `pardon` | Gebrauch „zum Ansprechen / bei Rempeleien“ | Passt die Erklärung? |
 | Vokabel `iyi-gunler` | auch als Abschied („Schönen Tag noch“) | Passt die Notiz? |
+
+### Filmszenen (Einheit 1)
+
+Alle türkischen Filmzitate sind **unsere eigenen Übersetzungen**, nicht die offiziellen Synchronfassungen.
+Die Szenen sind kurz und frei nachempfunden.
+
+| Szene | Stelle | Frage |
+|---|---|---|
+| Truman Show | *Ha, bir de görüşemezsek diye: …* | Natürliche Übersetzung von „in case I don't see ya“? |
+| König der Löwen | *Hakuna ne?* | Klingt die Rückfrage natürlich? |
+| Terminal | *Krakozhyalıyım* | Schreibweise des Fantasielandes ok? |
+| Casablanca | *sanırım bu güzel bir arkadaşlığın başlangıcı* | Oder eher *dostluğun*? |
+| Matrix | *Buyur, yemeğin.* | Natürlich beim Überreichen von Essen? |
