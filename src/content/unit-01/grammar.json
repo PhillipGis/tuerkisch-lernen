@@ -1,0 +1,142 @@
+[
+  {
+    "id": "u01-vokale",
+    "thema": "aussprache",
+    "titel": "Aussprache 1: Die Vokale",
+    "karten": [
+      {
+        "titel": "Gute Nachricht",
+        "text": "Türkisch schreibt man fast genau so, wie man es spricht. Jeder Buchstabe hat immer denselben Klang. Das Alphabet hat 29 Buchstaben – q, w und x gibt es nicht.",
+        "beispiele": [{ "tr": "merhaba", "de": "hallo", "hinweis": "jeder Buchstabe wird gesprochen, auch das h" }]
+      },
+      {
+        "titel": "8 Vokale",
+        "text": "a, e, i, o, u kennst du schon. ö und ü klingen wie im Deutschen. Neu ist nur **ı** (i ohne Punkt): ein dumpfer Laut, ähnlich wie das „e“ am Ende von „bitte“ – aber mit breiten, nicht gerundeten Lippen.",
+        "tabelle": [["Vokal", "klingt wie", "Beispiel"], ["ı", "„bitte“ (Ende)", "nasılsın"], ["i", "„Igel“", "iyi"], ["ö", "„schön“", "öğretmen"], ["ü", "„müde“", "günaydın"], ["e", "offen, fast wie „ä“", "ev"]]
+      },
+      {
+        "titel": "Achtung bei Großbuchstaben",
+        "text": "i und ı haben eigene Großbuchstaben: i → **İ** (mit Punkt), ı → **I** (ohne Punkt).",
+        "beispiele": [{ "tr": "İyi günler!", "de": "Schönen Tag!" }, { "tr": "İsviçre", "de": "Schweiz" }]
+      }
+    ],
+    "tipp": "Tipp: Tippe auf jedes Beispiel und hör genau hin – besonders beim ı."
+  },
+  {
+    "id": "u01-konsonanten",
+    "thema": "aussprache",
+    "titel": "Aussprache 2: Besondere Konsonanten",
+    "karten": [
+      {
+        "titel": "Die wichtigsten Unterschiede",
+        "text": "Diese Buchstaben klingen anders als im Deutschen:",
+        "tabelle": [["Buchstabe", "klingt wie", "Beispiel"], ["c", "„dsch“ (Dschungel)", "cami (Moschee)"], ["ç", "„tsch“ (Matsch)", "çay"], ["ş", "„sch“ (Schule)", "teşekkürler"], ["s", "scharfes s (Haus)", "su"], ["z", "weiches s (Sonne)", "biz"], ["v", "„w“", "evet"], ["y", "„j“ (ja)", "iyi"], ["h", "immer hörbar", "merhaba"]]
+      },
+      {
+        "titel": "Das weiche ğ",
+        "text": "**ğ** (yumuşak g = „weiches g“) spricht man fast nicht. Es macht den Vokal davor länger. Es steht nie am Wortanfang.",
+        "beispiele": [{ "tr": "öğretmen", "de": "Lehrer/in", "hinweis": "klingt etwa wie „öö-retmen“" }, { "tr": "sağ ol", "de": "danke", "hinweis": "klingt etwa wie „saa ol“" }]
+      },
+      {
+        "titel": "Betonung",
+        "text": "Meist liegt die Betonung auf der letzten Silbe: arkadaş, öğretmen. Es gibt Ausnahmen – viele Grüße und Ortsnamen werden weiter vorn betont. Am besten: gut zuhören und nachsprechen.",
+        "beispiele": [{ "tr": "arkadaş", "de": "Freund/in" }, { "tr": "merhaba", "de": "hallo", "hinweis": "Betonung eher vorn: MER-ha-ba" }]
+      }
+    ],
+    "pruefen": "Betonungsangaben (MER-ha-ba) bitte von einer Muttersprachlerin / einem Muttersprachler bestätigen lassen."
+  },
+  {
+    "id": "u01-sen-siz",
+    "thema": "hoeflichkeit",
+    "titel": "Du oder Sie? – sen und siz",
+    "karten": [
+      {
+        "titel": "Zwei Formen",
+        "text": "**sen** = du (Freunde, Familie, Kinder). **siz** = Sie (höflich) oder ihr (mehrere Personen). Viele Ausdrücke haben deshalb zwei Formen.",
+        "tabelle": [["du (sen)", "Sie / ihr (siz)"], ["Nasılsın?", "Nasılsınız?"], ["Adın ne?", "Adınız ne?"], ["Hoş geldin!", "Hoş geldiniz!"], ["Hoşça kal!", "Hoşça kalın!"]]
+      },
+      {
+        "titel": "Merke",
+        "text": "Die Sie-Form endet oft auf **-iz / -ız / -uz / -üz** oder **-in / -ın**. Warum der Vokal wechselt, lernst du gleich bei der Vokalharmonie."
+      }
+    ]
+  },
+  {
+    "id": "u01-harmonie-idee",
+    "thema": "vokalharmonie",
+    "titel": "Vokalharmonie: die Grundidee",
+    "karten": [
+      {
+        "titel": "Türkisch ist ein Baukasten",
+        "text": "An ein Wort werden Endungen (Suffixe) angehängt. Der Vokal der Endung **passt sich dem letzten Vokal des Wortes an**. Das nennt man Vokalharmonie.",
+        "beispiele": [{ "tr": "ev → evler", "de": "Haus → Häuser" }, { "tr": "kitap → kitaplar", "de": "Buch → Bücher" }]
+      },
+      {
+        "titel": "Hell und dunkel",
+        "text": "Die 8 Vokale teilen sich in zwei Gruppen:",
+        "tabelle": [["helle Vokale (vorn)", "dunkle Vokale (hinten)"], ["e, i, ö, ü", "a, ı, o, u"]]
+      },
+      {
+        "titel": "So gehst du vor",
+        "text": "1. Suche den **letzten Vokal** im Wort. 2. Schau, zu welcher Gruppe er gehört. 3. Wähle die passende Endung.",
+        "beispiele": [{ "tr": "öğretmen", "de": "letzter Vokal: e → hell" }, { "tr": "arkadaş", "de": "letzter Vokal: a → dunkel" }]
+      }
+    ]
+  },
+  {
+    "id": "u01-harmonie-2",
+    "thema": "vokalharmonie",
+    "titel": "Kleine (2-fache) Vokalharmonie: e oder a",
+    "karten": [
+      {
+        "titel": "Regel",
+        "text": "Bei manchen Endungen gibt es nur **zwei** Möglichkeiten: mit **e** oder mit **a**. Letzter Vokal hell (e, i, ö, ü) → **e**. Letzter Vokal dunkel (a, ı, o, u) → **a**.",
+        "tabelle": [["letzter Vokal", "Endung"], ["e, i, ö, ü", "-ler"], ["a, ı, o, u", "-lar"]]
+      },
+      {
+        "titel": "Beispiel: Mehrzahl mit -ler / -lar",
+        "text": "Die Mehrzahl ist die bekannteste 2-fache Endung. Du lernst sie in Einheit 4 genauer – hier geht es nur ums Prinzip.",
+        "beispiele": [{ "tr": "ev → evler", "de": "Häuser" }, { "tr": "gün → günler", "de": "Tage" }, { "tr": "öğrenci → öğrenciler", "de": "Schüler/innen" }, { "tr": "kitap → kitaplar", "de": "Bücher" }, { "tr": "okul → okullar", "de": "Schulen" }, { "tr": "arkadaş → arkadaşlar", "de": "Freunde" }]
+      }
+    ]
+  },
+  {
+    "id": "u01-harmonie-4",
+    "thema": "vokalharmonie",
+    "titel": "Große (4-fache) Vokalharmonie: i, ı, u oder ü",
+    "karten": [
+      {
+        "titel": "Regel",
+        "text": "Andere Endungen haben **vier** Formen. Der Vokal der Endung hängt genau vom letzten Vokal ab:",
+        "tabelle": [["letzter Vokal", "→ Vokal der Endung"], ["e, i", "i"], ["a, ı", "ı"], ["o, u", "u"], ["ö, ü", "ü"]]
+      },
+      {
+        "titel": "Beispiel: die Frage mit mi / mı / mu / mü",
+        "text": "Das Frage-Wörtchen **mi** macht aus einem Wort eine Frage. Es wird getrennt geschrieben, folgt aber trotzdem der Vokalharmonie. (Genauer in Einheit 3.)",
+        "beispiele": [{ "tr": "Ekmek mi?", "de": "Brot?" }, { "tr": "Çay mı?", "de": "Tee?" }, { "tr": "Su mu?", "de": "Wasser?" }, { "tr": "Süt mü?", "de": "Milch?" }]
+      },
+      {
+        "titel": "Eselsbrücke",
+        "text": "Die Lippen bleiben in derselben Form: Gerundete Vokale (o, u, ö, ü) → gerundete Endung (u, ü). Ungerundete (a, ı, e, i) → ungerundete (ı, i)."
+      }
+    ],
+    "tipp": "Du kennst das Muster schon: nasıl-**sın**, nasıl-**sınız**, iyi-**yim**."
+  },
+  {
+    "id": "u01-satzbau",
+    "thema": "satzbau",
+    "titel": "Satzbau: Das Verb steht am Ende",
+    "karten": [
+      {
+        "titel": "Subjekt – Objekt – Verb",
+        "text": "Im Türkischen steht das Verb fast immer **am Satzende**.",
+        "beispiele": [{ "tr": "Ben Türkçe öğreniyorum.", "de": "Ich lerne Türkisch. (wörtl.: Ich Türkisch lerne.)" }, { "tr": "Biraz Türkçe biliyorum.", "de": "Ich kann ein bisschen Türkisch. (wörtl.: Bisschen Türkisch kann-ich.)" }]
+      },
+      {
+        "titel": "Drei Erleichterungen",
+        "text": "1. **Keine Artikel**: kein der/die/das. „bir“ kann „ein/eine“ bedeuten. 2. **Kein Geschlecht**: o = er, sie, es. 3. **Pronomen fallen oft weg**, weil die Endung die Person schon zeigt: öğreniyor**um** = ich lerne.",
+        "beispiele": [{ "tr": "Türkçe öğreniyorum.", "de": "Ich lerne Türkisch." }]
+      }
+    ]
+  }
+]

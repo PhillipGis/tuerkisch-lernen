@@ -1,0 +1,158 @@
+[
+  {
+    "id": "u01-l01", "nr": 1, "titel": "Merhaba!", "ziel": "Du kannst Leute zu jeder Tageszeit begrüßen und dich verabschieden.",
+    "neu": ["merhaba", "selam", "gunaydin", "iyi-gunler", "iyi-aksamlar", "iyi-geceler", "hosca-kal", "gule-gule"],
+    "saetze": [
+      { "id": "u01-s01", "tr": "Merhaba, ben Ayşe.", "de": "Hallo, ich bin Ayşe." },
+      { "id": "u01-s02", "tr": "Hoşça kal, Mehmet!", "de": "Tschüss, Mehmet!" },
+      { "id": "u01-s03", "tr": "İyi akşamlar, Elif!", "de": "Guten Abend, Elif!" }
+    ],
+    "grammatik": "u01-vokale",
+    "uebungen": [
+      { "typ": "mc", "thema": "aussprache", "frage": "Welcher Buchstabe klingt dumpf, ähnlich wie das „e“ am Ende von „bitte“?", "optionen": ["ı", "i", "ü", "ö"], "richtig": 0, "erklaerung": "ı (i ohne Punkt) ist ein dumpfer Laut. i mit Punkt klingt wie in „Igel“." },
+      { "typ": "mc", "thema": "aussprache", "frage": "Welches Wort enthält ein ı (ohne Punkt)?", "optionen": ["günaydın", "iyi", "merhaba", "selam"], "richtig": 0, "optionenTr": true },
+      { "typ": "mc", "thema": "aussprache", "frage": "Was ist der Großbuchstabe von i (mit Punkt)?", "optionen": ["İ", "I", "Í"], "richtig": 0, "erklaerung": "i → İ und ı → I. Darum schreibt man İyi günler!" },
+      { "typ": "hoeren", "thema": "aussprache", "tr": "günaydın", "frage": "Welches Wort hörst du?", "optionen": ["günaydın", "güle güle", "iyi günler"], "richtig": 0, "optionenTr": true },
+      { "typ": "mc", "frage": "Mehmet geht. Du bleibst. Was sagst du?", "optionen": ["Güle güle!", "Hoşça kal!", "Günaydın!"], "richtig": 0, "optionenTr": true, "erklaerung": "Wer geht, sagt hoşça kal. Wer bleibt, antwortet güle güle." }
+    ],
+    "dialog": { "id": "u01-d1", "modus": "hoeren" }
+  },
+  {
+    "id": "u01-l02", "nr": 2, "titel": "Wie geht's?", "ziel": "Du kannst fragen, wie es jemandem geht, und antworten.",
+    "neu": ["nasilsin", "nasilsiniz", "iyiyim", "cok", "tesekkur-ederim", "tesekkurler", "ben-de", "idare-eder", "ne-haber"],
+    "saetze": [
+      { "id": "u01-s04", "tr": "Merhaba Ali, nasılsın?", "de": "Hallo Ali, wie geht's dir?" },
+      { "id": "u01-s05", "tr": "İyiyim, teşekkür ederim.", "de": "Mir geht's gut, danke.", "deAlt": ["Mir geht es gut, danke."] },
+      { "id": "u01-s06", "tr": "Ben de iyiyim.", "de": "Mir geht's auch gut.", "deAlt": ["Mir geht es auch gut.", "Ich bin auch gut."] },
+      { "id": "u01-s07", "tr": "Çok iyiyim, teşekkürler.", "de": "Mir geht's sehr gut, danke.", "deAlt": ["Mir geht es sehr gut, danke."] }
+    ],
+    "grammatik": "u01-konsonanten",
+    "uebungen": [
+      { "typ": "mc", "thema": "aussprache", "frage": "Wie klingt das „ç“ in „çay“?", "optionen": ["tsch", "sch", "dsch", "k"], "richtig": 0 },
+      { "typ": "mc", "thema": "aussprache", "frage": "Wie klingt das „ş“ in „teşekkürler“?", "optionen": ["sch", "s", "tsch", "z"], "richtig": 0 },
+      { "typ": "mc", "thema": "aussprache", "frage": "Wie klingt das „c“ in „cami“ (Moschee)?", "optionen": ["dsch", "tsch", "z", "k"], "richtig": 0 },
+      { "typ": "mc", "thema": "aussprache", "frage": "Was macht das „ğ“ in „öğretmen“?", "optionen": ["Es macht den Vokal davor länger.", "Es klingt wie ein deutsches g.", "Es klingt wie ch."], "richtig": 0 },
+      { "typ": "mc", "thema": "aussprache", "frage": "Wie spricht man das „v“ in „evet“?", "optionen": ["wie w", "wie f", "gar nicht"], "richtig": 0 },
+      { "typ": "hoeren", "thema": "aussprache", "tr": "teşekkürler", "frage": "Welches Wort hörst du?", "optionen": ["teşekkürler", "tesekkürler", "teçekkürler"], "richtig": 0, "optionenTr": true }
+    ],
+    "dialog": { "id": "u01-d1", "modus": "rollenspiel" }
+  },
+  {
+    "id": "u01-l03", "nr": 3, "titel": "Wie heißt du?", "ziel": "Du kannst dich mit Namen vorstellen und nach dem Namen fragen.",
+    "neu": ["ad", "adin-ne", "adiniz-ne", "benim-adim", "memnun-oldum", "tanistigimiza", "ne", "kim", "bu"],
+    "saetze": [
+      { "id": "u01-s08", "tr": "Benim adım Elif.", "de": "Ich heiße Elif.", "deAlt": ["Mein Name ist Elif."] },
+      { "id": "u01-s09", "tr": "Merhaba, adın ne?", "de": "Hallo, wie heißt du?" },
+      { "id": "u01-s10", "tr": "Bu kim?", "de": "Wer ist das?" },
+      { "id": "u01-s11", "tr": "Bu ne?", "de": "Was ist das?" }
+    ],
+    "grammatik": "u01-sen-siz",
+    "uebungen": [
+      { "typ": "mc", "thema": "hoeflichkeit", "frage": "Du sprichst eine ältere Dame an, die du nicht kennst. Wie fragst du nach ihrem Namen?", "optionen": ["Adınız ne?", "Adın ne?", "Ne haber?"], "richtig": 0, "optionenTr": true, "erklaerung": "Bei Fremden und Älteren nimmt man die Sie-Form: Adınız ne?" },
+      { "typ": "mc", "thema": "hoeflichkeit", "frage": "Was bedeutet „siz“?", "optionen": ["Sie / ihr", "du", "wir"], "richtig": 0 },
+      { "typ": "mc", "thema": "hoeflichkeit", "frage": "Höflich fragen: Wie geht es Ihnen?", "optionen": ["Nasılsınız?", "Nasılsın?", "İyiyim?"], "richtig": 0, "optionenTr": true },
+      { "typ": "luecke", "thema": "hoeflichkeit", "satz": "Hoş geldin___!", "de": "Willkommen! (zu mehreren)", "loesung": "iz", "optionen": ["iz", "in", "im"], "erklaerung": "hoş geldin + iz = hoş geldiniz (Sie- bzw. ihr-Form)." }
+    ],
+    "dialog": { "id": "u01-d2", "modus": "hoeren" }
+  },
+  {
+    "id": "u01-l04", "nr": 4, "titel": "Bitte & danke", "ziel": "Du bist höflich: bitten, danken, dich entschuldigen.",
+    "neu": ["evet", "hayir", "lutfen", "rica-ederim", "bir-sey-degil", "ozur-dilerim", "pardon", "tamam", "buyurun"],
+    "saetze": [
+      { "id": "u01-s12", "tr": "Bir çay, lütfen.", "de": "Einen Tee, bitte.", "deAlt": ["Ein Tee, bitte."] },
+      { "id": "u01-s13", "tr": "Hayır, teşekkürler.", "de": "Nein, danke." },
+      { "id": "u01-s14", "tr": "Evet, tamam.", "de": "Ja, okay.", "deAlt": ["Ja, in Ordnung."] },
+      { "id": "u01-s15", "tr": "Pardon, adınız ne?", "de": "Verzeihung, wie heißen Sie?", "deAlt": ["Entschuldigung, wie heißen Sie?"] }
+    ],
+    "grammatik": "u01-harmonie-idee",
+    "uebungen": [
+      { "typ": "mc", "thema": "vokalharmonie", "frage": "Welche Vokale sind „hell“?", "optionen": ["e, i, ö, ü", "a, ı, o, u", "a, e, i, o"], "richtig": 0 },
+      { "typ": "mc", "thema": "vokalharmonie", "frage": "Was ist der letzte Vokal in „kitap“?", "tr": "kitap", "optionen": ["a – dunkel", "i – hell"], "richtig": 0 },
+      { "typ": "mc", "thema": "vokalharmonie", "frage": "Was ist der letzte Vokal in „öğretmen“?", "tr": "öğretmen", "optionen": ["e – hell", "ö – hell", "a – dunkel"], "richtig": 0 },
+      { "typ": "mc", "thema": "vokalharmonie", "frage": "Ist der letzte Vokal in „okul“ hell oder dunkel?", "tr": "okul", "optionen": ["dunkel", "hell"], "richtig": 0 },
+      { "typ": "mc", "frage": "Jemand sagt „Teşekkürler!“. Was antwortest du?", "optionen": ["Rica ederim.", "Lütfen.", "Özür dilerim."], "richtig": 0, "optionenTr": true, "erklaerung": "lütfen = bitte, wenn du um etwas bittest. Auf „danke“ antwortest du mit rica ederim." }
+    ],
+    "dialog": { "id": "u01-d3", "modus": "hoeren" }
+  },
+  {
+    "id": "u01-l05", "nr": 5, "titel": "Ich, du, wir", "ziel": "Du kennst alle Personalpronomen und die 2-fache Vokalharmonie.",
+    "neu": ["ben", "sen", "o", "biz", "siz", "onlar", "ve", "ama", "arkadas"],
+    "saetze": [
+      { "id": "u01-s16", "tr": "Sen nasılsın?", "de": "Wie geht es dir?", "deAlt": ["Wie geht's dir?", "Und du, wie geht's?"] },
+      { "id": "u01-s17", "tr": "Siz nasılsınız?", "de": "Wie geht es Ihnen?", "deAlt": ["Wie geht es euch?"] },
+      { "id": "u01-s18", "tr": "Biz de iyiyiz.", "de": "Uns geht's auch gut.", "deAlt": ["Uns geht es auch gut."] },
+      { "id": "u01-s19", "tr": "O kim?", "de": "Wer ist er?", "deAlt": ["Wer ist sie?", "Wer ist das?"] }
+    ],
+    "grammatik": "u01-harmonie-2",
+    "uebungen": [
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "ev___", "de": "Häuser", "loesung": "ler", "optionen": ["ler", "lar"], "erklaerung": "Letzter Vokal e (hell) → -ler" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "kitap___", "de": "Bücher", "loesung": "lar", "optionen": ["ler", "lar"], "erklaerung": "Letzter Vokal a (dunkel) → -lar" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "okul___", "de": "Schulen", "loesung": "lar", "optionen": ["ler", "lar"], "erklaerung": "Letzter Vokal u (dunkel) → -lar" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "gün___", "de": "Tage", "loesung": "ler", "optionen": ["ler", "lar"], "erklaerung": "Letzter Vokal ü (hell) → -ler" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "arkadaş___", "de": "Freunde", "loesung": "lar", "optionen": ["ler", "lar"], "erklaerung": "Letzter Vokal a (dunkel) → -lar" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "öğretmen___", "de": "Lehrer/innen", "loesung": "ler", "erklaerung": "Letzter Vokal e (hell) → -ler" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "çay___", "de": "Tees / Teesorten", "loesung": "lar", "erklaerung": "Letzter Vokal a (dunkel) → -lar" }
+    ],
+    "dialog": { "id": "u01-d2", "modus": "rollenspiel" }
+  },
+  {
+    "id": "u01-l06", "nr": 6, "titel": "Tee oder Kaffee?", "ziel": "Du kennst erste Alltagswörter und die 4-fache Vokalharmonie.",
+    "neu": ["cay", "su", "kahve", "ekmek", "sut", "ev", "okul", "kitap", "gun"],
+    "saetze": [
+      { "id": "u01-s20", "tr": "Çay mı, kahve mi?", "de": "Tee oder Kaffee?" },
+      { "id": "u01-s21", "tr": "Bir su, lütfen.", "de": "Ein Wasser, bitte." },
+      { "id": "u01-s22", "tr": "Çay ve ekmek, lütfen.", "de": "Tee und Brot, bitte." },
+      { "id": "u01-s23", "tr": "Bu kitap çok güzel.", "de": "Dieses Buch ist sehr schön.", "deAlt": ["Das Buch ist sehr schön."] }
+    ],
+    "grammatik": "u01-harmonie-4",
+    "uebungen": [
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Çay ___?", "de": "Tee?", "loesung": "mı", "optionen": ["mi", "mı", "mu", "mü"], "erklaerung": "Letzter Vokal a → ı: Çay mı?" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Su ___?", "de": "Wasser?", "loesung": "mu", "optionen": ["mi", "mı", "mu", "mü"], "erklaerung": "Letzter Vokal u → u: Su mu?" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Ekmek ___?", "de": "Brot?", "loesung": "mi", "optionen": ["mi", "mı", "mu", "mü"], "erklaerung": "Letzter Vokal e → i: Ekmek mi?" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Süt ___?", "de": "Milch?", "loesung": "mü", "optionen": ["mi", "mı", "mu", "mü"], "erklaerung": "Letzter Vokal ü → ü: Süt mü?" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Kahve ___?", "de": "Kaffee?", "loesung": "mi", "optionen": ["mi", "mı", "mu", "mü"], "erklaerung": "Letzter Vokal e → i: Kahve mi?" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Okul ___?", "de": "Die Schule?", "loesung": "mu", "erklaerung": "Letzter Vokal u → u: Okul mu?" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Kitap ___?", "de": "Ein Buch?", "loesung": "mı", "erklaerung": "Letzter Vokal a → ı: Kitap mı?" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Gün ___?", "de": "Ein Tag?", "loesung": "mü", "erklaerung": "Letzter Vokal ü → ü: Gün mü?" }
+    ],
+    "dialog": { "id": "u01-d3", "modus": "rollenspiel" }
+  },
+  {
+    "id": "u01-l07", "nr": 7, "titel": "Woher kommst du?", "ziel": "Du kannst sagen, woher du kommst und dass du Türkisch lernst.",
+    "neu": ["turkiye", "almanya", "avusturya", "isvicre", "turkce", "almanca", "biraz", "ogretmen", "ogrenci"],
+    "saetze": [
+      { "id": "u01-s24", "tr": "Türkçe öğreniyorum.", "de": "Ich lerne Türkisch." },
+      { "id": "u01-s25", "tr": "Biraz Türkçe biliyorum.", "de": "Ich kann ein bisschen Türkisch.", "deAlt": ["Ich spreche ein bisschen Türkisch."] },
+      { "id": "u01-s26", "tr": "Almanyalıyım.", "de": "Ich komme aus Deutschland.", "deAlt": ["Ich bin aus Deutschland."] },
+      { "id": "u01-s27", "tr": "Avusturyalıyım.", "de": "Ich komme aus Österreich.", "deAlt": ["Ich bin aus Österreich."] }
+    ],
+    "grammatik": "u01-satzbau",
+    "uebungen": [
+      { "typ": "mc", "thema": "satzbau", "frage": "Wo steht im türkischen Satz meistens das Verb?", "optionen": ["am Ende", "an zweiter Stelle", "am Anfang"], "richtig": 0 },
+      { "typ": "ordnen", "thema": "satzbau", "de": "Ich lerne Türkisch.", "tr": "Ben Türkçe öğreniyorum." },
+      { "typ": "ordnen", "thema": "satzbau", "de": "Ich kann ein bisschen Türkisch.", "tr": "Biraz Türkçe biliyorum.", "extra": ["Almanca"] },
+      { "typ": "mc", "thema": "satzbau", "frage": "Was bedeutet „o“?", "optionen": ["er, sie oder es", "nur er", "nur sie"], "richtig": 0, "erklaerung": "Türkisch kennt kein grammatisches Geschlecht." },
+      { "typ": "mc", "frage": "Welche Sprache ist „Almanca“?", "optionen": ["Deutsch", "Türkisch", "Englisch"], "richtig": 0 }
+    ],
+    "dialog": { "id": "u01-d4", "modus": "hoeren" }
+  },
+  {
+    "id": "u01-l08", "nr": 8, "titel": "Bis morgen!", "ziel": "Du kannst Gäste begrüßen, dich verabschieden und kennst kleine Alltagsformeln.",
+    "neu": ["gorusuruz", "yarin", "hos-geldin", "hos-bulduk", "afiyet-olsun", "sag-ol", "kendine-iyi-bak", "tabii"],
+    "saetze": [
+      { "id": "u01-s28", "tr": "Yarın görüşürüz!", "de": "Bis morgen!", "deAlt": ["Wir sehen uns morgen!"] },
+      { "id": "u01-s29", "tr": "Hoş geldin, Ayşe!", "de": "Willkommen, Ayşe!" },
+      { "id": "u01-s30", "tr": "Buyurun, afiyet olsun!", "de": "Bitte schön, guten Appetit!" },
+      { "id": "u01-s31", "tr": "Hoşça kal, kendine iyi bak!", "de": "Tschüss, pass auf dich auf!" }
+    ],
+    "uebungen": [
+      { "typ": "mc", "frage": "Jemand sagt „Hoş geldiniz!“. Was antwortest du?", "optionen": ["Hoş bulduk!", "Güle güle!", "Afiyet olsun!"], "richtig": 0, "optionenTr": true },
+      { "typ": "mc", "frage": "Das Essen kommt auf den Tisch. Was sagt man?", "optionen": ["Afiyet olsun!", "Kendine iyi bak!", "Hoş bulduk!"], "richtig": 0, "optionenTr": true },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Okul___", "de": "Schulen", "loesung": "lar", "optionen": ["ler", "lar"], "erklaerung": "Letzter Vokal u (dunkel) → -lar" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Türkçe ___?", "de": "Türkisch?", "loesung": "mi", "optionen": ["mi", "mı", "mu", "mü"], "erklaerung": "Letzter Vokal e → i: Türkçe mi?" },
+      { "typ": "luecke", "thema": "vokalharmonie", "satz": "Öğrenci___", "de": "Schüler/innen", "loesung": "ler", "erklaerung": "Letzter Vokal i (hell) → -ler" },
+      { "typ": "mc", "thema": "hoeflichkeit", "frage": "„Hoşça kalın!“ sagst du …", "optionen": ["zu mehreren Personen oder höflich", "nur zu Kindern", "nur am Morgen"], "richtig": 0 }
+    ],
+    "dialog": { "id": "u01-d5", "modus": "hoeren" }
+  }
+]

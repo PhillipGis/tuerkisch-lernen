@@ -1,0 +1,17 @@
+{
+  "bestehenAb": 0.7,
+  "zufallsVokabeln": 8,
+  "zufallsSaetze": 3,
+  "uebungen": [
+    { "typ": "mc", "frage": "Es ist 8 Uhr morgens. Wie grüßt du?", "optionen": ["Günaydın!", "İyi geceler!", "İyi akşamlar!"], "richtig": 0, "optionenTr": true },
+    { "typ": "mc", "thema": "hoeflichkeit", "frage": "Höflich nach dem Namen fragen:", "optionen": ["Adınız ne?", "Adın ne?", "Bu ne?"], "richtig": 0, "optionenTr": true },
+    { "typ": "luecke", "thema": "vokalharmonie", "satz": "kitap___", "de": "Bücher", "loesung": "lar", "optionen": ["ler", "lar"] },
+    { "typ": "luecke", "thema": "vokalharmonie", "satz": "gün___", "de": "Tage", "loesung": "ler" },
+    { "typ": "luecke", "thema": "vokalharmonie", "satz": "Su ___?", "de": "Wasser?", "loesung": "mu", "optionen": ["mi", "mı", "mu", "mü"] },
+    { "typ": "luecke", "thema": "vokalharmonie", "satz": "Süt ___?", "de": "Milch?", "loesung": "mü" },
+    { "typ": "mc", "thema": "aussprache", "frage": "Wie klingt „ş“?", "optionen": ["sch", "s", "tsch"], "richtig": 0 },
+    { "typ": "ordnen", "thema": "satzbau", "de": "Ich lerne Türkisch.", "tr": "Ben Türkçe öğreniyorum." },
+    { "typ": "uebersetzen", "richtung": "de-tr", "frage": "Mir geht's gut, danke.", "antworten": ["İyiyim, teşekkür ederim.", "İyiyim, teşekkürler.", "İyiyim, sağ ol."] },
+    { "typ": "hoeren", "tr": "Hoş geldiniz!", "frage": "Was bedeutet das?", "optionen": ["Willkommen!", "Gute Nacht!", "Guten Appetit!"], "richtig": 0 }
+  ]
+}
