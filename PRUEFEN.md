@@ -31,3 +31,32 @@ Die Szenen sind kurz und frei nachempfunden.
 | Terminal | *Krakozhyalıyım* | Schreibweise des Fantasielandes ok? |
 | Casablanca | *sanırım bu güzel bir arkadaşlığın başlangıcı* | Oder eher *dostluğun*? |
 | Matrix | *Buyur, yemeğin.* | Natürlich beim Überreichen von Essen? |
+
+## Einheit 2
+
+Neu: Ein Test prüft jetzt auch die Endungen aus Einheit 2 (*doktorum, polissin, İstanbullu, Türkçe, değilim* …)
+automatisch gegen die Regeln der Vokalharmonie und des Konsonantenwechsels.
+
+| Wo | Stelle | Frage |
+|---|---|---|
+| Grammatik „Woher? Die Endung -li“ | Erklärung zu *Almanyalı* | Passt „jemand aus Deutschland, z. B. Deutsch-Türk/innen“? |
+| Grammatik „Woher? Die Endung -li“ | *Kölnlü* | Wird das so geschrieben/gesagt? |
+| Vokabel `bekar` | *bekâr* – das â macht das k weich | Erklärung korrekt? (Schreibung ohne Dach wird auch akzeptiert) |
+| Vokabel `uzgun` | *Üzgünüm* = „Es tut mir leid“ | Im Alltag so gebräuchlich? |
+| Vokabel `garson` | Tipp: *Bakar mısınız?* statt „Garson!“ | Passt die Notiz? |
+| Vokabel `evli` | Herleitung *ev + -li* | Stimmt das so? |
+| Dialog „Im Zug“ | Nermin wechselt am Ende zu *sen* (*Aferin sana! Türkçen …*) | Natürlich bei Älteren gegenüber Jüngeren? |
+| Dialog „An der Rezeption“ | *O zaman Türkçe konuşalım – yavaş yavaş.* | Klingt das natürlich? |
+
+### Filmszenen (Einheit 2)
+
+| Szene | Stelle | Frage |
+|---|---|---|
+| Titanic | *Sen delisin!* als „Du spinnst!“ | Passt der Ton unter Freunden? |
+| Harry Potter | *Ben… ne?!* für „I'm a what?“ | Natürliche Rückfrage? |
+| La La Land | *Hayal kuranlara!* für „Here's to the ones who dream“ | Passt das als Trinkspruch? |
+| My Big Fat Greek Wedding | *Şikagoluyum* | Schreibung von Chicago ok? |
+| Star Wars | *Hislerine bak. Doğru olduğunu biliyorsun.* | Natürliche Wiedergabe von „Search your feelings …“? |
+| Bridget Jones | *Senden çok hoşlanıyorum. Olduğun gibi.* | Trifft das „I like you very much. Just as you are.“? |
+| Zauberer von Oz | *Ev gibisi yok!* | Gängige Wiedergabe von „There's no place like home“? |
+| James Bond | *Çalkalanmış, karıştırılmamış.* | Übliche türkische Wiedergabe? |

@@ -55,4 +55,7 @@ export const GRAMMATIK_THEMEN: Record<string, string> = {
   vokalharmonie: 'Vokalharmonie',
   hoeflichkeit: 'Du & Sie (sen / siz)',
   satzbau: 'Satzbau',
+  personalendungen: 'Ich bin, du bist … (Endungen)',
+  verneinung: 'Verneinung mit değil',
+  herkunft: 'Herkunft & Sprachen (-li, -ce)',
 }

@@ -1,6 +1,6 @@
 // Prüft alle Lerninhalte: Struktur, Verweise und Vokalharmonie in Suffix-Übungen.
 import { describe, expect, it } from 'vitest'
-import { CONTENT, DIALOGUES, FILMS, GRAMMAR, UNITS, VOCAB } from '../lib/content'
+import { CONTENT, DIALOGUES, FILMS, GRAMMAR, GRAMMATIK_THEMEN, UNITS, VOCAB } from '../lib/content'
 import { harmonisiere } from '../lib/turkish'
 import type { Exercise } from '../types'
 
@@ -13,10 +13,32 @@ function alleUebungen(): { ort: string; ex: Exercise }[] {
   return out
 }
 
+/** Themen, deren Lückentexte eine Endung abfragen, die der Vokalharmonie folgt */
+const SUFFIX_THEMEN = ['vokalharmonie', 'hoeflichkeit', 'personalendungen', 'verneinung', 'herkunft']
+
 describe('Lerninhalte', () => {
-  it('es gibt 12 Einheiten, Einheit 1 ist verfügbar', () => {
+  it('es gibt 12 Einheiten, Einheit 1 und 2 sind verfügbar', () => {
     expect(UNITS).toHaveLength(12)
     expect(CONTENT.u01).toBeDefined()
+    expect(CONTENT.u02).toBeDefined()
+  })
+
+  it('IDs sind über alle Einheiten hinweg eindeutig', () => {
+    const alle = (f: (c: (typeof CONTENT)[string]) => string[]) => Object.values(CONTENT).flatMap(f)
+    for (const ids of [
+      alle((c) => c.vocab.map((v) => v.id)),
+      alle((c) => c.grammar.map((g) => g.id)),
+      alle((c) => c.dialogues.map((d) => d.id)),
+      alle((c) => c.films.map((f) => f.id)),
+      alle((c) => c.lessons.map((l) => l.id)),
+    ]) {
+      expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([])
+    }
+  })
+
+  it('Grammatikthemen sind bekannt (für die Statistik)', () => {
+    for (const g of GRAMMAR.values()) expect(Object.keys(GRAMMATIK_THEMEN), g.id).toContain(g.thema)
+    for (const { ort, ex } of alleUebungen()) if (ex.thema) expect(Object.keys(GRAMMATIK_THEMEN), ort).toContain(ex.thema)
   })
 
   it('IDs sind eindeutig', () => {
@@ -80,11 +102,11 @@ describe('Lerninhalte', () => {
       if (ex.typ !== 'luecke') continue
       expect(ex.satz, ort).toContain('___')
       if (ex.optionen) expect(ex.optionen, ort).toContain(ex.loesung)
-      if (ex.thema !== 'vokalharmonie' && ex.thema !== 'hoeflichkeit') continue
+      if (ex.art === 'wort' || !SUFFIX_THEMEN.includes(ex.thema ?? '')) continue
       // Wort direkt vor der Lücke
       const vorher = ex.satz.split('___')[0].trim().split(/\s+/).pop()!
-      // Muster aus der Lösung ableiten: e/a → A, i/ı/u/ü → I
-      const muster = ex.loesung.replace(/[ea]/g, 'A').replace(/[iıuü]/g, 'I')
+      // Muster aus der Lösung ableiten: e/a → A, i/ı/u/ü → I, c/ç → C, d/t → D
+      const muster = ex.loesung.replace(/[ea]/g, 'A').replace(/[iıuü]/g, 'I').replace(/[cç]/g, 'C').replace(/[dt]/g, 'D')
       expect(harmonisiere(vorher, muster), `${ort}: ${ex.satz} → ${ex.loesung}`).toBe(ex.loesung)
     }
   })

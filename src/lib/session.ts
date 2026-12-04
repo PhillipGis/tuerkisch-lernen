@@ -69,6 +69,17 @@ export function vokabelPool(unitId: string): Vocab[] {
   return CONTENT[unitId]?.vocab ?? []
 }
 
+/**
+ * Wörter der Einheit bis einschließlich der Lektion, in der `v` eingeführt wurde.
+ * So tauchen als falsche Antwortmöglichkeiten keine Wörter auf, die man noch gar nicht kennt.
+ */
+export function bekannterPool(v: Vocab & { unit: string }): Vocab[] {
+  const lessons = CONTENT[v.unit]?.lessons ?? []
+  const nr = lessons.find((l) => l.neu.includes(v.id))?.nr ?? Infinity
+  const ids = new Set(lessons.filter((l) => l.nr <= nr).flatMap((l) => l.neu))
+  return vokabelPool(v.unit).filter((p) => ids.has(p.id))
+}
+
 function satzPool(unitId: string): Satz[] {
   return CONTENT[unitId]?.lessons.flatMap((l) => l.saetze) ?? []
 }
@@ -77,7 +88,7 @@ function satzPool(unitId: string): Satz[] {
 export function uebungFuerKarte(k: Card, vermeiden?: Exercise['typ']): Exercise | null {
   if (k.typ === 'vokabel') {
     const v = VOCAB.get(k.ref)
-    return v ? vokabelUebung(v, k.wiederholungen, vokabelPool(v.unit), vermeiden) : null
+    return v ? vokabelUebung(v, k.wiederholungen, bekannterPool(v), vermeiden) : null
   }
   const s = SAETZE.get(k.ref)
   return s ? satzUebung(s, k.wiederholungen, satzPool(s.unit), vermeiden) : null
@@ -288,11 +299,11 @@ export function zweiteChance(step: Step, details?: Record<string, Ergebnis>): St
       .map(([id]) => VOCAB.get(id))
       .filter((v): v is NonNullable<typeof v> => !!v)
       .slice(0, 2)
-    return falsch.map((v) => neu(vokabelUebung(v, 0, vokabelPool(v.unit), 'zuordnen'), 'v:' + v.id))
+    return falsch.map((v) => neu(vokabelUebung(v, 0, bekannterPool(v), 'zuordnen'), 'v:' + v.id))
   }
   if (step.cardId?.startsWith('v:')) {
     const v = VOCAB.get(step.cardId.slice(2))
-    return v ? [neu(vokabelUebung(v, 1, vokabelPool(v.unit), step.ex.typ), step.cardId)] : []
+    return v ? [neu(vokabelUebung(v, 1, bekannterPool(v), step.ex.typ), step.cardId)] : []
   }
   if (step.cardId?.startsWith('s:')) {
     const s = SAETZE.get(step.cardId.slice(2))

@@ -1,0 +1,122 @@
+{
+ "bestehenAb": 0.7,
+ "zufallsVokabeln": 8,
+ "zufallsSaetze": 3,
+ "uebungen": [
+  {
+   "typ": "luecke",
+   "thema": "personalendungen",
+   "satz": "Ben öğrenci___",
+   "de": "Ich bin Studentin.",
+   "loesung": "yim",
+   "optionen": [
+    "im",
+    "yim",
+    "yım",
+    "sin"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "thema": "personalendungen",
+   "satz": "Siz doktor___",
+   "de": "Sie sind Arzt.",
+   "loesung": "sunuz",
+   "optionen": [
+    "siniz",
+    "sınız",
+    "sunuz",
+    "sünüz"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "thema": "personalendungen",
+   "satz": "Biz Alman___",
+   "de": "Wir sind Deutsche.",
+   "loesung": "ız"
+  },
+  {
+   "typ": "luecke",
+   "thema": "herkunft",
+   "satz": "Ankara___",
+   "de": "aus Ankara",
+   "loesung": "lı",
+   "optionen": [
+    "li",
+    "lı",
+    "lu",
+    "lü"
+   ]
+  },
+  {
+   "typ": "luecke",
+   "thema": "herkunft",
+   "satz": "Fransız___",
+   "de": "Französisch (Sprache)",
+   "loesung": "ca"
+  },
+  {
+   "typ": "luecke",
+   "thema": "verneinung",
+   "satz": "Ben hasta değil___",
+   "de": "Ich bin nicht krank.",
+   "loesung": "im",
+   "optionen": [
+    "im",
+    "sin",
+    "iz",
+    "siniz"
+   ]
+  },
+  {
+   "typ": "mc",
+   "thema": "hoeflichkeit",
+   "frage": "Eine ältere Dame im Zug. Wie fragst du, woher sie kommt?",
+   "optionen": [
+    "Nerelisiniz?",
+    "Nerelisin?",
+    "Ne iş yapıyorsun?"
+   ],
+   "richtig": 0,
+   "optionenTr": true,
+   "erklaerung": "Zu Fremden und Älteren: siz."
+  },
+  {
+   "typ": "mc",
+   "frage": "Du verstehst nicht. Was sagst du?",
+   "optionen": [
+    "Anlamıyorum, tekrar eder misiniz?",
+    "Anlıyorum, teşekkürler.",
+    "Kesinlikle, memnun oldum."
+   ],
+   "richtig": 0,
+   "optionenTr": true
+  },
+  {
+   "typ": "ordnen",
+   "thema": "verneinung",
+   "de": "Ich bin nicht verheiratet.",
+   "tr": "Ben evli değilim."
+  },
+  {
+   "typ": "uebersetzen",
+   "richtung": "de-tr",
+   "frage": "Was machst du beruflich?",
+   "antworten": [
+    "Ne iş yapıyorsun?"
+   ]
+  },
+  {
+   "typ": "hoeren",
+   "tr": "Ben aşçıyım.",
+   "frage": "Was bedeutet das?",
+   "optionen": [
+    "Ich bin Koch.",
+    "Du bist Koch.",
+    "Ich bin kein Koch."
+   ],
+   "richtig": 0
+  }
+ ]
+}

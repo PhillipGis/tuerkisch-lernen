@@ -1,0 +1,1117 @@
+[
+ {
+  "id": "u02-l01",
+  "nr": 1,
+  "titel": "Was machst du beruflich?",
+  "ziel": "Du kannst sagen, was du von Beruf bist: Ben doktorum.",
+  "neu": [
+   "doktor",
+   "muhendis",
+   "avukat",
+   "asci",
+   "garson",
+   "is",
+   "ne-is-yapiyorsun",
+   "calisiyorum"
+  ],
+  "saetze": [
+   {
+    "id": "u02-s01",
+    "tr": "Ben doktorum.",
+    "de": "Ich bin Ärztin.",
+    "deAlt": [
+     "Ich bin Arzt.",
+     "Ich bin Doktor."
+    ]
+   },
+   {
+    "id": "u02-s02",
+    "tr": "Ne iş yapıyorsun?",
+    "de": "Was machst du beruflich?",
+    "deAlt": [
+     "Was arbeitest du?",
+     "Was bist du von Beruf?"
+    ]
+   },
+   {
+    "id": "u02-s03",
+    "tr": "Ben aşçıyım, çok çalışıyorum.",
+    "de": "Ich bin Koch, ich arbeite viel.",
+    "deAlt": [
+     "Ich bin Köchin, ich arbeite viel."
+    ]
+   },
+   {
+    "id": "u02-s04",
+    "tr": "Ben avukatım. Ya sen?",
+    "de": "Ich bin Anwältin. Und du?",
+    "deAlt": [
+     "Ich bin Anwalt. Und du?"
+    ]
+   }
+  ],
+  "grammatik": "u02-ben-im",
+  "uebungen": [
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Ben doktor___",
+    "de": "Ich bin Arzt.",
+    "loesung": "um",
+    "optionen": [
+     "im",
+     "ım",
+     "um",
+     "üm"
+    ],
+    "erklaerung": "Letzter Vokal o → -um: doktorum"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Ben mühendis___",
+    "de": "Ich bin Ingenieurin.",
+    "loesung": "im",
+    "optionen": [
+     "im",
+     "ım",
+     "um",
+     "üm"
+    ],
+    "erklaerung": "Letzter Vokal i → -im: mühendisim"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Ben avukat___",
+    "de": "Ich bin Anwalt.",
+    "loesung": "ım",
+    "optionen": [
+     "im",
+     "ım",
+     "um",
+     "üm"
+    ],
+    "erklaerung": "Letzter Vokal a → -ım: avukatım"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Ben aşçı___",
+    "de": "Ich bin Köchin.",
+    "loesung": "yım",
+    "optionen": [
+     "ım",
+     "yım",
+     "yim",
+     "im"
+    ],
+    "erklaerung": "Endet auf Vokal → Puffer-y: aşçıyım"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Ben öğrenci___",
+    "de": "Ich bin Student.",
+    "loesung": "yim",
+    "erklaerung": "Endet auf Vokal → Puffer-y: öğrenciyim"
+   },
+   {
+    "typ": "mc",
+    "thema": "personalendungen",
+    "frage": "Wie sagst du „Ich bin Kellner“?",
+    "optionen": [
+     "Ben garsonum.",
+     "Ben garson.",
+     "Sen garsonum."
+    ],
+    "richtig": 0,
+    "optionenTr": true,
+    "erklaerung": "Die Endung -um zeigt: ich bin."
+   }
+  ],
+  "dialog": {
+   "id": "u02-d1",
+   "modus": "hoeren"
+  },
+  "film": "u02-f01"
+ },
+ {
+  "id": "u02-l02",
+  "nr": 2,
+  "titel": "Du bist …, Sie sind …",
+  "ziel": "Du kannst sagen, was andere sind – locker (sen) und höflich (siz).",
+  "neu": [
+   "hemsire",
+   "polis",
+   "sofor",
+   "satici",
+   "memur",
+   "isci",
+   "emekli",
+   "sanatci"
+  ],
+  "saetze": [
+   {
+    "id": "u02-s05",
+    "tr": "Sen polissin.",
+    "de": "Du bist Polizist.",
+    "deAlt": [
+     "Du bist Polizistin."
+    ]
+   },
+   {
+    "id": "u02-s06",
+    "tr": "Siz emeklisiniz.",
+    "de": "Sie sind in Rente.",
+    "deAlt": [
+     "Sie sind Rentner.",
+     "Sie sind Rentnerin.",
+     "Ihr seid in Rente."
+    ]
+   },
+   {
+    "id": "u02-s07",
+    "tr": "Sen şoförsün, ben öğrenciyim.",
+    "de": "Du bist Fahrer, ich bin Student.",
+    "deAlt": [
+     "Du bist Fahrerin, ich bin Studentin."
+    ]
+   },
+   {
+    "id": "u02-s08",
+    "tr": "Siz memursunuz, ben işçiyim.",
+    "de": "Sie sind Beamter, ich bin Arbeiter.",
+    "deAlt": [
+     "Sie sind Beamtin, ich bin Arbeiterin."
+    ]
+   }
+  ],
+  "grammatik": "u02-sen-siz",
+  "uebungen": [
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Sen polis___",
+    "de": "Du bist Polizistin.",
+    "loesung": "sin",
+    "optionen": [
+     "sin",
+     "sın",
+     "sun",
+     "sün"
+    ],
+    "erklaerung": "Letzter Vokal i → -sin: polissin"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Siz memur___",
+    "de": "Sie sind Beamter.",
+    "loesung": "sunuz",
+    "optionen": [
+     "siniz",
+     "sınız",
+     "sunuz",
+     "sünüz"
+    ],
+    "erklaerung": "Letzter Vokal u → -sunuz: memursunuz"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Sen şoför___",
+    "de": "Du bist Fahrer.",
+    "loesung": "sün",
+    "optionen": [
+     "sin",
+     "sın",
+     "sun",
+     "sün"
+    ],
+    "erklaerung": "Letzter Vokal ö → -sün: şoförsün"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Siz emekli___",
+    "de": "Sie sind in Rente.",
+    "loesung": "siniz",
+    "erklaerung": "Letzter Vokal i → -siniz. Nach Vokal kein y!"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Sen sanatçı___",
+    "de": "Du bist Künstlerin.",
+    "loesung": "sın",
+    "erklaerung": "Letzter Vokal ı → -sın: sanatçısın"
+   },
+   {
+    "typ": "mc",
+    "thema": "personalendungen",
+    "frage": "Was steckt in „nasılsın?“",
+    "optionen": [
+     "nasıl (wie) + sın (du bist)",
+     "nasıl (wie) + sın (ich bin)",
+     "nur ein Wort ohne Endung"
+    ],
+    "richtig": 0,
+    "erklaerung": "Wörtlich: Wie bist du?"
+   }
+  ],
+  "dialog": {
+   "id": "u02-d1",
+   "modus": "rollenspiel"
+  },
+  "film": "u02-f02"
+ },
+ {
+  "id": "u02-l03",
+  "nr": 3,
+  "titel": "Film ab!",
+  "ziel": "Du kannst über andere sprechen: er/sie (o), wir (biz) und sie (onlar).",
+  "neu": [
+   "oyuncu",
+   "yonetmen",
+   "film",
+   "unlu",
+   "yazar",
+   "sarkici",
+   "gazeteci",
+   "fotografci"
+  ],
+  "saetze": [
+   {
+    "id": "u02-s09",
+    "tr": "O ünlü bir oyuncu.",
+    "de": "Sie ist eine berühmte Schauspielerin.",
+    "deAlt": [
+     "Er ist ein berühmter Schauspieler."
+    ]
+   },
+   {
+    "id": "u02-s10",
+    "tr": "Biz gazeteciyiz.",
+    "de": "Wir sind Journalisten.",
+    "deAlt": [
+     "Wir sind Journalistinnen."
+    ]
+   },
+   {
+    "id": "u02-s11",
+    "tr": "Onlar şarkıcılar.",
+    "de": "Sie sind Sänger.",
+    "deAlt": [
+     "Sie sind Sängerinnen.",
+     "Das sind Sänger."
+    ]
+   },
+   {
+    "id": "u02-s12",
+    "tr": "Yönetmen kim?",
+    "de": "Wer ist der Regisseur?",
+    "deAlt": [
+     "Wer ist die Regisseurin?"
+    ]
+   }
+  ],
+  "grammatik": "u02-o-biz-onlar",
+  "uebungen": [
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Biz yazar___",
+    "de": "Wir sind Autoren.",
+    "loesung": "ız",
+    "optionen": [
+     "iz",
+     "ız",
+     "uz",
+     "üz"
+    ],
+    "erklaerung": "Letzter Vokal a → -ız: yazarız"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Biz şarkıcı___",
+    "de": "Wir sind Sängerinnen.",
+    "loesung": "yız",
+    "optionen": [
+     "ız",
+     "yız",
+     "yiz",
+     "yuz"
+    ],
+    "erklaerung": "Endet auf Vokal → Puffer-y: şarkıcıyız"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Biz gazeteci___",
+    "de": "Wir sind Journalisten.",
+    "loesung": "yiz",
+    "erklaerung": "Endet auf i → -yiz: gazeteciyiz"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Onlar oyuncu___",
+    "de": "Sie sind Schauspieler.",
+    "loesung": "lar",
+    "optionen": [
+     "ler",
+     "lar"
+    ],
+    "erklaerung": "Letzter Vokal u (dunkel) → -lar"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Onlar yönetmen___",
+    "de": "Sie sind Regisseure.",
+    "loesung": "ler",
+    "optionen": [
+     "ler",
+     "lar"
+    ],
+    "erklaerung": "Letzter Vokal e (hell) → -ler"
+   },
+   {
+    "typ": "mc",
+    "thema": "personalendungen",
+    "frage": "Wie sagst du „Er ist Schauspieler“?",
+    "optionen": [
+     "O oyuncu.",
+     "O oyuncuyum.",
+     "O oyuncusun."
+    ],
+    "richtig": 0,
+    "optionenTr": true,
+    "erklaerung": "Bei o gibt es keine Endung."
+   }
+  ],
+  "dialog": {
+   "id": "u02-d2",
+   "modus": "hoeren"
+  },
+  "film": "u02-f03"
+ },
+ {
+  "id": "u02-l04",
+  "nr": 4,
+  "titel": "Woher kommst du?",
+  "ziel": "Du kannst sagen, woher du kommst – Land und Stadt.",
+  "neu": [
+   "nerelisin",
+   "nerelisiniz",
+   "turk",
+   "alman",
+   "ingiliz",
+   "fransiz",
+   "viyana",
+   "yabanci"
+  ],
+  "saetze": [
+   {
+    "id": "u02-s13",
+    "tr": "Ben Viyanalıyım.",
+    "de": "Ich bin aus Wien.",
+    "deAlt": [
+     "Ich komme aus Wien."
+    ]
+   },
+   {
+    "id": "u02-s14",
+    "tr": "Anna Alman, Marie Fransız.",
+    "de": "Anna ist Deutsche, Marie ist Französin."
+   },
+   {
+    "id": "u02-s15",
+    "tr": "Biz Türküz.",
+    "de": "Wir sind Türken.",
+    "deAlt": [
+     "Wir sind Türkinnen."
+    ]
+   },
+   {
+    "id": "u02-s16",
+    "tr": "Siz İngilizsiniz.",
+    "de": "Sie sind Engländer.",
+    "deAlt": [
+     "Sie sind Engländerin.",
+     "Ihr seid Engländer."
+    ]
+   }
+  ],
+  "grammatik": "u02-herkunft",
+  "uebungen": [
+   {
+    "typ": "luecke",
+    "thema": "herkunft",
+    "satz": "İstanbul___",
+    "de": "aus Istanbul",
+    "loesung": "lu",
+    "optionen": [
+     "li",
+     "lı",
+     "lu",
+     "lü"
+    ],
+    "erklaerung": "Letzter Vokal u → -lu: İstanbullu"
+   },
+   {
+    "typ": "luecke",
+    "thema": "herkunft",
+    "satz": "Berlin___",
+    "de": "aus Berlin",
+    "loesung": "li",
+    "optionen": [
+     "li",
+     "lı",
+     "lu",
+     "lü"
+    ],
+    "erklaerung": "Letzter Vokal i → -li: Berlinli"
+   },
+   {
+    "typ": "luecke",
+    "thema": "herkunft",
+    "satz": "Viyana___",
+    "de": "aus Wien",
+    "loesung": "lı",
+    "erklaerung": "Letzter Vokal a → -lı: Viyanalı"
+   },
+   {
+    "typ": "luecke",
+    "thema": "herkunft",
+    "satz": "Köln___",
+    "de": "aus Köln",
+    "loesung": "lü",
+    "erklaerung": "Letzter Vokal ö → -lü: Kölnlü"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Ben Viyanalı___",
+    "de": "Ich bin aus Wien.",
+    "loesung": "yım",
+    "optionen": [
+     "ım",
+     "yım",
+     "sın",
+     "yiz"
+    ],
+    "erklaerung": "Viyanalı endet auf ı → -yım"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Biz Türk___",
+    "de": "Wir sind Türken.",
+    "loesung": "üz",
+    "optionen": [
+     "iz",
+     "ız",
+     "uz",
+     "üz"
+    ],
+    "erklaerung": "Letzter Vokal ü → -üz: Türküz"
+   },
+   {
+    "typ": "mc",
+    "thema": "herkunft",
+    "frage": "Ein Mann aus Deutschland ist …",
+    "optionen": [
+     "Alman",
+     "Almanca",
+     "Almanya"
+    ],
+    "richtig": 0,
+    "optionenTr": true,
+    "erklaerung": "Alman = Deutscher · Almanca = Deutsch (Sprache) · Almanya = Deutschland"
+   }
+  ],
+  "dialog": {
+   "id": "u02-d3",
+   "modus": "hoeren"
+  },
+  "film": "u02-f04"
+ },
+ {
+  "id": "u02-l05",
+  "nr": 5,
+  "titel": "Sprichst du Englisch?",
+  "ziel": "Du kannst sagen, welche Sprachen du sprichst – und nachfragen, wenn du etwas nicht verstehst.",
+  "neu": [
+   "ingilizce",
+   "fransizca",
+   "konusuyorum",
+   "biliyorum",
+   "anlamiyorum",
+   "tekrar-eder-misiniz",
+   "yavas-konusur-musunuz",
+   "ne-demek"
+  ],
+  "saetze": [
+   {
+    "id": "u02-s17",
+    "tr": "İngilizce konuşuyorum.",
+    "de": "Ich spreche Englisch."
+   },
+   {
+    "id": "u02-s18",
+    "tr": "Biraz Fransızca biliyorum.",
+    "de": "Ich kann ein bisschen Französisch.",
+    "deAlt": [
+     "Ich spreche ein bisschen Französisch."
+    ]
+   },
+   {
+    "id": "u02-s19",
+    "tr": "Anlamıyorum, tekrar eder misiniz?",
+    "de": "Ich verstehe nicht, können Sie das wiederholen?",
+    "deAlt": [
+     "Ich verstehe das nicht, können Sie das wiederholen?",
+     "Ich verstehe nicht, können Sie das noch einmal sagen?"
+    ]
+   },
+   {
+    "id": "u02-s20",
+    "tr": "Bu ne demek?",
+    "de": "Was bedeutet das?",
+    "deAlt": [
+     "Was heißt das?"
+    ]
+   }
+  ],
+  "grammatik": "u02-sprachen",
+  "uebungen": [
+   {
+    "typ": "luecke",
+    "thema": "herkunft",
+    "satz": "Türk___",
+    "de": "Türkisch (Sprache)",
+    "loesung": "çe",
+    "optionen": [
+     "ce",
+     "ca",
+     "çe",
+     "ça"
+    ],
+    "erklaerung": "Nach k (hart) → ç, letzter Vokal ü → e: Türkçe"
+   },
+   {
+    "typ": "luecke",
+    "thema": "herkunft",
+    "satz": "Alman___",
+    "de": "Deutsch (Sprache)",
+    "loesung": "ca",
+    "optionen": [
+     "ce",
+     "ca",
+     "çe",
+     "ça"
+    ],
+    "erklaerung": "Letzter Vokal a → -ca: Almanca"
+   },
+   {
+    "typ": "luecke",
+    "thema": "herkunft",
+    "satz": "İngiliz___",
+    "de": "Englisch (Sprache)",
+    "loesung": "ce",
+    "erklaerung": "Letzter Vokal i → -ce: İngilizce"
+   },
+   {
+    "typ": "luecke",
+    "thema": "herkunft",
+    "satz": "Rus___",
+    "de": "Russisch (Sprache)",
+    "loesung": "ça",
+    "optionen": [
+     "ce",
+     "ca",
+     "çe",
+     "ça"
+    ],
+    "erklaerung": "Nach s (hart) → ç, letzter Vokal u → a: Rusça"
+   },
+   {
+    "typ": "mc",
+    "frage": "Du verstehst nichts. Was sagst du?",
+    "optionen": [
+     "Anlamıyorum.",
+     "Anlıyorum.",
+     "Afiyet olsun."
+    ],
+    "richtig": 0,
+    "optionenTr": true,
+    "erklaerung": "anlıyorum = ich verstehe, anlamıyorum = ich verstehe nicht"
+   },
+   {
+    "typ": "mc",
+    "frage": "Du willst wissen, was „kedi“ bedeutet. Was fragst du?",
+    "optionen": [
+     "Kedi ne demek?",
+     "Kedi nerelisin?",
+     "Kedi ne iş yapıyorsun?"
+    ],
+    "richtig": 0,
+    "optionenTr": true
+   },
+   {
+    "typ": "mc",
+    "thema": "hoeflichkeit",
+    "frage": "Ein Fremder spricht zu schnell. Was sagst du höflich?",
+    "optionen": [
+     "Daha yavaş konuşur musunuz?",
+     "Daha yavaş konuşur musun?",
+     "Yavaş değilim."
+    ],
+    "richtig": 0,
+    "optionenTr": true,
+    "erklaerung": "Zu Fremden: -sunuz (Sie). -sun ist die du-Form."
+   }
+  ],
+  "dialog": {
+   "id": "u02-d4",
+   "modus": "hoeren"
+  },
+  "film": "u02-f05"
+ },
+ {
+  "id": "u02-l06",
+  "nr": 6,
+  "titel": "Müde? Nicht müde!",
+  "ziel": "Du kannst sagen, wie es dir geht – und etwas verneinen: … değilim.",
+  "neu": [
+   "degil",
+   "yorgun",
+   "mutlu",
+   "uzgun",
+   "hasta",
+   "evli",
+   "bekar",
+   "ac",
+   "hazir"
+  ],
+  "saetze": [
+   {
+    "id": "u02-s21",
+    "tr": "Yorgun değilim, çok mutluyum!",
+    "de": "Ich bin nicht müde, ich bin sehr glücklich!",
+    "deAlt": [
+     "Ich bin nicht müde, ich bin sehr froh!"
+    ]
+   },
+   {
+    "id": "u02-s22",
+    "tr": "Ben evli değilim, bekârım.",
+    "trAlt": [
+     "Ben evli değilim, bekarım."
+    ],
+    "de": "Ich bin nicht verheiratet, ich bin ledig.",
+    "deAlt": [
+     "Ich bin nicht verheiratet, ich bin Single."
+    ]
+   },
+   {
+    "id": "u02-s23",
+    "tr": "O doktor değil, hemşire.",
+    "de": "Er ist kein Arzt, er ist Krankenpfleger.",
+    "deAlt": [
+     "Sie ist keine Ärztin, sie ist Krankenschwester.",
+     "Sie ist keine Ärztin, sie ist Krankenpflegerin."
+    ]
+   },
+   {
+    "id": "u02-s24",
+    "tr": "Sen hasta değilsin, açsın!",
+    "de": "Du bist nicht krank, du bist hungrig!",
+    "deAlt": [
+     "Du bist nicht krank, du hast Hunger!"
+    ]
+   }
+  ],
+  "grammatik": "u02-degil",
+  "uebungen": [
+   {
+    "typ": "luecke",
+    "thema": "verneinung",
+    "satz": "Ben yorgun değil___",
+    "de": "Ich bin nicht müde.",
+    "loesung": "im",
+    "optionen": [
+     "im",
+     "sin",
+     "iz",
+     "siniz"
+    ],
+    "erklaerung": "ben → -im. değil hat immer helle Endungen."
+   },
+   {
+    "typ": "luecke",
+    "thema": "verneinung",
+    "satz": "Biz hazır değil___",
+    "de": "Wir sind nicht bereit.",
+    "loesung": "iz",
+    "optionen": [
+     "im",
+     "sin",
+     "iz",
+     "siniz"
+    ],
+    "erklaerung": "biz → -iz: değiliz"
+   },
+   {
+    "typ": "luecke",
+    "thema": "verneinung",
+    "satz": "Siz hasta değil___",
+    "de": "Sie sind nicht krank.",
+    "loesung": "siniz",
+    "optionen": [
+     "im",
+     "sin",
+     "iz",
+     "siniz"
+    ],
+    "erklaerung": "siz → -siniz: değilsiniz"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Ben mutlu___",
+    "de": "Ich bin glücklich.",
+    "loesung": "yum",
+    "optionen": [
+     "um",
+     "yum",
+     "yim",
+     "yım"
+    ],
+    "erklaerung": "Endet auf u → Puffer-y + u: mutluyum"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Ben aç___",
+    "de": "Ich habe Hunger.",
+    "loesung": "ım",
+    "erklaerung": "Letzter Vokal a → -ım: açım"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Biz üzgün___",
+    "de": "Wir sind traurig.",
+    "loesung": "üz",
+    "erklaerung": "Letzter Vokal ü → -üz: üzgünüz"
+   },
+   {
+    "typ": "mc",
+    "thema": "verneinung",
+    "frage": "Wie verneinst du „Ben doktorum“?",
+    "optionen": [
+     "Ben doktor değilim.",
+     "Ben değil doktorum.",
+     "Ben doktorum değil."
+    ],
+    "richtig": 0,
+    "optionenTr": true,
+    "erklaerung": "değil kommt nach dem Wort und bekommt die Endung."
+   },
+   {
+    "typ": "luecke",
+    "thema": "verneinung",
+    "satz": "Ben Türk ___, Almanım.",
+    "de": "Ich bin keine Türkin, ich bin Deutsche.",
+    "loesung": "değilim",
+    "optionen": [
+     "değilim",
+     "değilsin",
+     "değil"
+    ],
+    "art": "wort",
+    "voll": "Ben Türk değilim, Almanım."
+   }
+  ],
+  "dialog": {
+   "id": "u02-d5",
+   "modus": "hoeren"
+  },
+  "film": "u02-f06"
+ },
+ {
+  "id": "u02-l07",
+  "nr": 7,
+  "titel": "Stadt und Land",
+  "ziel": "Du kannst deine Stadt und dein Land beschreiben – und sagen, wo du wohnst.",
+  "neu": [
+   "sehir",
+   "ulke",
+   "koy",
+   "buyuk",
+   "kucuk",
+   "guzel",
+   "yasiyorum",
+   "ingiltere",
+   "fransa"
+  ],
+  "saetze": [
+   {
+    "id": "u02-s25",
+    "tr": "Viyana'da yaşıyorum.",
+    "de": "Ich wohne in Wien.",
+    "deAlt": [
+     "Ich lebe in Wien."
+    ]
+   },
+   {
+    "id": "u02-s26",
+    "tr": "İstanbul çok büyük bir şehir.",
+    "de": "Istanbul ist eine sehr große Stadt."
+   },
+   {
+    "id": "u02-s27",
+    "tr": "Köy küçük ama çok güzel.",
+    "de": "Das Dorf ist klein, aber sehr schön."
+   },
+   {
+    "id": "u02-s28",
+    "tr": "Fransa güzel bir ülke.",
+    "de": "Frankreich ist ein schönes Land."
+   }
+  ],
+  "grammatik": "u02-adjektive",
+  "uebungen": [
+   {
+    "typ": "ordnen",
+    "thema": "satzbau",
+    "de": "Istanbul ist eine große Stadt.",
+    "tr": "İstanbul büyük bir şehir."
+   },
+   {
+    "typ": "ordnen",
+    "thema": "satzbau",
+    "de": "Wien ist eine sehr schöne Stadt.",
+    "tr": "Viyana çok güzel bir şehir.",
+    "extra": [
+     "köy"
+    ]
+   },
+   {
+    "typ": "mc",
+    "thema": "satzbau",
+    "frage": "Wie sagt man „ein kleines Dorf“?",
+    "optionen": [
+     "küçük bir köy",
+     "köy bir küçük",
+     "küçük köy bir"
+    ],
+    "richtig": 0,
+    "optionenTr": true,
+    "erklaerung": "bir steht zwischen Adjektiv und Nomen."
+   },
+   {
+    "typ": "luecke",
+    "thema": "vokalharmonie",
+    "satz": "Berlin'___ yaşıyorum.",
+    "de": "Ich wohne in Berlin.",
+    "loesung": "de",
+    "optionen": [
+     "de",
+     "da",
+     "te",
+     "ta"
+    ],
+    "erklaerung": "Letzter Vokal i (hell) → -de"
+   },
+   {
+    "typ": "luecke",
+    "thema": "vokalharmonie",
+    "satz": "Viyana'___ yaşıyorum.",
+    "de": "Ich wohne in Wien.",
+    "loesung": "da",
+    "optionen": [
+     "de",
+     "da",
+     "te",
+     "ta"
+    ],
+    "erklaerung": "Letzter Vokal a (dunkel) → -da"
+   },
+   {
+    "typ": "luecke",
+    "thema": "vokalharmonie",
+    "satz": "Paris'___ yaşıyorum.",
+    "de": "Ich wohne in Paris.",
+    "loesung": "te",
+    "optionen": [
+     "de",
+     "da",
+     "te",
+     "ta"
+    ],
+    "erklaerung": "Nach s (hart) wird d zu t: Paris'te"
+   }
+  ],
+  "dialog": {
+   "id": "u02-d3",
+   "modus": "rollenspiel"
+  },
+  "film": "u02-f07"
+ },
+ {
+  "id": "u02-l08",
+  "nr": 8,
+  "titel": "Bond. James Bond.",
+  "ziel": "Du kannst dich komplett vorstellen: Name, Herkunft, Beruf und Sprachen.",
+  "neu": [
+   "amerika",
+   "amerikali",
+   "italya",
+   "italyan",
+   "italyanca",
+   "gercekten",
+   "degil-mi",
+   "kesinlikle"
+  ],
+  "saetze": [
+   {
+    "id": "u02-s29",
+    "tr": "Benim adım Anna, Viyanalıyım.",
+    "de": "Ich heiße Anna, ich bin aus Wien.",
+    "deAlt": [
+     "Ich heiße Anna, ich komme aus Wien.",
+     "Mein Name ist Anna, ich bin aus Wien."
+    ]
+   },
+   {
+    "id": "u02-s30",
+    "tr": "Türkçe, İngilizce ve biraz İtalyanca biliyorum.",
+    "de": "Ich kann Türkisch, Englisch und ein bisschen Italienisch.",
+    "deAlt": [
+     "Ich spreche Türkisch, Englisch und ein bisschen Italienisch."
+    ]
+   },
+   {
+    "id": "u02-s31",
+    "tr": "Sen Amerikalısın, değil mi?",
+    "de": "Du bist Amerikaner, oder?",
+    "deAlt": [
+     "Du bist Amerikanerin, oder?",
+     "Du bist Amerikaner, nicht wahr?",
+     "Du bist Amerikanerin, nicht wahr?"
+    ]
+   },
+   {
+    "id": "u02-s32",
+    "tr": "Biz İtalyan değiliz, Fransızız.",
+    "de": "Wir sind keine Italiener, wir sind Franzosen.",
+    "deAlt": [
+     "Wir sind nicht Italiener, wir sind Franzosen."
+    ]
+   }
+  ],
+  "grammatik": "u02-ueberblick",
+  "uebungen": [
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Sen Amerikalı___, değil mi?",
+    "de": "Du bist Amerikanerin, oder?",
+    "loesung": "sın",
+    "optionen": [
+     "sın",
+     "sin",
+     "yım",
+     "sınız"
+    ],
+    "erklaerung": "Letzter Vokal ı → -sın"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Onlar İtalyan___",
+    "de": "Sie sind Italiener.",
+    "loesung": "lar",
+    "optionen": [
+     "ler",
+     "lar"
+    ],
+    "erklaerung": "Letzter Vokal a → -lar"
+   },
+   {
+    "typ": "luecke",
+    "thema": "personalendungen",
+    "satz": "Siz Fransız___",
+    "de": "Sie sind Franzose.",
+    "loesung": "sınız",
+    "optionen": [
+     "siniz",
+     "sınız",
+     "sunuz",
+     "sünüz"
+    ],
+    "erklaerung": "Letzter Vokal ı → -sınız"
+   },
+   {
+    "typ": "luecke",
+    "thema": "herkunft",
+    "satz": "İtalyan___",
+    "de": "Italienisch (Sprache)",
+    "loesung": "ca",
+    "optionen": [
+     "ce",
+     "ca",
+     "çe",
+     "ça"
+    ],
+    "erklaerung": "Letzter Vokal a → -ca: İtalyanca"
+   },
+   {
+    "typ": "mc",
+    "thema": "herkunft",
+    "frage": "Eine Frau aus Amerika ist …",
+    "optionen": [
+     "Amerikalı",
+     "Amerikaca",
+     "Amerika"
+    ],
+    "richtig": 0,
+    "optionenTr": true,
+    "erklaerung": "Für Amerika nimmt man -lı: Amerikalı."
+   },
+   {
+    "typ": "mc",
+    "thema": "verneinung",
+    "frage": "„Du bist müde, oder?“ – Was sagst du?",
+    "optionen": [
+     "Sen yorgunsun, değil mi?",
+     "Sen yorgun değilsin mi?",
+     "Sen değil yorgunsun?"
+    ],
+    "richtig": 0,
+    "optionenTr": true,
+    "erklaerung": "değil mi? kommt einfach ans Satzende."
+   },
+   {
+    "typ": "uebersetzen",
+    "thema": "verneinung",
+    "richtung": "de-tr",
+    "frage": "Ich bin kein Arzt.",
+    "antworten": [
+     "Ben doktor değilim.",
+     "Doktor değilim."
+    ]
+   }
+  ],
+  "dialog": {
+   "id": "u02-d5",
+   "modus": "rollenspiel"
+  },
+  "film": "u02-f08"
+ }
+]

@@ -1,0 +1,610 @@
+[
+  {
+    "id": "u02-f01",
+    "titel": "König der Welt",
+    "film": "Titanic",
+    "jahr": 1997,
+    "inspiration": "Jack steht am Bug der Titanic und schreit sein Glück in den Wind. Später, beim feinen Dinner, fragt Rose' Mutter Ruth spitz nach seinem Beruf. Du bist Jack.",
+    "zitat": {
+      "original": "I'm the king of the world!",
+      "tr": "Ben dünyanın kralıyım!",
+      "de": "Ich bin der König der Welt!"
+    },
+    "zeilen": [
+      {
+        "sprecher": "Jack",
+        "tr": "Ben dünyanın kralıyım!",
+        "de": "Ich bin der König der Welt!",
+        "ich": true,
+        "falsch": [
+          "Sen dünyanın kralısın!",
+          "Ben dünyanın kralısın!"
+        ]
+      },
+      {
+        "sprecher": "Fabrizio",
+        "tr": "Ha ha! Sen delisin, Jack!",
+        "de": "Haha! Du spinnst, Jack!"
+      },
+      {
+        "sprecher": "Ruth",
+        "tr": "Bay Dawson, ne iş yapıyorsunuz?",
+        "de": "Mr. Dawson, was machen Sie beruflich?"
+      },
+      {
+        "sprecher": "Jack",
+        "tr": "Ben ressamım.",
+        "de": "Ich bin Maler.",
+        "ich": true,
+        "falsch": [
+          "Ben ressamsın.",
+          "Sen ressamım."
+        ]
+      },
+      {
+        "sprecher": "Ruth",
+        "tr": "Ressam mı? Hmm… çok ilginç.",
+        "de": "Maler? Hmm … sehr interessant."
+      },
+      {
+        "sprecher": "Jack",
+        "tr": "Ama bu akşam… ben dünyanın kralıyım!",
+        "de": "Aber heute Abend … bin ich der König der Welt!",
+        "ich": true,
+        "falsch": [
+          "Ama bu akşam… sen dünyanın kralıyım!",
+          "Ama bu akşam… o dünyanın kralıyım!"
+        ]
+      }
+    ],
+    "umgangssprache": [
+      {
+        "tr": "Sen delisin!",
+        "de": "Du spinnst!",
+        "erklaerung": "deli = verrückt. Unter Freunden liebevoll gemeint."
+      },
+      {
+        "tr": "Çok ilginç…",
+        "de": "Sehr interessant …",
+        "erklaerung": "Kann ehrlich gemeint sein – oder höflich-skeptisch, ganz wie bei Ruth."
+      },
+      {
+        "tr": "dünyanın kralı",
+        "de": "der König der Welt",
+        "erklaerung": "kral = König. Die Endungen -nın/-ı verbinden die Wörter – kommt in Einheit 6."
+      }
+    ]
+  },
+  {
+    "id": "u02-f02",
+    "titel": "Du bist ein Zauberer!",
+    "film": "Harry Potter und der Stein der Weisen",
+    "jahr": 2001,
+    "inspiration": "Ein Riese bricht in die Hütte auf dem Felsen ein und erklärt Harry, wer er wirklich ist. Du bist Harry.",
+    "zitat": {
+      "original": "You're a wizard, Harry.",
+      "tr": "Sen bir büyücüsün, Harry.",
+      "de": "Du bist ein Zauberer, Harry."
+    },
+    "zeilen": [
+      {
+        "sprecher": "Harry",
+        "tr": "Siz kimsiniz?",
+        "de": "Wer sind Sie?",
+        "ich": true,
+        "falsch": [
+          "Siz kimsin?",
+          "Sen kimsiniz?"
+        ]
+      },
+      {
+        "sprecher": "Hagrid",
+        "tr": "Ben Rubeus Hagrid. Ve sen… sen bir büyücüsün, Harry.",
+        "de": "Ich bin Rubeus Hagrid. Und du … du bist ein Zauberer, Harry."
+      },
+      {
+        "sprecher": "Harry",
+        "tr": "Ben… ne?!",
+        "de": "Ich bin … was?!",
+        "ich": true,
+        "falsch": [
+          "Sen… ne?!",
+          "Biz… ne?!"
+        ]
+      },
+      {
+        "sprecher": "Hagrid",
+        "tr": "Bir büyücü! Hem de çok iyi bir büyücü.",
+        "de": "Ein Zauberer! Und zwar ein sehr guter."
+      },
+      {
+        "sprecher": "Harry",
+        "tr": "Hayır. Ben sadece Harry'yim.",
+        "de": "Nein. Ich bin einfach nur Harry.",
+        "ich": true,
+        "falsch": [
+          "Hayır. Ben sadece Harry'sin.",
+          "Hayır. Sen sadece Harry'yim."
+        ]
+      }
+    ],
+    "umgangssprache": [
+      {
+        "tr": "Ben… ne?!",
+        "de": "Ich bin … was?!",
+        "erklaerung": "Ungläubiges Nachfragen – einfach das Fragewort ne an die Stelle setzen."
+      },
+      {
+        "tr": "hem de …",
+        "de": "und zwar … / noch dazu",
+        "erklaerung": "Verstärkt das Gesagte: bir büyücü, hem de çok iyi bir büyücü!"
+      },
+      {
+        "tr": "Harry'yim",
+        "de": "ich bin Harry",
+        "erklaerung": "Bei Namen steht vor der Endung ein Apostroph: Ayşe'yim, Harry'yim. Harry klingt wie „Heri“ – darum -yim."
+      }
+    ],
+    "pruefen": "„Ben… ne?!“ für „I'm a what?“ – natürlich? Synchronfassung evtl. anders."
+  },
+  {
+    "id": "u02-f03",
+    "titel": "Auf alle, die träumen",
+    "film": "La La Land",
+    "jahr": 2016,
+    "inspiration": "Eine eigene Szene im Geist des Films: Mia, die in einem Café auf dem Studiogelände jobbt, und der Jazzpianist Sebastian schauen auf riesige Filmplakate in Los Angeles. Du bist Mia.",
+    "zitat": {
+      "original": "Here's to the ones who dream",
+      "tr": "Hayal kuranlara!",
+      "de": "Auf alle, die träumen!"
+    },
+    "zeilen": [
+      {
+        "sprecher": "Mia",
+        "tr": "Ben oyuncuyum… yani, aslında bir kafede çalışıyorum.",
+        "de": "Ich bin Schauspielerin … also, eigentlich arbeite ich in einem Café.",
+        "ich": true,
+        "falsch": [
+          "Ben oyuncusun… yani, aslında bir kafede çalışıyorum.",
+          "O oyuncuyum… yani, aslında bir kafede çalışıyorum."
+        ]
+      },
+      {
+        "sprecher": "Sebastian",
+        "tr": "Ben de müzisyenim. Caz piyanisti.",
+        "de": "Und ich bin Musiker. Jazzpianist."
+      },
+      {
+        "sprecher": "Mia",
+        "tr": "Bak! Onlar çok ünlü.",
+        "de": "Schau! Die sind sehr berühmt.",
+        "ich": true,
+        "falsch": [
+          "Bak! Onlar çok ünlüyüm.",
+          "Bak! Biz çok ünlüsün."
+        ]
+      },
+      {
+        "sprecher": "Sebastian",
+        "tr": "Onlar ünlü, biz hayalperestiz.",
+        "de": "Die sind berühmt, wir sind Träumer."
+      },
+      {
+        "sprecher": "Mia",
+        "tr": "Hayal kuranlara!",
+        "de": "Auf alle, die träumen!",
+        "ich": true,
+        "falsch": [
+          "Afiyet olsun!",
+          "Güle güle!"
+        ]
+      }
+    ],
+    "umgangssprache": [
+      {
+        "tr": "yani …",
+        "de": "also … / ich meine …",
+        "erklaerung": "Das Füllwort schlechthin – du hörst es in fast jedem Gespräch."
+      },
+      {
+        "tr": "aslında",
+        "de": "eigentlich",
+        "erklaerung": "Wenn man etwas richtigstellt: Aslında garsonum. (Eigentlich bin ich Kellner.)"
+      },
+      {
+        "tr": "Bak!",
+        "de": "Schau! / Hör mal!",
+        "erklaerung": "Wörtlich „Schau!“ – auch, um Aufmerksamkeit zu holen."
+      }
+    ],
+    "pruefen": "„Hayal kuranlara!“ als Übersetzung von „Here's to the ones who dream“ – passt das?"
+  },
+  {
+    "id": "u02-f04",
+    "titel": "Zwei Arten von Menschen",
+    "film": "My Big Fat Greek Wedding",
+    "jahr": 2002,
+    "inspiration": "Toulas Vater Gus lernt Ian kennen – den Freund seiner Tochter, der leider kein Grieche ist. Du bist Ian.",
+    "zitat": {
+      "original": "There are two kinds of people: Greeks, and everyone else who wish they was Greek.",
+      "tr": "İki tür insan vardır: Yunanlılar ve Yunanlı olmak isteyen herkes.",
+      "de": "Es gibt zwei Arten von Menschen: Griechen und alle anderen, die gern Griechen wären."
+    },
+    "zeilen": [
+      {
+        "sprecher": "Gus",
+        "tr": "Nerelisin, Ian?",
+        "de": "Woher kommst du, Ian?"
+      },
+      {
+        "sprecher": "Ian",
+        "tr": "Şikagoluyum.",
+        "de": "Ich bin aus Chicago.",
+        "ich": true,
+        "falsch": [
+          "Şikagolusun.",
+          "Şikagoluyuz."
+        ]
+      },
+      {
+        "sprecher": "Gus",
+        "tr": "Ah, bir yabancı! Bak: iki tür insan vardır – Yunanlılar ve Yunanlı olmak isteyen herkes!",
+        "de": "Ah, ein Ausländer! Schau: Es gibt zwei Arten von Menschen – Griechen und alle, die gern Griechen wären!"
+      },
+      {
+        "sprecher": "Ian",
+        "tr": "Ben de biraz Yunanlıyım!",
+        "de": "Ich bin auch ein bisschen Grieche!",
+        "ich": true,
+        "falsch": [
+          "Ben de biraz Yunanlısın!",
+          "Sen de biraz Yunanlıyım!"
+        ]
+      },
+      {
+        "sprecher": "Gus",
+        "tr": "Ha ha! Bravo, oğlum! Hoş geldin!",
+        "de": "Haha! Bravo, mein Junge! Willkommen!"
+      },
+      {
+        "sprecher": "Ian",
+        "tr": "Hoş bulduk!",
+        "de": "Danke!",
+        "ich": true,
+        "falsch": [
+          "Hoş geldin!",
+          "Güle güle!"
+        ]
+      }
+    ],
+    "umgangssprache": [
+      {
+        "tr": "oğlum",
+        "de": "mein Junge",
+        "erklaerung": "Wörtlich „mein Sohn“ – Ältere sagen das liebevoll zu jüngeren Männern. Zu Frauen: kızım (meine Tochter)."
+      },
+      {
+        "tr": "Şikagolu",
+        "de": "aus Chicago",
+        "erklaerung": "-li geht mit jeder Stadt der Welt. Türkisch schreibt Chicago so, wie man es spricht: Şikago."
+      }
+    ],
+    "pruefen": "Schreibung „Şikagolu“ – ok?"
+  },
+  {
+    "id": "u02-f05",
+    "titel": "Ich bin dein Vater",
+    "film": "Das Imperium schlägt zurück",
+    "jahr": 1980,
+    "inspiration": "Auf einer Brücke über einem tiefen Schacht enthüllt Darth Vader Luke ein Geheimnis. In unserer Version versteht Luke ihn erst mal nicht – das Atmen durch die Maske! Du bist Luke.",
+    "zitat": {
+      "original": "No, I am your father.",
+      "tr": "Hayır, ben senin babanım.",
+      "de": "Nein, ich bin dein Vater."
+    },
+    "zeilen": [
+      {
+        "sprecher": "Vader",
+        "tr": "Luke… hhh… ben senin babanım.",
+        "de": "Luke … hhh … ich bin dein Vater."
+      },
+      {
+        "sprecher": "Luke",
+        "tr": "Anlamıyorum. Tekrar eder misin?",
+        "de": "Ich verstehe nicht. Kannst du das wiederholen?",
+        "ich": true,
+        "falsch": [
+          "Anlıyorum. Teşekkürler!",
+          "Afiyet olsun!"
+        ]
+      },
+      {
+        "sprecher": "Vader",
+        "tr": "Hayır. Ben – senin – babanım.",
+        "de": "Nein. Ich – bin – dein – Vater."
+      },
+      {
+        "sprecher": "Luke",
+        "tr": "Hayııır! Bu doğru değil!",
+        "de": "Neeein! Das ist nicht wahr!",
+        "ich": true,
+        "falsch": [
+          "Evet, bu çok güzel!",
+          "Tamam, memnun oldum!"
+        ]
+      },
+      {
+        "sprecher": "Vader",
+        "tr": "Hislerine bak. Doğru olduğunu biliyorsun.",
+        "de": "Erforsche deine Gefühle. Du weißt, dass es wahr ist."
+      },
+      {
+        "sprecher": "Luke",
+        "tr": "Hayııır!",
+        "de": "Neeein!",
+        "ich": true,
+        "falsch": [
+          "Evet!",
+          "Kesinlikle!"
+        ]
+      }
+    ],
+    "umgangssprache": [
+      {
+        "tr": "Bu doğru değil!",
+        "de": "Das stimmt nicht!",
+        "erklaerung": "doğru = richtig, wahr. Mit değil wird's verneint."
+      },
+      {
+        "tr": "Tekrar eder misin?",
+        "de": "Kannst du das wiederholen?",
+        "erklaerung": "Zu Freunden misin, höflich misiniz."
+      },
+      {
+        "tr": "Hayııır!",
+        "de": "Neeein!",
+        "erklaerung": "Lange Vokale schreibt man im Chat einfach mehrfach."
+      }
+    ],
+    "pruefen": "Vaders zweiter Satz („Hislerine bak …“) als Wiedergabe von „Search your feelings, you know it to be true“ – passt?"
+  },
+  {
+    "id": "u02-f06",
+    "titel": "Single und glücklich",
+    "film": "Bridget Jones – Schokolade zum Frühstück",
+    "jahr": 2001,
+    "inspiration": "Beim Familienfest fragt Tante Una wieder, warum Bridget noch keinen Mann hat. Und dann ist da noch Mark Darcy im Rentier-Pullover. Du bist Bridget.",
+    "zitat": {
+      "original": "I like you very much. Just as you are.",
+      "tr": "Senden çok hoşlanıyorum. Olduğun gibi.",
+      "de": "Ich mag dich sehr. So wie du bist."
+    },
+    "zeilen": [
+      {
+        "sprecher": "Una",
+        "tr": "Bridget! Hâlâ bekâr mısın?",
+        "de": "Bridget! Immer noch Single?"
+      },
+      {
+        "sprecher": "Bridget",
+        "tr": "Evet, bekârım. Ama çok mutluyum!",
+        "de": "Ja, ich bin Single. Aber ich bin sehr glücklich!",
+        "ich": true,
+        "falsch": [
+          "Evet, bekârsın. Ama çok mutlusun!",
+          "Hayır, bekâr değilsin!"
+        ]
+      },
+      {
+        "sprecher": "Una",
+        "tr": "Mutlu musun? Gerçekten mi?",
+        "de": "Glücklich? Wirklich?"
+      },
+      {
+        "sprecher": "Bridget",
+        "tr": "Evet! Hasta değilim, üzgün değilim – sadece bekârım!",
+        "de": "Ja! Ich bin nicht krank, ich bin nicht traurig – ich bin nur Single!",
+        "ich": true,
+        "falsch": [
+          "Evet! Hasta değilsin, üzgün değilsin – sadece bekârsın!",
+          "Evet! Hastayım, üzgünüm – sadece evliyim!"
+        ]
+      },
+      {
+        "sprecher": "Mark",
+        "tr": "Bridget… senden çok hoşlanıyorum. Olduğun gibi.",
+        "de": "Bridget … ich mag dich sehr. So wie du bist."
+      },
+      {
+        "sprecher": "Bridget",
+        "tr": "Ah… Teşekkür ederim, Mark.",
+        "de": "Oh … Danke, Mark.",
+        "ich": true,
+        "falsch": [
+          "Güle güle, Mark.",
+          "Afiyet olsun, Mark."
+        ]
+      }
+    ],
+    "umgangssprache": [
+      {
+        "tr": "hâlâ",
+        "de": "immer noch",
+        "erklaerung": "Klingt in dieser Frage leicht vorwurfsvoll – ganz wie bei Tante Una."
+      },
+      {
+        "tr": "Gerçekten mi?",
+        "de": "Echt jetzt?",
+        "erklaerung": "Ungläubiges Nachfragen – sehr häufig."
+      },
+      {
+        "tr": "Senden hoşlanıyorum.",
+        "de": "Ich mag dich.",
+        "erklaerung": "Vorsichtiger als Seni seviyorum (Ich liebe dich) – passend zum Verlieben."
+      }
+    ]
+  },
+  {
+    "id": "u02-f07",
+    "titel": "Nicht mehr in Kansas",
+    "film": "Der Zauberer von Oz",
+    "jahr": 1939,
+    "inspiration": "Ein Wirbelsturm hat Dorothys Haus in ein buntes Zauberland geweht. Die gute Hexe Glinda will wissen, wer sie ist. Du bist Dorothy.",
+    "zitat": {
+      "original": "Toto, I've a feeling we're not in Kansas anymore.",
+      "tr": "Toto, sanırım artık Kansas'ta değiliz.",
+      "de": "Toto, ich hab das Gefühl, wir sind nicht mehr in Kansas."
+    },
+    "zeilen": [
+      {
+        "sprecher": "Dorothy",
+        "tr": "Toto, sanırım artık Kansas'ta değiliz.",
+        "de": "Toto, ich glaube, wir sind nicht mehr in Kansas.",
+        "ich": true,
+        "falsch": [
+          "Toto, sanırım artık Kansas'ta değilsin.",
+          "Toto, sanırım artık Kansas'ta değilsiniz."
+        ]
+      },
+      {
+        "sprecher": "Glinda",
+        "tr": "Merhaba! Sen iyi bir cadı mısın, yoksa kötü bir cadı mı?",
+        "de": "Hallo! Bist du eine gute Hexe oder eine böse Hexe?"
+      },
+      {
+        "sprecher": "Dorothy",
+        "tr": "Ben cadı değilim! Ben Dorothy. Kansaslıyım.",
+        "de": "Ich bin keine Hexe! Ich bin Dorothy. Ich komme aus Kansas.",
+        "ich": true,
+        "falsch": [
+          "Ben cadı değilsin! Ben Dorothy. Kansaslısın.",
+          "Ben cadıyım! Ben Dorothy. Kansaslıyım."
+        ]
+      },
+      {
+        "sprecher": "Glinda",
+        "tr": "Kansas mı? Büyük bir şehir mi?",
+        "de": "Kansas? Ist das eine große Stadt?"
+      },
+      {
+        "sprecher": "Dorothy",
+        "tr": "Hayır, küçük bir köy. Ama… ev gibisi yok!",
+        "de": "Nein, ein kleines Dorf. Aber … daheim ist's am schönsten!",
+        "ich": true,
+        "falsch": [
+          "Evet, çok büyük bir şehir!",
+          "Hayır, büyük bir ülke."
+        ]
+      }
+    ],
+    "umgangssprache": [
+      {
+        "tr": "artık … değil",
+        "de": "nicht mehr",
+        "erklaerung": "artık = jetzt, nun. Zusammen mit değil: nicht mehr."
+      },
+      {
+        "tr": "sanırım",
+        "de": "ich glaube / schätze ich",
+        "erklaerung": "Sehr häufig, um eine Aussage abzuschwächen."
+      },
+      {
+        "tr": "Ev gibisi yok!",
+        "de": "Daheim ist's am schönsten!",
+        "erklaerung": "Wörtlich: „Es gibt nichts wie das Zuhause.“"
+      }
+    ]
+  },
+  {
+    "id": "u02-f08",
+    "titel": "Bond. James Bond.",
+    "film": "James Bond jagt Dr. No",
+    "jahr": 1962,
+    "inspiration": "Am Spieltisch eines Londoner Clubs stellt sich zum ersten Mal ein Agent vor, der die Kinogeschichte prägen wird. Du bist Bond.",
+    "zitat": {
+      "original": "Bond. James Bond.",
+      "tr": "Bond. James Bond.",
+      "de": "Bond. James Bond."
+    },
+    "zeilen": [
+      {
+        "sprecher": "Sylvia",
+        "tr": "Adınız ne, bayım?",
+        "de": "Wie heißen Sie, mein Herr?"
+      },
+      {
+        "sprecher": "Bond",
+        "tr": "Bond. James Bond.",
+        "de": "Bond. James Bond.",
+        "ich": true,
+        "falsch": [
+          "James. Bond James.",
+          "Adınız ne?"
+        ]
+      },
+      {
+        "sprecher": "Sylvia",
+        "tr": "Nerelisiniz, Bay Bond? Amerikalı mısınız?",
+        "de": "Woher kommen Sie, Mr. Bond? Sind Sie Amerikaner?"
+      },
+      {
+        "sprecher": "Bond",
+        "tr": "Hayır, Amerikalı değilim. İngilizim.",
+        "de": "Nein, ich bin kein Amerikaner. Ich bin Engländer.",
+        "ich": true,
+        "falsch": [
+          "Hayır, Amerikalı değilsiniz. İngilizsiniz.",
+          "Evet, Amerikalıyım. İngiliz değilim."
+        ]
+      },
+      {
+        "sprecher": "Sylvia",
+        "tr": "Ne iş yapıyorsunuz?",
+        "de": "Was machen Sie beruflich?"
+      },
+      {
+        "sprecher": "Bond",
+        "tr": "Ben… memurum. Devlet memuruyum.",
+        "de": "Ich bin … Beamter. Staatsbeamter.",
+        "ich": true,
+        "falsch": [
+          "Ben… memursun. Devlet memurusun.",
+          "Sen… memurum. Devlet memuruyum."
+        ]
+      },
+      {
+        "sprecher": "Sylvia",
+        "tr": "Gerçekten mi? Çok ilginç…",
+        "de": "Wirklich? Sehr interessant …"
+      },
+      {
+        "sprecher": "Bond",
+        "tr": "Martini, lütfen. Çalkalanmış, karıştırılmamış.",
+        "de": "Martini, bitte. Geschüttelt, nicht gerührt.",
+        "ich": true,
+        "falsch": [
+          "Bir çay, lütfen. Şekersiz.",
+          "Bir süt, lütfen."
+        ]
+      }
+    ],
+    "umgangssprache": [
+      {
+        "tr": "bayım",
+        "de": "mein Herr",
+        "erklaerung": "Sehr förmlich, fast altmodisch. Im Alltag eher beyefendi – oder Bey nach dem Vornamen: Ali Bey."
+      },
+      {
+        "tr": "devlet memuru",
+        "de": "Staatsbeamter",
+        "erklaerung": "devlet = Staat. Bonds Tarnung – eigentlich ist er Geheimagent (gizli ajan)."
+      },
+      {
+        "tr": "Çalkalanmış, karıştırılmamış.",
+        "de": "Geschüttelt, nicht gerührt.",
+        "erklaerung": "Der berühmteste Bestellwunsch der Filmgeschichte – Bonds Markenzeichen."
+      }
+    ],
+    "pruefen": "„Çalkalanmış, karıştırılmamış“ – übliche türkische Wiedergabe?"
+  }
+]

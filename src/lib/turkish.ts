@@ -11,8 +11,10 @@ export const VOKALE = 'aeıioöuü'
 const HELL = 'eiöü' // vordere Vokale (e-Vokale)
 const HARTE_KONSONANTEN = 'fstkçşhp' // Merkwort: "fıstıkçı şahap"
 
+const ZIRKUMFLEX: Record<string, string> = { â: 'a', î: 'i', û: 'u' }
+
 export function letzterVokal(wort: string): string | null {
-  const w = trLower(wort)
+  const w = trLower(wort).replace(/[âîû]/g, (z) => ZIRKUMFLEX[z])
   for (let i = w.length - 1; i >= 0; i--) {
     if (VOKALE.includes(w[i])) return w[i]
   }

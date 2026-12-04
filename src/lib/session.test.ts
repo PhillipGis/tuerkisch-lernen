@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { ALLE_LEKTIONEN, VOCAB } from './content'
 import { wortImSatz, wortPosition } from './exercises'
-import { aufwaermen, gruppieren, neueSession, zweiteChance, type Step } from './session'
+import { aufwaermen, bekannterPool, gruppieren, neueSession, zweiteChance, type Step } from './session'
 import { neueKarte, wiederhole, type Card } from './srs'
 
 const HEUTE = '2026-12-10'
@@ -74,6 +74,19 @@ describe('Zweite Chance', () => {
   it('keine zweite Chance für Bonus-Szenen und Wiederholungen', () => {
     expect(zweiteChance({ key: 'x', phase: 'bonus', ex: { typ: 'film', filmId: 'u01-f01' } })).toEqual([])
     expect(zweiteChance({ key: 'x', phase: 'neu', ex: { typ: 'luecke', satz: 'ev___', loesung: 'ler' }, nochmal: true })).toEqual([])
+  })
+})
+
+describe('Ablenker', () => {
+  it('stammen nur aus Lektionen, die man schon kennt', () => {
+    const lektion1 = new Set(ALLE_LEKTIONEN.find((l) => l.id === 'u02-l01')!.neu)
+    const pool = bekannterPool(VOCAB.get('asci')!)
+    expect(pool.length).toBe(lektion1.size)
+    for (const v of pool) expect(lektion1.has(v.id), v.id).toBe(true)
+    for (let i = 0; i < 20; i++) {
+      const [s] = zweiteChance({ key: 'x', phase: 'neu', ex: { typ: 'karte', vocabId: 'asci' }, cardId: 'v:asci' })
+      if (s.ex.typ === 'mc') for (const o of s.ex.optionen) expect([...pool].some((v) => v.tr === o || v.de === o), o).toBe(true)
+    }
   })
 })
 

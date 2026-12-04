@@ -1,6 +1,6 @@
 [
   { "id": "u01", "nr": 1, "titel": "Merhaba!", "thema": "Begrüßen & sich vorstellen", "grammatik": ["Alphabet & Aussprache", "Vokalharmonie (2- und 4-fach)", "Satzbau: Verb am Ende"], "wortfelder": "Grüße, Höflichkeit, Pronomen, erste Alltagswörter", "verfuegbar": true },
-  { "id": "u02", "nr": 2, "titel": "Wer bist du?", "thema": "Herkunft, Länder, Berufe", "grammatik": ["Personalendungen „sein“ (-im, -sin …)", "Verneinung mit değil"], "wortfelder": "Länder, Nationalitäten, Sprachen, Berufe", "verfuegbar": false },
+  { "id": "u02", "nr": 2, "titel": "Wer bist du?", "thema": "Herkunft, Länder, Berufe", "grammatik": ["Personalendungen „sein“ (-im, -sin …)", "Verneinung mit değil"], "wortfelder": "Länder, Nationalitäten, Sprachen, Berufe", "verfuegbar": true },
   { "id": "u03", "nr": 3, "titel": "Was ist das?", "thema": "Dinge um mich herum", "grammatik": ["Fragepartikel mi/mı/mu/mü", "bu/şu/o", "Fragewörter ne, kim"], "wortfelder": "Gegenstände, Farben, Adjektive", "verfuegbar": false },
   { "id": "u04", "nr": 4, "titel": "Zahlen & Einkaufen", "thema": "Markt, Preise", "grammatik": ["Zahlen bis 1000", "var / yok", "Plural -ler/-lar"], "wortfelder": "Obst, Gemüse, Lebensmittel, Mengen, Geld", "verfuegbar": false },
   { "id": "u05", "nr": 5, "titel": "Mein Zuhause", "thema": "Wohnen & Stadt", "grammatik": ["Lokativ -de/-da/-te/-ta", "nerede?"], "wortfelder": "Zimmer, Möbel, Orte in der Stadt", "verfuegbar": false },
