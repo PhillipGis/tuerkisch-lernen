@@ -1,0 +1,91 @@
+[
+  {
+    "id": "u01-d1",
+    "titel": "Am Morgen",
+    "situation": "Ayşe und Mehmet treffen sich morgens im Treppenhaus. Du bist Mehmet.",
+    "zeilen": [
+      { "sprecher": "Ayşe", "tr": "Günaydın, Mehmet!", "de": "Guten Morgen, Mehmet!" },
+      { "sprecher": "Mehmet", "tr": "Günaydın, Ayşe! Nasılsın?", "de": "Guten Morgen, Ayşe! Wie geht's dir?", "ich": true, "falsch": ["İyi geceler, Ayşe!", "Güle güle, Ayşe!"] },
+      { "sprecher": "Ayşe", "tr": "İyiyim, teşekkür ederim. Sen nasılsın?", "de": "Mir geht's gut, danke. Und dir?" },
+      { "sprecher": "Mehmet", "tr": "Ben de iyiyim, teşekkürler.", "de": "Mir geht's auch gut, danke.", "ich": true, "falsch": ["Hoş geldin!", "Afiyet olsun!"] },
+      { "sprecher": "Ayşe", "tr": "İyi günler, hoşça kal!", "de": "Schönen Tag, tschüss!" },
+      { "sprecher": "Mehmet", "tr": "Güle güle!", "de": "Tschüss!", "ich": true, "falsch": ["Günaydın!", "Hoşça kal!"] }
+    ],
+    "fragen": [
+      { "frage": "Welche Tageszeit ist es?", "optionen": ["Morgen", "Abend", "Nacht"], "richtig": 0 },
+      { "frage": "Wie geht es Ayşe?", "optionen": ["gut", "es geht so", "nicht gut"], "richtig": 0 },
+      { "frage": "Wer geht weg?", "optionen": ["Ayşe", "Mehmet", "beide"], "richtig": 0 }
+    ]
+  },
+  {
+    "id": "u01-d2",
+    "titel": "Kennenlernen",
+    "situation": "Auf einer Feier. Can spricht Elif an. Du bist Elif.",
+    "zeilen": [
+      { "sprecher": "Can", "tr": "Merhaba! Benim adım Can. Adın ne?", "de": "Hallo! Ich heiße Can. Wie heißt du?" },
+      { "sprecher": "Elif", "tr": "Merhaba, benim adım Elif.", "de": "Hallo, ich heiße Elif.", "ich": true, "falsch": ["Merhaba, adın ne?", "Hoşça kal, Elif."] },
+      { "sprecher": "Can", "tr": "Memnun oldum, Elif.", "de": "Freut mich, Elif." },
+      { "sprecher": "Elif", "tr": "Ben de memnun oldum.", "de": "Mich auch.", "ich": true, "falsch": ["Ben de iyi geceler.", "Bu ne?"] },
+      { "sprecher": "Can", "tr": "Bu kim?", "de": "Wer ist das?" },
+      { "sprecher": "Elif", "tr": "Bu Ali. O benim arkadaşım.", "de": "Das ist Ali. Er ist mein Freund.", "ich": true, "falsch": ["Bu çay. Çok güzel.", "Evet, tamam."] },
+      { "sprecher": "Ali", "tr": "Merhaba Can!", "de": "Hallo Can!" }
+    ],
+    "fragen": [
+      { "frage": "Wie heißt der Mann, der Elif anspricht?", "optionen": ["Can", "Ali", "Mehmet"], "richtig": 0 },
+      { "frage": "Wer ist Ali?", "optionen": ["Elifs Freund", "Cans Lehrer", "Elifs Bruder"], "richtig": 0 }
+    ]
+  },
+  {
+    "id": "u01-d3",
+    "titel": "Im Café",
+    "situation": "Du kommst in ein kleines Café. Der Kellner begrüßt dich.",
+    "zeilen": [
+      { "sprecher": "Kellner", "tr": "Hoş geldiniz! Buyurun, çay mı, kahve mi?", "de": "Willkommen! Bitte schön, Tee oder Kaffee?" },
+      { "sprecher": "Ich", "tr": "Merhaba! Bir çay, lütfen.", "de": "Hallo! Einen Tee, bitte.", "ich": true, "falsch": ["Merhaba! Güle güle.", "Hayır, iyi geceler."] },
+      { "sprecher": "Kellner", "tr": "Su ister misiniz?", "de": "Möchten Sie Wasser?" },
+      { "sprecher": "Ich", "tr": "Hayır, teşekkürler.", "de": "Nein, danke.", "ich": true, "falsch": ["Hayır, rica ederim.", "Evet, hoşça kal."] },
+      { "sprecher": "Kellner", "tr": "Buyurun, çayınız. Afiyet olsun!", "de": "Bitte schön, Ihr Tee. Guten Appetit!" },
+      { "sprecher": "Ich", "tr": "Teşekkür ederim!", "de": "Danke!", "ich": true, "falsch": ["Özür dilerim!", "Günaydın!"] },
+      { "sprecher": "Kellner", "tr": "Rica ederim.", "de": "Gern geschehen." }
+    ],
+    "fragen": [
+      { "frage": "Was bestellt der Gast?", "optionen": ["Tee", "Kaffee", "Wasser"], "richtig": 0 },
+      { "frage": "Möchte der Gast Wasser?", "optionen": ["Nein", "Ja", "Ein bisschen"], "richtig": 0 }
+    ]
+  },
+  {
+    "id": "u01-d4",
+    "titel": "Im Sprachkurs",
+    "situation": "Erster Tag im Türkischkurs. Die Lehrerin begrüßt Lena. Du bist Lena.",
+    "zeilen": [
+      { "sprecher": "Lehrerin", "tr": "Merhaba! Adınız ne?", "de": "Hallo! Wie heißen Sie?" },
+      { "sprecher": "Lena", "tr": "Merhaba, benim adım Lena.", "de": "Hallo, ich heiße Lena.", "ich": true, "falsch": ["Merhaba, adınız ne?", "İyi geceler, Lena."] },
+      { "sprecher": "Lehrerin", "tr": "Memnun oldum, Lena. Nerelisiniz?", "de": "Freut mich, Lena. Woher kommen Sie?" },
+      { "sprecher": "Lena", "tr": "Avusturyalıyım.", "de": "Ich komme aus Österreich.", "ich": true, "falsch": ["Avusturya çok güzel mi?", "Ben öğretmen."] },
+      { "sprecher": "Lehrerin", "tr": "Türkçe biliyor musunuz?", "de": "Können Sie Türkisch?" },
+      { "sprecher": "Lena", "tr": "Biraz Türkçe biliyorum. Türkçe öğreniyorum.", "de": "Ich kann ein bisschen Türkisch. Ich lerne Türkisch.", "ich": true, "falsch": ["Hayır, Almanca öğretmen.", "Tamam, görüşürüz."] },
+      { "sprecher": "Lehrerin", "tr": "Çok güzel! Hoş geldiniz!", "de": "Sehr schön! Willkommen!" },
+      { "sprecher": "Lena", "tr": "Hoş bulduk!", "de": "Danke!", "ich": true, "falsch": ["Hoş geldin!", "Güle güle!"] }
+    ],
+    "fragen": [
+      { "frage": "Woher kommt Lena?", "optionen": ["aus Österreich", "aus Deutschland", "aus der Schweiz"], "richtig": 0 },
+      { "frage": "Wie gut kann Lena Türkisch?", "optionen": ["ein bisschen", "sehr gut", "gar nicht"], "richtig": 0 }
+    ]
+  },
+  {
+    "id": "u01-d5",
+    "titel": "Bis morgen!",
+    "situation": "Zeynep und du habt zusammen gelernt. Zeynep geht nach Hause.",
+    "zeilen": [
+      { "sprecher": "Zeynep", "tr": "Ben gidiyorum. Hoşça kal!", "de": "Ich gehe jetzt. Tschüss!" },
+      { "sprecher": "Ich", "tr": "Güle güle! Yarın görüşürüz.", "de": "Tschüss! Bis morgen.", "ich": true, "falsch": ["Hoş geldin! Yarın görüşürüz.", "Günaydın! İyi geceler."] },
+      { "sprecher": "Zeynep", "tr": "Tamam, yarın görüşürüz. Kendine iyi bak!", "de": "Okay, bis morgen. Pass auf dich auf!" },
+      { "sprecher": "Ich", "tr": "Sağ ol, sen de!", "de": "Danke, du auch!", "ich": true, "falsch": ["Rica ederim, ben de!", "Özür dilerim, sen de!"] }
+    ],
+    "fragen": [
+      { "frage": "Wann sehen sich die beiden wieder?", "optionen": ["morgen", "heute Abend", "nächste Woche"], "richtig": 0 },
+      { "frage": "Wer geht nach Hause?", "optionen": ["Zeynep", "ich", "beide"], "richtig": 0 }
+    ],
+    "pruefen": "„Sağ ol, sen de!“ als Antwort auf „Kendine iyi bak!“ – natürlich so?"
+  }
+]

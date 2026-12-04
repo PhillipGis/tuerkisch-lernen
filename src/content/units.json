@@ -1,0 +1,14 @@
+[
+  { "id": "u01", "nr": 1, "titel": "Merhaba!", "thema": "Begrüßen & sich vorstellen", "grammatik": ["Alphabet & Aussprache", "Vokalharmonie (2- und 4-fach)", "Satzbau: Verb am Ende"], "wortfelder": "Grüße, Höflichkeit, Pronomen, erste Alltagswörter", "verfuegbar": true },
+  { "id": "u02", "nr": 2, "titel": "Wer bist du?", "thema": "Herkunft, Länder, Berufe", "grammatik": ["Personalendungen „sein“ (-im, -sin …)", "Verneinung mit değil"], "wortfelder": "Länder, Nationalitäten, Sprachen, Berufe", "verfuegbar": false },
+  { "id": "u03", "nr": 3, "titel": "Was ist das?", "thema": "Dinge um mich herum", "grammatik": ["Fragepartikel mi/mı/mu/mü", "bu/şu/o", "Fragewörter ne, kim"], "wortfelder": "Gegenstände, Farben, Adjektive", "verfuegbar": false },
+  { "id": "u04", "nr": 4, "titel": "Zahlen & Einkaufen", "thema": "Markt, Preise", "grammatik": ["Zahlen bis 1000", "var / yok", "Plural -ler/-lar"], "wortfelder": "Obst, Gemüse, Lebensmittel, Mengen, Geld", "verfuegbar": false },
+  { "id": "u05", "nr": 5, "titel": "Mein Zuhause", "thema": "Wohnen & Stadt", "grammatik": ["Lokativ -de/-da/-te/-ta", "nerede?"], "wortfelder": "Zimmer, Möbel, Orte in der Stadt", "verfuegbar": false },
+  { "id": "u06", "nr": 6, "titel": "Meine Familie", "thema": "Familie & Alter", "grammatik": ["Possessivsuffixe", "Genitiv-Verbindungen", "„haben“ mit var"], "wortfelder": "Familie, Aussehen, Alter", "verfuegbar": false },
+  { "id": "u07", "nr": 7, "titel": "Mein Tag", "thema": "Uhrzeit & Tagesablauf", "grammatik": ["Präsens -iyor", "Uhrzeit", "Konsonantenwechsel t → d"], "wortfelder": "Alltagsverben, Wochentage, Tageszeiten", "verfuegbar": false },
+  { "id": "u08", "nr": 8, "titel": "Unterwegs", "thema": "Nach dem Weg fragen", "grammatik": ["Dativ -e/-a", "Ablativ -den/-dan", "Imperativ"], "wortfelder": "Verkehrsmittel, Richtungen, Orte", "verfuegbar": false },
+  { "id": "u09", "nr": 9, "titel": "Im Café & Restaurant", "thema": "Bestellen", "grammatik": ["Akkusativ -i", "istiyorum, lütfen", "Konsonantenwechsel p → b, ç → c, k → ğ"], "wortfelder": "Speisen, Getränke, Geschmack, Rechnung", "verfuegbar": false },
+  { "id": "u10", "nr": 10, "titel": "Freizeit & Hobbys", "thema": "Hobbys & Wetter", "grammatik": ["-mek/-mak + seviyorum", "ile / -le", "Häufigkeit"], "wortfelder": "Hobbys, Sport, Wetter, Jahreszeiten", "verfuegbar": false },
+  { "id": "u11", "nr": 11, "titel": "Gestern & Datum", "thema": "Was ich erlebt habe", "grammatik": ["Vergangenheit -di", "Datum & Monate"], "wortfelder": "Monate, Zeitangaben, Ereignisse, Urlaub", "verfuegbar": false },
+  { "id": "u12", "nr": 12, "titel": "Gefühle & Pläne", "thema": "Wie es mir geht, was ich vorhabe", "grammatik": ["Futur -ecek/-acak", "Wiederholung der Fälle"], "wortfelder": "Gefühle, Gesundheit, Pläne, Glückwünsche", "verfuegbar": false }
+]

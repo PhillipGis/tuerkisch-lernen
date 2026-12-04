@@ -1,0 +1,1085 @@
+/* ---------- Farben & Themes ---------- */
+:root {
+  --bg: #fffaf5;
+  --karte: #ffffff;
+  --text: #1f1d2b;
+  --leise: #6b6878;
+  --rand: #ece6df;
+  --primaer: #d62839;
+  --primaer-text: #ffffff;
+  --primaer-hell: #fde8ea;
+  --akzent: #1b998b;
+  --richtig: #2e9e5b;
+  --richtig-hell: #e3f6ea;
+  --fast: #d98e04;
+  --fast-hell: #fff3d6;
+  --falsch: #d1495b;
+  --falsch-hell: #fde6e9;
+  --schatten: 0 2px 10px rgba(40, 20, 10, 0.06);
+  --radius: 16px;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme='system'] {
+    --bg: #15141c;
+    --karte: #201f2a;
+    --text: #f2f0f7;
+    --leise: #a8a5b6;
+    --rand: #33313f;
+    --primaer: #ef5466;
+    --primaer-hell: #3a1f27;
+    --richtig-hell: #173525;
+    --fast-hell: #3a2f12;
+    --falsch-hell: #3d1b22;
+    --schatten: none;
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dunkel'] {
+  --bg: #15141c;
+  --karte: #201f2a;
+  --text: #f2f0f7;
+  --leise: #a8a5b6;
+  --rand: #33313f;
+  --primaer: #ef5466;
+  --primaer-hell: #3a1f27;
+  --richtig-hell: #173525;
+  --fast-hell: #3a2f12;
+  --falsch-hell: #3d1b22;
+  --schatten: none;
+  color-scheme: dark;
+}
+
+/* ---------- Grundlagen ---------- */
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  font-size: 18px;
+  line-height: 1.45;
+}
+h1 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+h2 {
+  font-size: 1.2rem;
+  margin: 0 0 0.4rem;
+}
+h3 {
+  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+}
+p {
+  margin: 0.4rem 0;
+}
+.leise {
+  color: var(--leise);
+}
+.klein {
+  font-size: 0.85rem;
+}
+.mitte {
+  text-align: center;
+}
+.laden {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  color: var(--leise);
+}
+
+.app main,
+.session {
+  max-width: 600px;
+  margin: 0 auto;
+}
+.seite {
+  padding: calc(env(safe-area-inset-top) + 16px) 16px calc(96px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.kopf {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+.kopf h1 {
+  flex: 1;
+}
+
+/* ---------- Karten ---------- */
+.karte {
+  background: var(--karte);
+  border: 1px solid var(--rand);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--schatten);
+}
+.karte.hinweis {
+  border-color: var(--primaer);
+  background: var(--primaer-hell);
+}
+.notiz {
+  background: var(--fast-hell);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+}
+.badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: var(--rand);
+  font-size: 0.85rem;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  appearance: none;
+  border: 1px solid var(--rand);
+  background: var(--karte);
+  color: var(--text);
+  border-radius: 14px;
+  min-height: 48px;
+  padding: 10px 16px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn:disabled {
+  opacity: 0.5;
+}
+.btn.primary {
+  background: var(--primaer);
+  border-color: var(--primaer);
+  color: var(--primaer-text);
+}
+.btn.gross {
+  width: 100%;
+  min-height: 56px;
+  font-size: 1.1rem;
+}
+.btn.link {
+  background: none;
+  border: none;
+  color: var(--leise);
+  text-decoration: underline;
+  font-weight: 500;
+}
+.btn.icon {
+  min-width: 48px;
+  padding: 0;
+  font-size: 1.2rem;
+}
+.btn.richtig {
+  background: var(--richtig);
+  border-color: var(--richtig);
+  color: #fff;
+}
+.btn.fast {
+  background: var(--fast);
+  border-color: var(--fast);
+  color: #fff;
+}
+.btn.falsch {
+  background: var(--falsch);
+  border-color: var(--falsch);
+  color: #fff;
+}
+.aktionen {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 8px;
+}
+.aktionen.reihe {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.aktionen.reihe .btn {
+  flex: 1;
+}
+
+.audio-btn {
+  border: none;
+  background: var(--primaer-hell);
+  color: var(--text);
+  border-radius: 99px;
+  width: 40px;
+  height: 40px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  vertical-align: middle;
+  margin-left: 4px;
+  flex-shrink: 0;
+}
+.audio-btn.gross {
+  width: 64px;
+  height: 64px;
+  font-size: 1.7rem;
+}
+.audio-btn.spielt {
+  animation: puls 0.8s infinite;
+}
+@keyframes puls {
+  50% {
+    transform: scale(1.1);
+  }
+}
+.audio-zeile {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+/* ---------- Balken ---------- */
+.balken {
+  height: 10px;
+  background: var(--rand);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.balken > div {
+  height: 100%;
+  background: var(--akzent);
+  border-radius: 99px;
+  transition: width 0.4s;
+}
+
+/* ---------- Startseite ---------- */
+.level-chip {
+  background: var(--primaer);
+  color: var(--primaer-text);
+  font-weight: 700;
+  border-radius: 99px;
+  padding: 4px 12px;
+}
+.streak-zahl {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.streak-zahl strong {
+  font-size: 1.6rem;
+}
+.flamme {
+  font-size: 2.4rem;
+  filter: grayscale(1);
+  opacity: 0.5;
+}
+.flamme.an {
+  filter: none;
+  opacity: 1;
+}
+.woche {
+  display: flex;
+  justify-content: space-between;
+  margin: 14px 0 10px;
+}
+.tag {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.8rem;
+  color: var(--leise);
+}
+.tag-punkt {
+  width: 36px;
+  height: 36px;
+  border-radius: 99px;
+  border: 2px solid var(--rand);
+  display: grid;
+  place-items: center;
+  font-size: 0.95rem;
+}
+.tag.gelernt .tag-punkt {
+  background: var(--richtig);
+  border-color: var(--richtig);
+  color: #fff;
+}
+.tag.geschuetzt .tag-punkt {
+  background: var(--fast-hell);
+  border-color: var(--fast);
+}
+.tag.heute .tag-punkt {
+  outline: 3px solid var(--primaer);
+  outline-offset: 2px;
+}
+.wochenziel span {
+  font-size: 0.9rem;
+  color: var(--leise);
+}
+.wochenziel .balken {
+  margin-bottom: 4px;
+}
+.cta h2 {
+  font-size: 1.25rem;
+}
+.ablauf {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.zeile {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+/* ---------- Tabbar ---------- */
+.tabbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  background: var(--karte);
+  border-top: 1px solid var(--rand);
+  padding-bottom: env(safe-area-inset-bottom);
+  z-index: 10;
+}
+.tabbar button {
+  flex: 1;
+  background: none;
+  border: none;
+  color: var(--leise);
+  font: inherit;
+  font-size: 0.75rem;
+  padding: 8px 0 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-height: 60px;
+  cursor: pointer;
+}
+.tabbar button.aktiv {
+  color: var(--primaer);
+  font-weight: 700;
+}
+.tab-icon {
+  font-size: 1.4rem;
+}
+
+/* ---------- Session ---------- */
+.session {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.session-kopf {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: calc(env(safe-area-inset-top) + 8px) 12px 8px;
+  border-bottom: 1px solid var(--rand);
+}
+.phasen {
+  flex: 1;
+  display: flex;
+  gap: 4px;
+}
+.phase-balken {
+  height: 8px;
+  border-radius: 99px;
+  background: var(--rand);
+  overflow: hidden;
+}
+.phase-balken > div {
+  height: 100%;
+  background: var(--akzent);
+  transition: width 0.3s;
+}
+.phase-name {
+  font-size: 0.68rem;
+  color: var(--leise);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.phase.aktiv .phase-name {
+  color: var(--text);
+  font-weight: 700;
+}
+.timer {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+  color: var(--leise);
+  min-width: 58px;
+  text-align: right;
+}
+.timer-balken {
+  height: 4px;
+  background: var(--rand);
+  border-radius: 99px;
+  margin-top: 3px;
+  overflow: hidden;
+}
+.timer-balken > div {
+  height: 100%;
+  background: var(--primaer);
+}
+.nochmal-hinweis {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--fast);
+  padding-top: 8px;
+}
+.session-inhalt {
+  flex: 1;
+  padding: 16px 16px calc(24px + env(safe-area-inset-bottom));
+}
+.uebung {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.uebung-typ {
+  font-size: 0.85rem;
+  color: var(--leise);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.frage {
+  font-size: 1.25rem;
+}
+.tr-gross {
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 8px 0;
+}
+.optionen {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.optionen.reihe {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.optionen.reihe .option {
+  min-width: 72px;
+  text-align: center;
+  font-size: 1.3rem;
+}
+.option {
+  appearance: none;
+  text-align: left;
+  font: inherit;
+  font-size: 1.1rem;
+  background: var(--karte);
+  color: var(--text);
+  border: 2px solid var(--rand);
+  border-bottom-width: 4px;
+  border-radius: 14px;
+  padding: 14px 16px;
+  min-height: 56px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.option:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+.option.richtig {
+  border-color: var(--richtig);
+  background: var(--richtig-hell);
+}
+.option.falsch {
+  border-color: var(--falsch);
+  background: var(--falsch-hell);
+}
+.option.aus {
+  opacity: 0.5;
+}
+.option:disabled {
+  color: var(--text);
+}
+
+/* Feedback-Leiste */
+.feedback {
+  border-radius: var(--radius);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  animation: hoch 0.2s ease-out;
+}
+@keyframes hoch {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+}
+.feedback.richtig {
+  background: var(--richtig-hell);
+  border: 2px solid var(--richtig);
+}
+.feedback.fast {
+  background: var(--fast-hell);
+  border: 2px solid var(--fast);
+}
+.feedback.falsch {
+  background: var(--falsch-hell);
+  border: 2px solid var(--falsch);
+}
+.feedback-titel {
+  font-weight: 800;
+  font-size: 1.15rem;
+}
+.feedback-hinweis {
+  font-size: 0.95rem;
+}
+
+/* Eingabe */
+.tr-input input {
+  width: 100%;
+  font: inherit;
+  font-size: 1.2rem;
+  padding: 14px;
+  border-radius: 14px;
+  border: 2px solid var(--rand);
+  background: var(--karte);
+  color: var(--text);
+}
+.tr-input input:focus {
+  outline: none;
+  border-color: var(--akzent);
+}
+.zeichen-leiste {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+.zeichen-leiste button {
+  flex: 1;
+  min-height: 48px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border-radius: 10px;
+  border: 1px solid var(--rand);
+  background: var(--karte);
+  color: var(--text);
+  touch-action: manipulation;
+}
+.zeichen-leiste button:active {
+  background: var(--primaer-hell);
+}
+
+/* Wortkarte */
+.wortkarte,
+.flipkarte {
+  background: var(--karte);
+  border: 1px solid var(--rand);
+  border-radius: var(--radius);
+  padding: 20px 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: var(--schatten);
+}
+.flipkarte {
+  font: inherit;
+  color: var(--text);
+  min-height: 200px;
+  justify-content: center;
+  cursor: pointer;
+}
+.wort-tr {
+  font-size: 2rem;
+  font-weight: 800;
+}
+.wort-de {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+.wort-typ {
+  font-size: 0.8rem;
+  color: var(--leise);
+}
+.beispiel {
+  border-top: 1px solid var(--rand);
+  padding-top: 10px;
+  margin-top: 4px;
+}
+.bewertung {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+  gap: 8px;
+}
+.bewertung .btn {
+  padding: 8px 4px;
+}
+
+/* Lückentext */
+.luecke-satz {
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 12px 0;
+}
+.luecke {
+  display: inline-block;
+  min-width: 2.5em;
+  border-bottom: 3px dashed var(--akzent);
+  color: var(--akzent);
+}
+.luecke.richtig {
+  color: var(--richtig);
+  border-color: var(--richtig);
+}
+.luecke.fast {
+  color: var(--fast);
+  border-color: var(--fast);
+}
+.luecke.falsch {
+  color: var(--falsch);
+  border-color: var(--falsch);
+  text-decoration: line-through;
+}
+
+/* Wörter ordnen */
+.ordnen-ziel {
+  min-height: 72px;
+  border-bottom: 2px solid var(--rand);
+  padding: 8px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.ordnen-ziel.richtig {
+  border-color: var(--richtig);
+}
+.ordnen-ziel.falsch {
+  border-color: var(--falsch);
+}
+.ordnen-vorrat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  padding: 8px 0;
+}
+.kachel {
+  font: inherit;
+  font-size: 1.15rem;
+  padding: 10px 14px;
+  min-height: 48px;
+  border-radius: 12px;
+  border: 2px solid var(--rand);
+  border-bottom-width: 4px;
+  background: var(--karte);
+  color: var(--text);
+  touch-action: manipulation;
+}
+.kachel.benutzt {
+  visibility: hidden;
+}
+
+/* Grammatik */
+.grammatik-karte {
+  background: var(--karte);
+  border: 1px solid var(--rand);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.tabelle {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+  font-size: 0.95rem;
+}
+.tabelle th,
+.tabelle td {
+  border-bottom: 1px solid var(--rand);
+  padding: 8px 6px;
+  text-align: left;
+}
+.tabelle th {
+  color: var(--leise);
+  font-weight: 600;
+}
+.beispiele {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.bsp-tr {
+  font-weight: 700;
+}
+.punkte {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+.punkte span {
+  width: 8px;
+  height: 8px;
+  border-radius: 99px;
+  background: var(--rand);
+}
+.punkte span.aktiv {
+  background: var(--primaer);
+}
+
+/* Dialog */
+.dialog {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sprechblase {
+  background: var(--karte);
+  border: 1px solid var(--rand);
+  border-radius: 16px 16px 16px 4px;
+  padding: 10px 12px;
+  max-width: 88%;
+}
+.sprechblase.ich {
+  align-self: flex-end;
+  background: var(--primaer-hell);
+  border-radius: 16px 16px 4px 16px;
+}
+.sprechblase.tippt {
+  opacity: 0.6;
+}
+.sprecher {
+  font-size: 0.8rem;
+  color: var(--leise);
+  font-weight: 700;
+}
+.verdeckt {
+  letter-spacing: 0.2em;
+  color: var(--leise);
+}
+.aktiv-zeile .sprechblase {
+  border-color: var(--akzent);
+  box-shadow: 0 0 0 2px var(--akzent);
+}
+.schalter-reihe {
+  display: flex;
+  gap: 16px;
+  font-size: 0.95rem;
+}
+.schalter-reihe input,
+.schalter input {
+  width: 22px;
+  height: 22px;
+  vertical-align: middle;
+}
+.hoert {
+  text-align: center;
+  font-size: 1.2rem;
+  animation: puls 1s infinite;
+}
+
+/* Zusammenfassung / Statistik */
+.gross-emoji {
+  font-size: 4rem;
+}
+.riesig {
+  font-size: 3rem;
+  font-weight: 800;
+}
+.kacheln-stat {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.kacheln-stat > div {
+  background: var(--karte);
+  border: 1px solid var(--rand);
+  border-radius: var(--radius);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.kacheln-stat strong {
+  font-size: 1.5rem;
+}
+.kacheln-stat span {
+  font-size: 0.85rem;
+  color: var(--leise);
+}
+.stapel {
+  display: flex;
+  height: 16px;
+  border-radius: 99px;
+  overflow: hidden;
+  background: var(--rand);
+  margin: 8px 0;
+}
+.sicher {
+  background: var(--richtig);
+}
+.lernend {
+  background: var(--akzent);
+  opacity: 0.7;
+}
+.neu {
+  background: var(--fast);
+}
+.rest {
+  background: var(--rand);
+}
+.legende {
+  display: flex;
+  gap: 14px;
+  font-size: 0.85rem;
+  flex-wrap: wrap;
+}
+.legende i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  margin-right: 4px;
+}
+.thema-zeile {
+  margin-bottom: 10px;
+}
+.saeulen {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 140px;
+}
+.saeule {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+}
+.saeule-balken {
+  width: 100%;
+  background: var(--rand);
+  border-radius: 6px 6px 0 0;
+  min-height: 2px;
+}
+.saeule-balken.gelernt {
+  background: var(--akzent);
+}
+.saeule-wert {
+  font-size: 0.65rem;
+  color: var(--leise);
+}
+.saeule-tag {
+  font-size: 0.7rem;
+  color: var(--leise);
+}
+
+/* Lernpfad */
+.pfad {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.einheit {
+  background: var(--karte);
+  border: 1px solid var(--rand);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.einheit.gesperrt {
+  opacity: 0.6;
+}
+.einheit.frei {
+  border: 2px solid var(--primaer);
+}
+.einheit.bestanden {
+  border: 2px solid var(--richtig);
+}
+.einheit-kopf {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.einheit-nr {
+  width: 48px;
+  height: 48px;
+  border-radius: 99px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 1.2rem;
+  background: var(--rand);
+  flex-shrink: 0;
+}
+.einheit.frei .einheit-nr {
+  background: var(--primaer);
+  color: var(--primaer-text);
+}
+.einheit.bestanden .einheit-nr {
+  background: var(--richtig);
+  color: #fff;
+}
+.einheit-grammatik {
+  font-size: 0.9rem;
+}
+.lektionen {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.lektionen li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.lek-status {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: 99px;
+  border: 2px solid var(--rand);
+  display: grid;
+  place-items: center;
+  font-size: 0.85rem;
+}
+.lektionen li.ok .lek-status {
+  background: var(--richtig);
+  border-color: var(--richtig);
+  color: #fff;
+}
+.lektionen li.naechste .lek-status {
+  border-color: var(--primaer);
+  color: var(--primaer);
+}
+.test-zeile {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+}
+.wortliste {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.wortliste li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--rand);
+}
+.stufe {
+  font-size: 0.75rem;
+  border-radius: 99px;
+  padding: 2px 8px;
+  color: #fff;
+}
+.aufklapp summary {
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 32px;
+}
+.aufklapp .grammatik-karte {
+  margin-top: 10px;
+}
+.aufklapp-klein {
+  margin-top: 10px;
+}
+.aufklapp-klein summary {
+  color: var(--leise);
+  cursor: pointer;
+}
+
+/* Formulare */
+.feld {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 10px 0;
+}
+.feld input[type='range'] {
+  width: 100%;
+  height: 32px;
+  accent-color: var(--primaer);
+}
+.feld input[type='time'],
+.feld select {
+  font: inherit;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--rand);
+  background: var(--karte);
+  color: var(--text);
+  min-height: 48px;
+}
+.schalter {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 12px 0 0;
+}
+.segment {
+  display: flex;
+  border: 1px solid var(--rand);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.segment button {
+  flex: 1;
+  min-height: 48px;
+  border: none;
+  background: var(--karte);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.95rem;
+}
+.segment button.aktiv {
+  background: var(--primaer);
+  color: var(--primaer-text);
+  font-weight: 700;
+}
+.tr-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
