@@ -103,11 +103,21 @@ export function Heute() {
           </>
         ) : (
           <>
-            <h2>Deine 20 Minuten für heute</h2>
+            <h2>Dein Lernplan für heute</h2>
             <ul className="ablauf">
-              <li>🔁 Wiederholung {faellig > 0 ? `· ${faellig} fällig` : '· nichts fällig'}</li>
-              <li>🆕 Neuer Stoff {naechsteLektion ? `· ${naechsteLektion.titel}` : '· Extra-Training'}</li>
-              <li>💬 Anwenden · Dialog & Sätze</li>
+              <li>
+                🔥 <strong>Aufwärmen</strong> · ca. 5 Min{' '}
+                <span className="leise">{store.karten.size === 0 ? '(ab morgen)' : faellig > 0 ? `· ${faellig} fällig` : '· Gelerntes auffrischen'}</span>
+              </li>
+              <li>
+                🆕 <strong>Neuer Stoff</strong> · ca. 12 Min <span className="leise">{naechsteLektion ? `· ${naechsteLektion.titel}` : '· Extra-Training'}</span>
+              </li>
+              <li>
+                💬 <strong>Anwenden</strong> · ca. 5 Min <span className="leise">· Dialog & Sätze</span>
+              </li>
+              <li>
+                🎬 <strong>Bonus</strong> · Filmszene
+              </li>
             </ul>
             <button
               className="btn primary gross"

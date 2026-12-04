@@ -11,7 +11,7 @@ export function NeuesWort({ ex, onDone }: ExProps<Extract<Exercise, { typ: 'kart
   const { settings } = useStore()
   const v = VOCAB.get(ex.vocabId)
   useEffect(() => {
-    if (v && settings.autoplay) sprich(v.tr)
+    if (v && settings.autoplay) sprich(v.tr, { auto: true })
   }, [v, settings.autoplay])
   if (!v) return <button className="btn primary gross" onClick={() => onDone('info')}>Weiter</button>
   return (
@@ -46,13 +46,13 @@ export function Karteikarte({ ex, onDone }: ExProps<Extract<Exercise, { typ: 'ka
   const v = VOCAB.get(ex.vocabId)
   const [umgedreht, setUmgedreht] = useState(false)
   useEffect(() => {
-    if (v && ex.richtung === 'tr-de') sprich(v.tr)
+    if (v && ex.richtung === 'tr-de') sprich(v.tr, { auto: true })
   }, [v, ex.richtung])
   if (!v) return <button className="btn primary gross" onClick={() => onDone('info')}>Weiter</button>
   const vorne = ex.richtung === 'tr-de' ? v.tr : v.de
   const umdrehen = () => {
     setUmgedreht(true)
-    sprich(v.tr)
+    sprich(v.tr, { auto: true })
   }
   return (
     <div className="uebung">
@@ -95,6 +95,40 @@ export function Karteikarte({ ex, onDone }: ExProps<Extract<Exercise, { typ: 'ka
           </div>
         </>
       )}
+    </div>
+  )
+}
+
+/** Mehrere neue Wörter auf einer Seite – jedes mit Beispielsatz */
+export function NeueWoerter({ ex, onDone }: ExProps<Extract<Exercise, { typ: 'woerter' }>>) {
+  const woerter = ex.vocabIds.map((id) => VOCAB.get(id)).filter((v): v is NonNullable<typeof v> => !!v)
+  return (
+    <div className="uebung">
+      <div className="uebung-typ">🆕 {woerter.length} neue Wörter</div>
+      <h2 className="frage">Lies und hör dir die Wörter an – jeweils mit Beispielsatz.</h2>
+      <div className="wortgruppe">
+        {woerter.map((v) => (
+          <div key={v.id} className="wortzeile">
+            <div className="wortzeile-kopf">
+              <div>
+                <span className="wz-tr" lang="tr">
+                  {v.tr}
+                </span>
+                <span className="wz-de">{v.de}</span>
+              </div>
+              <AudioButton text={v.tr} />
+            </div>
+            <div className="wz-satz">
+              <span lang="tr">{v.bsp.tr}</span> <AudioButton text={v.bsp.tr} />
+              <div className="leise">{v.bsp.de}</div>
+            </div>
+            {v.notiz && <div className="wz-notiz">💡 {v.notiz}</div>}
+          </div>
+        ))}
+      </div>
+      <button className="btn primary gross" onClick={() => onDone('info')}>
+        Weiter zum Üben
+      </button>
     </div>
   )
 }

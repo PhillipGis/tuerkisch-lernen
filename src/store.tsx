@@ -20,6 +20,8 @@ export interface Settings {
   erinnerung: string
   spracherkennung: boolean
   autoplay: boolean
+  /** Ohne Ton üben: kein automatisches Vorlesen, Hörübungen zeigen den Text */
+  ohneTon: boolean
   /** ausgeblendete Hinweise */
   ausgeblendet?: string[]
 }
@@ -40,6 +42,7 @@ export const STANDARD_SETTINGS: Settings = {
   erinnerung: '19:00',
   spracherkennung: true,
   autoplay: true,
+  ohneTon: false,
 }
 
 const LEER_PROGRESS: Progress = { xp: 0, abgeschlossen: [], tests: {}, sicherheit: {} }
@@ -61,7 +64,7 @@ interface Store {
   setSettings: (s: Partial<Settings>) => void
   starteTaeglich: () => Session
   starteTest: (unitId: string) => Session
-  antwort: (art: SessionArt, step: Step, ergebnis: Ergebnis | 'info', qualitaet?: number) => void
+  antwort: (art: SessionArt, step: Step, ergebnis: Ergebnis | 'info', qualitaet?: number, details?: Record<string, Ergebnis>) => void
   zeit: (art: SessionArt, sekunden: number) => void
   beenden: (art: SessionArt) => void
   verwerfen: (art: SessionArt) => void
@@ -124,7 +127,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const root = document.documentElement
     root.dataset.theme = settings.theme
-    sprachEinstellungen({ tempo: settings.tempo, stimme: settings.stimme })
+    sprachEinstellungen({ tempo: settings.tempo, stimme: settings.stimme, ohneTon: settings.ohneTon || !settings.autoplay })
   }, [settings])
 
   const setSettings = useCallback((s: Partial<Settings>) => {
@@ -187,7 +190,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     if (vorhanden && !vorhanden.fertig && vorhanden.datum === d) return vorhanden
     // Angefangene Lektion von gestern? Dann dieselbe Lektion neu zusammenstellen.
     const lesson = vorhanden && !vorhanden.fertig && vorhanden.lessonId ? (LESSONS.get(vorhanden.lessonId) ?? naechsteLektion) : naechsteLektion
-    const s = neueSession({ karten: [...ref.current.karten.values()], heute: d, lesson, freieUnits })
+    const s = neueSession({ karten: [...ref.current.karten.values()], heute: d, lesson, freieUnits, abgeschlossen: ref.current.progress.abgeschlossen })
     if (!ref.current.progress.gestartet) speichereProgress({ ...ref.current.progress, gestartet: d })
     speichereSession('taeglich', s)
     return s
@@ -201,57 +204,71 @@ export function AppProvider({ children }: { children: ReactNode }) {
     return s
   }, [])
 
-  const antwort = useCallback((art: SessionArt, step: Step, ergebnis: Ergebnis | 'info', qualitaet?: number) => {
-    let s = art === 'taeglich' ? ref.current.session : ref.current.test
-    if (!s || s.steps[s.index]?.key !== step.key) return
+  /** Spaced Repetition für eine Karte aktualisieren */
+  const karteAktualisieren = (cardId: string, ergebnis: Ergebnis, qualitaet: number | undefined, nurFehler: boolean) => {
     const d = toDateStr()
-    let xp = 0
-    s = { ...s, ergebnisse: { ...s.ergebnisse, [step.key]: ergebnis }, stats: { ...s.stats } }
+    const vorhanden = ref.current.karten.get(cardId)
+    // Am selben Tag schon geübt? Dann zählt nur noch ein Fehler (sonst würde das Intervall doppelt wachsen).
+    if (vorhanden?.zuletzt === d && ergebnis !== 'falsch') return
+    // Zusatzübung (noch nicht fällig): nur Fehler holen die Karte früher zurück
+    if (nurFehler && vorhanden && ergebnis !== 'falsch') return
+    const typ = cardId.startsWith('v:') ? 'vokabel' : 'satz'
+    const refId = cardId.slice(2)
+    const unit = typ === 'vokabel' ? VOCAB.get(refId)?.unit : SAETZE.get(refId)?.unit
+    if (!unit) return
+    const basis = vorhanden ?? neueKarte(typ, refId, unit, d)
+    const neu = wiederhole(basis, qualitaet ?? qualitaetAus(ergebnis), d)
+    const m = new Map(ref.current.karten)
+    m.set(neu.id, neu)
+    ref.current.karten = m
+    setKarten(m)
+    db.karteSpeichern(neu)
+  }
 
-    if (ergebnis !== 'info') {
-      s.stats[ergebnis]++
-      xp = XP[ergebnis]
-      s.stats.xp += xp
+  const antwort = useCallback(
+    (art: SessionArt, step: Step, ergebnis: Ergebnis | 'info', qualitaet?: number, details?: Record<string, Ergebnis>) => {
+      let s = art === 'taeglich' ? ref.current.session : ref.current.test
+      if (!s || s.steps[s.index]?.key !== step.key) return
+      let xp = 0
+      s = { ...s, ergebnisse: { ...s.ergebnisse, [step.key]: ergebnis }, stats: { ...s.stats } }
 
-      // Spaced Repetition (nicht bei Tests und nicht bei der zweiten Chance)
-      if (art === 'taeglich' && step.cardId && !step.nochmal) {
-        const vorhanden = ref.current.karten.get(step.cardId)
-        const [typ, refId] = [step.cardId.startsWith('v:') ? 'vokabel' : 'satz', step.cardId.slice(2)] as const
-        const unit = typ === 'vokabel' ? VOCAB.get(refId)?.unit : SAETZE.get(refId)?.unit
-        if (unit) {
-          const basis = vorhanden ?? neueKarte(typ, refId, unit, d)
-          const neu = wiederhole(basis, qualitaet ?? qualitaetAus(ergebnis), d)
-          const m = new Map(ref.current.karten)
-          m.set(neu.id, neu)
-          ref.current.karten = m
-          setKarten(m)
-          db.karteSpeichern(neu)
+      if (ergebnis !== 'info') {
+        s.stats[ergebnis]++
+        xp = step.phase === 'bonus' ? XP.bonus : XP[ergebnis]
+        s.stats.xp += xp
+
+        // Spaced Repetition (nicht bei Tests und nicht bei der zweiten Chance)
+        if (art === 'taeglich' && !step.nochmal) {
+          if (step.cardId) karteAktualisieren(step.cardId, ergebnis, qualitaet, !!step.extra)
+          if (details) for (const [vocabId, e] of Object.entries(details)) karteAktualisieren('v:' + vocabId, e, undefined, !!step.extra)
         }
+
+        // Sicherheit pro Grammatikthema (gleitender Mittelwert)
+        const thema = step.ex.thema
+        if (thema) {
+          const p = ref.current.progress
+          const alt = p.sicherheit[thema] ?? { wert: 0.5, n: 0 }
+          const punkte = ergebnis === 'richtig' ? 1 : ergebnis === 'fast' ? 0.6 : 0
+          const gewicht = Math.max(0.15, 1 / (alt.n + 2))
+          speichereProgress({
+            ...p,
+            sicherheit: { ...p.sicherheit, [thema]: { wert: alt.wert * (1 - gewicht) + punkte * gewicht, n: alt.n + 1 } },
+          })
+        }
+
+        const verwechselt = details && Object.values(details).includes('falsch')
+        if (ergebnis === 'falsch' || verwechselt) s = nochmalEinreihen(s, step, details)
       }
 
-      // Sicherheit pro Grammatikthema (gleitender Mittelwert)
-      const thema = step.ex.thema
-      if (thema) {
-        const p = ref.current.progress
-        const alt = p.sicherheit[thema] ?? { wert: 0.5, n: 0 }
-        const punkte = ergebnis === 'richtig' ? 1 : ergebnis === 'fast' ? 0.6 : 0
-        const gewicht = Math.max(0.15, 1 / (alt.n + 2))
-        speichereProgress({
-          ...p,
-          sicherheit: { ...p.sicherheit, [thema]: { wert: alt.wert * (1 - gewicht) + punkte * gewicht, n: alt.n + 1 } },
-        })
+      s.index++
+      speichereSession(art, s)
+      if (xp) {
+        speichereProgress({ ...ref.current.progress, xp: ref.current.progress.xp + xp })
+        tagAktualisieren((t) => ({ ...t, xp: t.xp + xp }))
       }
-
-      if (ergebnis === 'falsch') s = nochmalEinreihen(s, step)
-    }
-
-    s.index++
-    speichereSession(art, s)
-    if (xp) {
-      speichereProgress({ ...ref.current.progress, xp: ref.current.progress.xp + xp })
-      tagAktualisieren((t) => ({ ...t, xp: t.xp + xp }))
-    }
-  }, [])
+    },
+    [],
+  )
 
   const zeit = useCallback((art: SessionArt, sekunden: number) => {
     const s = art === 'taeglich' ? ref.current.session : ref.current.test

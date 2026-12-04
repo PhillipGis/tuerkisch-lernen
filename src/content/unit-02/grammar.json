@@ -1,0 +1,635 @@
+[
+  {
+    "id": "u02-ben-im",
+    "thema": "personalendungen",
+    "titel": "Ich bin …: die Endung -im",
+    "karten": [
+      {
+        "titel": "Kein Wort für „sein“",
+        "text": "Für „ich bin“ braucht Türkisch kein eigenes Wort. Du hängst einfach eine **Endung** an: doktor → doktor**um** = ich bin Arzt/Ärztin.",
+        "beispiele": [
+          {
+            "tr": "Ben doktorum.",
+            "de": "Ich bin Ärztin."
+          },
+          {
+            "tr": "Ben mühendisim.",
+            "de": "Ich bin Ingenieur."
+          }
+        ]
+      },
+      {
+        "titel": "Vier Formen",
+        "text": "Die Endung folgt der **4-fachen Vokalharmonie** – wie mi/mı/mu/mü aus Einheit 1. Entscheidend ist der letzte Vokal des Wortes.",
+        "tabelle": [
+          [
+            "letzter Vokal",
+            "Endung",
+            "Beispiel"
+          ],
+          [
+            "e, i",
+            "-im",
+            "mühendisim"
+          ],
+          [
+            "a, ı",
+            "-ım",
+            "avukatım"
+          ],
+          [
+            "o, u",
+            "-um",
+            "doktorum"
+          ],
+          [
+            "ö, ü",
+            "-üm",
+            "Türküm"
+          ]
+        ]
+      },
+      {
+        "titel": "Puffer-y nach Vokal",
+        "text": "Endet das Wort auf einen Vokal, kommt ein **y** dazwischen. Kennst du schon: iyi → iyi**y**im (mir geht's gut = ich bin gut)!",
+        "beispiele": [
+          {
+            "tr": "Ben aşçıyım.",
+            "de": "Ich bin Koch."
+          },
+          {
+            "tr": "Ben öğrenciyim.",
+            "de": "Ich bin Studentin."
+          },
+          {
+            "tr": "İyiyim.",
+            "de": "Mir geht's gut."
+          }
+        ]
+      },
+      {
+        "titel": "ben darf weg",
+        "text": "Die Endung zeigt schon, wer gemeint ist. **ben** sagst du nur zur Betonung.",
+        "beispiele": [
+          {
+            "tr": "Doktorum.",
+            "de": "Ich bin Ärztin."
+          },
+          {
+            "tr": "Ben de doktorum!",
+            "de": "Ich bin auch Ärztin!"
+          }
+        ]
+      }
+    ],
+    "tipp": "Merkhilfe: -im ≈ „ich“ – doktorum = Doktor bin ich."
+  },
+  {
+    "id": "u02-sen-siz",
+    "thema": "personalendungen",
+    "titel": "Du bist …, Sie sind …: -sin und -siniz",
+    "karten": [
+      {
+        "titel": "Du bist …: -sin",
+        "text": "Für „du bist“ hängst du **-sin** an (-sin, -sın, -sun, -sün). Nach einem Vokal kommt **kein** y dazwischen – das s reicht.",
+        "tabelle": [
+          [
+            "letzter Vokal",
+            "Endung",
+            "Beispiel"
+          ],
+          [
+            "e, i",
+            "-sin",
+            "polissin"
+          ],
+          [
+            "a, ı",
+            "-sın",
+            "sanatçısın"
+          ],
+          [
+            "o, u",
+            "-sun",
+            "memursun"
+          ],
+          [
+            "ö, ü",
+            "-sün",
+            "şoförsün"
+          ]
+        ]
+      },
+      {
+        "titel": "Sie sind / ihr seid …: -siniz",
+        "text": "Höflich (Sie) und zu mehreren (ihr) nimmst du **-siniz** (-siniz, -sınız, -sunuz, -sünüz).",
+        "beispiele": [
+          {
+            "tr": "Siz emeklisiniz.",
+            "de": "Sie sind in Rente."
+          },
+          {
+            "tr": "Siz memursunuz.",
+            "de": "Sie sind Beamter."
+          },
+          {
+            "tr": "Siz şoförsünüz.",
+            "de": "Ihr seid Fahrer."
+          }
+        ]
+      },
+      {
+        "titel": "Kennst du schon!",
+        "text": "**nasılsın?** heißt wörtlich „wie bist du?“: nasıl (wie) + **sın**. Und **nasılsınız?** = nasıl + **sınız**.",
+        "beispiele": [
+          {
+            "tr": "Nasılsın?",
+            "de": "Wie geht's dir? (wörtl. wie bist du?)"
+          },
+          {
+            "tr": "Nasılsınız?",
+            "de": "Wie geht es Ihnen?"
+          }
+        ]
+      }
+    ],
+    "tipp": "Doppel-s ist richtig: polis + sin = polissin."
+  },
+  {
+    "id": "u02-o-biz-onlar",
+    "thema": "personalendungen",
+    "titel": "Er/sie, wir, sie: o, biz, onlar",
+    "karten": [
+      {
+        "titel": "o: keine Endung",
+        "text": "Bei **o** (er/sie/es) gibt es keine Endung. Du stellst das Wort einfach hin.",
+        "beispiele": [
+          {
+            "tr": "O oyuncu.",
+            "de": "Sie ist Schauspielerin."
+          },
+          {
+            "tr": "O çok ünlü.",
+            "de": "Er ist sehr berühmt."
+          }
+        ]
+      },
+      {
+        "titel": "biz: -iz",
+        "text": "Für „wir sind“ hängst du **-iz** an (-iz, -ız, -uz, -üz), nach Vokal mit Puffer-y. Kennst du aus „Biz de iyiyiz.“",
+        "tabelle": [
+          [
+            "Wort",
+            "wir sind …"
+          ],
+          [
+            "yazar",
+            "yazarız"
+          ],
+          [
+            "gazeteci",
+            "gazeteciyiz"
+          ],
+          [
+            "oyuncu",
+            "oyuncuyuz"
+          ],
+          [
+            "Türk",
+            "Türküz"
+          ]
+        ]
+      },
+      {
+        "titel": "onlar: -ler – kann wegfallen",
+        "text": "Bei **onlar** (sie, Mehrzahl) kannst du **-ler/-lar** anhängen – musst aber nicht.",
+        "beispiele": [
+          {
+            "tr": "Onlar şarkıcılar.",
+            "de": "Sie sind Sänger."
+          },
+          {
+            "tr": "Onlar çok ünlü.",
+            "de": "Sie sind sehr berühmt."
+          }
+        ]
+      },
+      {
+        "titel": "Berufe auf -ci",
+        "text": "Viele Berufe enden auf **-ci** (-ci, -cı, -cu, -cü, nach hartem Konsonant -çi …): „jemand, der mit … arbeitet“.",
+        "tabelle": [
+          [
+            "Wort",
+            "Beruf"
+          ],
+          [
+            "gazete (Zeitung)",
+            "gazeteci"
+          ],
+          [
+            "şarkı (Lied)",
+            "şarkıcı"
+          ],
+          [
+            "fotoğraf (Foto)",
+            "fotoğrafçı"
+          ],
+          [
+            "iş (Arbeit)",
+            "işçi"
+          ]
+        ]
+      },
+      {
+        "titel": "Für später: -dir",
+        "text": "In Texten siehst du manchmal **-dir/-dır**: O oyuncudur. Das klingt sachlich oder sehr sicher. Im Gespräch brauchst du es nicht."
+      }
+    ],
+    "tipp": "Türkisch unterscheidet nicht zwischen er und sie: o passt immer."
+  },
+  {
+    "id": "u02-herkunft",
+    "thema": "herkunft",
+    "titel": "Woher? Die Endung -li",
+    "karten": [
+      {
+        "titel": "Aus … sein: -li",
+        "text": "Mit **-li** (-li, -lı, -lu, -lü) sagst du, woher jemand stammt: İstanbul**lu** = aus Istanbul.",
+        "tabelle": [
+          [
+            "Ort",
+            "jemand von dort"
+          ],
+          [
+            "Berlin",
+            "Berlinli"
+          ],
+          [
+            "Viyana",
+            "Viyanalı"
+          ],
+          [
+            "İstanbul",
+            "İstanbullu"
+          ],
+          [
+            "Köln",
+            "Kölnlü"
+          ]
+        ]
+      },
+      {
+        "titel": "Mit Personalendung",
+        "text": "Dazu kommen die Endungen, die du schon kennst: Viyanalı**yım** = ich bin aus Wien.",
+        "beispiele": [
+          {
+            "tr": "Viyanalıyım.",
+            "de": "Ich bin aus Wien."
+          },
+          {
+            "tr": "Berlinlisiniz.",
+            "de": "Sie sind aus Berlin."
+          },
+          {
+            "tr": "Nerelisin?",
+            "de": "Woher kommst du? (wörtl. von wo bist du?)"
+          }
+        ]
+      },
+      {
+        "titel": "Kein Apostroph",
+        "text": "Bei -li schreibt man **keinen** Apostroph, auch nicht nach Städtenamen: İstanbullu, nicht İstanbul'lu."
+      },
+      {
+        "titel": "Länder & Leute",
+        "text": "Für manche Länder gibt es ein eigenes Wort, für andere nimmst du einfach -li.",
+        "tabelle": [
+          [
+            "Land",
+            "Person"
+          ],
+          [
+            "Türkiye",
+            "Türk"
+          ],
+          [
+            "Almanya",
+            "Alman"
+          ],
+          [
+            "İngiltere",
+            "İngiliz"
+          ],
+          [
+            "Fransa",
+            "Fransız"
+          ],
+          [
+            "Avusturya",
+            "Avusturyalı"
+          ],
+          [
+            "İsviçre",
+            "İsviçreli"
+          ]
+        ]
+      }
+    ],
+    "tipp": "Almanyalı gibt es auch: „jemand aus Deutschland“ – so sagt man z. B. zu Türkinnen und Türken, die in Deutschland leben.",
+    "pruefen": "Erklärung zu Almanyalı – passt das so?"
+  },
+  {
+    "id": "u02-sprachen",
+    "thema": "herkunft",
+    "titel": "Sprachen: -ce / -ca",
+    "karten": [
+      {
+        "titel": "Sprachen bilden",
+        "text": "Sprachen enden auf **-ce/-ca**, nach f, s, t, k, ç, ş, h, p auf **-çe/-ça**. Grundlage ist meist das Wort für die Leute.",
+        "tabelle": [
+          [
+            "Leute",
+            "Sprache"
+          ],
+          [
+            "Türk",
+            "Türkçe"
+          ],
+          [
+            "Alman",
+            "Almanca"
+          ],
+          [
+            "İngiliz",
+            "İngilizce"
+          ],
+          [
+            "Fransız",
+            "Fransızca"
+          ],
+          [
+            "Rus",
+            "Rusça"
+          ]
+        ]
+      },
+      {
+        "titel": "sprechen & können",
+        "text": "**… konuşuyorum** = ich spreche …, **… biliyorum** = ich kann … (wörtl. ich weiß). Beides ist üblich.",
+        "beispiele": [
+          {
+            "tr": "İngilizce konuşuyorum.",
+            "de": "Ich spreche Englisch."
+          },
+          {
+            "tr": "Biraz Fransızca biliyorum.",
+            "de": "Ich kann ein bisschen Französisch."
+          }
+        ]
+      },
+      {
+        "titel": "Rettungssätze",
+        "text": "Mit diesen Sätzen kommst du durch jedes Gespräch:",
+        "beispiele": [
+          {
+            "tr": "Anlamıyorum.",
+            "de": "Ich verstehe nicht."
+          },
+          {
+            "tr": "Tekrar eder misiniz?",
+            "de": "Können Sie das wiederholen?"
+          },
+          {
+            "tr": "Daha yavaş konuşur musunuz?",
+            "de": "Können Sie langsamer sprechen?"
+          },
+          {
+            "tr": "Bu ne demek?",
+            "de": "Was bedeutet das?"
+          }
+        ]
+      }
+    ],
+    "tipp": "Amerikaner sprechen İngilizce – „Amerikanca“ gibt es nicht."
+  },
+  {
+    "id": "u02-degil",
+    "thema": "verneinung",
+    "titel": "Nicht sein: değil",
+    "karten": [
+      {
+        "titel": "değil = nicht",
+        "text": "**değil** steht nach dem Wort. Die Personalendung wandert an değil.",
+        "beispiele": [
+          {
+            "tr": "Ben doktorum.",
+            "de": "Ich bin Ärztin."
+          },
+          {
+            "tr": "Ben doktor değilim.",
+            "de": "Ich bin keine Ärztin."
+          }
+        ]
+      },
+      {
+        "titel": "Immer gleich",
+        "text": "değil hat nur helle Vokale – die Endungen sind deshalb immer dieselben:",
+        "tabelle": [
+          [
+            "Person",
+            "nicht müde"
+          ],
+          [
+            "ben",
+            "yorgun değilim"
+          ],
+          [
+            "sen",
+            "yorgun değilsin"
+          ],
+          [
+            "o",
+            "yorgun değil"
+          ],
+          [
+            "biz",
+            "yorgun değiliz"
+          ],
+          [
+            "siz",
+            "yorgun değilsiniz"
+          ],
+          [
+            "onlar",
+            "yorgun değil(ler)"
+          ]
+        ]
+      },
+      {
+        "titel": "…, değil mi?",
+        "text": "Mit **değil mi?** am Satzende fragst du nach – wie „…, oder?“.",
+        "beispiele": [
+          {
+            "tr": "Sen Viyanalısın, değil mi?",
+            "de": "Du bist aus Wien, oder?"
+          },
+          {
+            "tr": "Çay güzel, değil mi?",
+            "de": "Der Tee ist gut, oder?"
+          }
+        ]
+      },
+      {
+        "titel": "Kennst du schon",
+        "text": "**bir şey değil** (keine Ursache) heißt wörtlich: „(Das ist) keine Sache.“"
+      }
+    ],
+    "tipp": "„kein“ und „nicht“ sind hier dasselbe: doktor değilim = ich bin kein Arzt."
+  },
+  {
+    "id": "u02-adjektive",
+    "thema": "satzbau",
+    "titel": "Eine große Stadt: Adjektive und bir",
+    "karten": [
+      {
+        "titel": "Adjektiv vor dem Nomen",
+        "text": "Wie im Deutschen steht das Adjektiv vor dem Nomen – aber ohne Endung.",
+        "beispiele": [
+          {
+            "tr": "büyük şehir",
+            "de": "große Stadt"
+          },
+          {
+            "tr": "küçük köy",
+            "de": "kleines Dorf"
+          }
+        ]
+      },
+      {
+        "titel": "Wohin mit bir?",
+        "text": "**bir** (ein/eine) steht **zwischen** Adjektiv und Nomen.",
+        "beispiele": [
+          {
+            "tr": "büyük bir şehir",
+            "de": "eine große Stadt"
+          },
+          {
+            "tr": "güzel bir ülke",
+            "de": "ein schönes Land"
+          }
+        ]
+      },
+      {
+        "titel": "Als Aussage",
+        "text": "Steht das Adjektiv am Ende, ist es eine Aussage – „ist“ brauchst du nicht.",
+        "beispiele": [
+          {
+            "tr": "Şehir büyük.",
+            "de": "Die Stadt ist groß."
+          },
+          {
+            "tr": "Köy küçük ama güzel.",
+            "de": "Das Dorf ist klein, aber schön."
+          }
+        ]
+      },
+      {
+        "titel": "Wo wohnst du?",
+        "text": "Merk dir den Satz als Ganzes: **…'da / …'de yaşıyorum**. Nach f, s, t, k, ç, ş, h, p wird daraus -ta/-te. Mehr dazu in Einheit 5.",
+        "beispiele": [
+          {
+            "tr": "Viyana'da yaşıyorum.",
+            "de": "Ich wohne in Wien."
+          },
+          {
+            "tr": "Berlin'de yaşıyorum.",
+            "de": "Ich wohne in Berlin."
+          },
+          {
+            "tr": "Paris'te yaşıyorum.",
+            "de": "Ich wohne in Paris."
+          }
+        ]
+      }
+    ],
+    "tipp": "Bei Städtenamen steht vor der Endung ein Apostroph: Viyana'da."
+  },
+  {
+    "id": "u02-ueberblick",
+    "thema": "personalendungen",
+    "titel": "Überblick: ich bin, du bist …",
+    "karten": [
+      {
+        "titel": "Alle Personen",
+        "text": "So sieht alles zusammen aus:",
+        "tabelle": [
+          [
+            "",
+            "doktor",
+            "öğrenci",
+            "değil"
+          ],
+          [
+            "ben",
+            "doktorum",
+            "öğrenciyim",
+            "değilim"
+          ],
+          [
+            "sen",
+            "doktorsun",
+            "öğrencisin",
+            "değilsin"
+          ],
+          [
+            "o",
+            "doktor",
+            "öğrenci",
+            "değil"
+          ],
+          [
+            "biz",
+            "doktoruz",
+            "öğrenciyiz",
+            "değiliz"
+          ],
+          [
+            "siz",
+            "doktorsunuz",
+            "öğrencisiniz",
+            "değilsiniz"
+          ],
+          [
+            "onlar",
+            "doktor(lar)",
+            "öğrenci(ler)",
+            "değil(ler)"
+          ]
+        ]
+      },
+      {
+        "titel": "So stellst du dich vor",
+        "text": "Vier Sätze – und du hast das Wichtigste gesagt:",
+        "beispiele": [
+          {
+            "tr": "Benim adım Anna.",
+            "de": "Ich heiße Anna."
+          },
+          {
+            "tr": "Avusturyalıyım, Viyanalıyım.",
+            "de": "Ich bin aus Österreich, aus Wien."
+          },
+          {
+            "tr": "Öğretmenim.",
+            "de": "Ich bin Lehrerin."
+          },
+          {
+            "tr": "Almanca, İngilizce ve biraz Türkçe biliyorum.",
+            "de": "Ich kann Deutsch, Englisch und ein bisschen Türkisch."
+          }
+        ]
+      }
+    ],
+    "tipp": "Probier es laut: Stell dich mit diesen vier Sätzen selbst vor!"
+  }
+]

@@ -22,6 +22,7 @@ Die Lerninhalte liegen in `src/content/unit-XX/`:
 | `grammar.json` | Grammatik-Bausteine (kurze Karten) |
 | `dialogues.json` | Dialoge für Hörverständnis und Rollenspiel |
 | `lessons.json` | Lektionen: neue Wörter, Sätze, Grammatik, Übungen, Dialog |
+| `films.json` | Bonus-Filmszenen am Ende jeder Session |
 | `test.json` | Einheitentest |
 
 Eine neue Einheit wird sichtbar, wenn ihr Ordner existiert und sie in `src/content/units.json`

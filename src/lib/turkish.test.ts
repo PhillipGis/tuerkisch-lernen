@@ -36,6 +36,23 @@ describe('Türkische Hilfsfunktionen', () => {
     expect(harmonisiere('kitap', 'DAn')).toBe('tan')
   })
 
+  it('Zirkumflex zählt als normaler Vokal', () => {
+    expect(harmonisiere('bekâr', 'Im')).toBe('ım')
+  })
+
+  it('Sprachen mit -CA', () => {
+    expect(harmonisiere('Alman', 'CA')).toBe('ca')
+    expect(harmonisiere('Türk', 'CA')).toBe('çe')
+    expect(harmonisiere('İngiliz', 'CA')).toBe('ce')
+  })
+
+  it('Personalendungen', () => {
+    expect(harmonisiere('öğrenci', 'yIm')).toBe('yim')
+    expect(harmonisiere('polis', 'sInIz')).toBe('siniz')
+    expect(harmonisiere('memur', 'sInIz')).toBe('sunuz')
+    expect(harmonisiere('şoför', 'sIn')).toBe('sün')
+  })
+
   it('mehrsilbige Suffixe folgen dem jeweils letzten Vokal', () => {
     expect(harmonisiere('ev', 'lArI')).toBe('leri')
     expect(harmonisiere('okul', 'lArI')).toBe('ları')

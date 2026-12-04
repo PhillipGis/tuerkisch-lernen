@@ -1,0 +1,448 @@
+[
+  {
+    "id": "u02-d1",
+    "titel": "Auf der Party",
+    "situation": "Eine Party in Istanbul. Elif lernt Jonas kennen. Du bist Jonas.",
+    "zeilen": [
+      {
+        "sprecher": "Elif",
+        "tr": "Merhaba! Ben Elif.",
+        "de": "Hallo! Ich bin Elif."
+      },
+      {
+        "sprecher": "Jonas",
+        "tr": "Merhaba Elif, ben Jonas. Memnun oldum.",
+        "de": "Hallo Elif, ich bin Jonas. Freut mich.",
+        "ich": true,
+        "falsch": [
+          "Güle güle, Elif!",
+          "Afiyet olsun, Elif!"
+        ]
+      },
+      {
+        "sprecher": "Elif",
+        "tr": "Ben de memnun oldum. Ne iş yapıyorsun?",
+        "de": "Freut mich auch. Was machst du beruflich?"
+      },
+      {
+        "sprecher": "Jonas",
+        "tr": "Ben mühendisim. Ya sen?",
+        "de": "Ich bin Ingenieur. Und du?",
+        "ich": true,
+        "falsch": [
+          "Ben mühendissin. Ya sen?",
+          "Sen mühendisim. Ya ben?"
+        ]
+      },
+      {
+        "sprecher": "Elif",
+        "tr": "Ben doktorum. Çok çalışıyorum!",
+        "de": "Ich bin Ärztin. Ich arbeite viel!"
+      },
+      {
+        "sprecher": "Jonas",
+        "tr": "Ben de çok çalışıyorum!",
+        "de": "Ich arbeite auch viel!",
+        "ich": true,
+        "falsch": [
+          "Ben de doktorsun!",
+          "Sen de çok çalışıyorum!"
+        ]
+      },
+      {
+        "sprecher": "Elif",
+        "tr": "Bak, bu Ali. O aşçı.",
+        "de": "Schau, das ist Ali. Er ist Koch."
+      },
+      {
+        "sprecher": "Ali",
+        "tr": "Merhaba! Buyurun, afiyet olsun!",
+        "de": "Hallo! Bitte schön, guten Appetit!"
+      }
+    ],
+    "fragen": [
+      {
+        "frage": "Was ist Jonas von Beruf?",
+        "optionen": [
+          "Ingenieur",
+          "Arzt",
+          "Koch"
+        ],
+        "richtig": 0
+      },
+      {
+        "frage": "Was ist Elif von Beruf?",
+        "optionen": [
+          "Ärztin",
+          "Kellnerin",
+          "Anwältin"
+        ],
+        "richtig": 0
+      },
+      {
+        "frage": "Wer ist Koch?",
+        "optionen": [
+          "Ali",
+          "Elif",
+          "Jonas"
+        ],
+        "richtig": 0
+      }
+    ]
+  },
+  {
+    "id": "u02-d2",
+    "titel": "Am Filmset",
+    "situation": "Ein Filmset in Istanbul. Deniz zeigt der neuen Fotografin Lena das Team. Du bist Lena.",
+    "zeilen": [
+      {
+        "sprecher": "Deniz",
+        "tr": "Hoş geldin, Lena! Bak, bu Kerem. O yönetmen.",
+        "de": "Willkommen, Lena! Schau, das ist Kerem. Er ist der Regisseur."
+      },
+      {
+        "sprecher": "Lena",
+        "tr": "Hoş bulduk! Memnun oldum, Kerem Bey.",
+        "de": "Danke! Freut mich, Herr Kerem.",
+        "ich": true,
+        "falsch": [
+          "Hoş geldin, Kerem Bey!",
+          "Güle güle, Kerem Bey!"
+        ]
+      },
+      {
+        "sprecher": "Kerem",
+        "tr": "Ben de memnun oldum. Ne iş yapıyorsun, Lena?",
+        "de": "Freut mich auch. Was machst du beruflich, Lena?"
+      },
+      {
+        "sprecher": "Lena",
+        "tr": "Ben fotoğrafçıyım.",
+        "de": "Ich bin Fotografin.",
+        "ich": true,
+        "falsch": [
+          "Ben fotoğrafçısın.",
+          "O fotoğrafçıyım."
+        ]
+      },
+      {
+        "sprecher": "Deniz",
+        "tr": "Bak, onlar oyuncu. Çok ünlüler!",
+        "de": "Schau, das sind Schauspieler. Die sind sehr berühmt!"
+      },
+      {
+        "sprecher": "Lena",
+        "tr": "Vay! Biz de ünlüyüz… belki yarın!",
+        "de": "Wow! Wir sind auch berühmt … vielleicht morgen!",
+        "ich": true,
+        "falsch": [
+          "Vay! Biz de ünlüsünüz… belki yarın!",
+          "Vay! Onlar ünlüyüm… belki yarın!"
+        ]
+      },
+      {
+        "sprecher": "Deniz",
+        "tr": "Ha ha! Ve bu Selin. O şarkıcı ve yazar.",
+        "de": "Haha! Und das ist Selin. Sie ist Sängerin und Autorin."
+      }
+    ],
+    "fragen": [
+      {
+        "frage": "Wer ist Kerem?",
+        "optionen": [
+          "der Regisseur",
+          "ein Schauspieler",
+          "der Fotograf"
+        ],
+        "richtig": 0
+      },
+      {
+        "frage": "Was ist Lena von Beruf?",
+        "optionen": [
+          "Fotografin",
+          "Sängerin",
+          "Journalistin"
+        ],
+        "richtig": 0
+      },
+      {
+        "frage": "Was ist Selin?",
+        "optionen": [
+          "Sängerin und Autorin",
+          "Regisseurin",
+          "Köchin"
+        ],
+        "richtig": 0
+      }
+    ]
+  },
+  {
+    "id": "u02-d3",
+    "titel": "Im Zug",
+    "situation": "Im Zug nach Ankara. Eine ältere Dame spricht dich an. Du bist Max aus Wien.",
+    "zeilen": [
+      {
+        "sprecher": "Nermin Hanım",
+        "tr": "Merhaba! Nerelisiniz?",
+        "de": "Hallo! Woher kommen Sie?"
+      },
+      {
+        "sprecher": "Max",
+        "tr": "Avusturyalıyım. Viyanalıyım.",
+        "de": "Ich komme aus Österreich. Aus Wien.",
+        "ich": true,
+        "falsch": [
+          "Avusturyalısınız. Viyanalısınız.",
+          "Nerelisiniz? Viyanalı mı?"
+        ]
+      },
+      {
+        "sprecher": "Nermin Hanım",
+        "tr": "Ah, Viyana! Çok güzel bir şehir.",
+        "de": "Ah, Wien! Eine sehr schöne Stadt."
+      },
+      {
+        "sprecher": "Max",
+        "tr": "Evet! Siz nerelisiniz?",
+        "de": "Ja! Woher kommen Sie?",
+        "ich": true,
+        "falsch": [
+          "Evet! Sen nerelisin?",
+          "Evet! Siz nerelisin?"
+        ]
+      },
+      {
+        "sprecher": "Nermin Hanım",
+        "tr": "Ben Ankaralıyım. Oğlum Almanya'da yaşıyor. O mühendis.",
+        "de": "Ich bin aus Ankara. Mein Sohn lebt in Deutschland. Er ist Ingenieur."
+      },
+      {
+        "sprecher": "Max",
+        "tr": "Çok güzel! Ben öğrenciyim. Türkçe öğreniyorum.",
+        "de": "Sehr schön! Ich bin Student. Ich lerne Türkisch.",
+        "ich": true,
+        "falsch": [
+          "Çok güzel! Ben öğrencisin. Türkçe öğreniyorum.",
+          "Çok güzel! Sen öğrenciyim. Türkçe öğreniyorum."
+        ]
+      },
+      {
+        "sprecher": "Nermin Hanım",
+        "tr": "Aferin sana! Türkçen çok iyi.",
+        "de": "Bravo! Dein Türkisch ist sehr gut."
+      }
+    ],
+    "fragen": [
+      {
+        "frage": "Woher kommt Max?",
+        "optionen": [
+          "aus Wien",
+          "aus Ankara",
+          "aus Berlin"
+        ],
+        "richtig": 0
+      },
+      {
+        "frage": "Woher kommt Nermin Hanım?",
+        "optionen": [
+          "aus Ankara",
+          "aus Wien",
+          "aus Istanbul"
+        ],
+        "richtig": 0
+      },
+      {
+        "frage": "Was ist ihr Sohn von Beruf?",
+        "optionen": [
+          "Ingenieur",
+          "Arzt",
+          "Polizist"
+        ],
+        "richtig": 0
+      }
+    ],
+    "pruefen": "Nermin wechselt am Ende zu „sen“ (Aferin sana, Türkçen) – bei älteren Leuten gegenüber Jüngeren üblich?"
+  },
+  {
+    "id": "u02-d4",
+    "titel": "An der Rezeption",
+    "situation": "Du checkst abends in einem Hotel in Antalya ein. Der Rezeptionist spricht schnell. Du bist Sophie.",
+    "zeilen": [
+      {
+        "sprecher": "Rezeptionist",
+        "tr": "İyi akşamlar, hoş geldiniz! Rezervasyonunuz var mı?",
+        "de": "Guten Abend, willkommen! Haben Sie eine Reservierung?"
+      },
+      {
+        "sprecher": "Sophie",
+        "tr": "Pardon, anlamıyorum. Daha yavaş konuşur musunuz?",
+        "de": "Entschuldigung, ich verstehe nicht. Können Sie langsamer sprechen?",
+        "ich": true,
+        "falsch": [
+          "Pardon, anlıyorum. Daha hızlı konuşur musunuz?",
+          "Hoş bulduk, güle güle!"
+        ]
+      },
+      {
+        "sprecher": "Rezeptionist",
+        "tr": "Tabii. Re-zer-vas-yo-nu-nuz var mı?",
+        "de": "Natürlich. Ha-ben Sie ei-ne Re-ser-vie-rung?"
+      },
+      {
+        "sprecher": "Sophie",
+        "tr": "Rezervasyon ne demek?",
+        "de": "Was bedeutet „rezervasyon“?",
+        "ich": true,
+        "falsch": [
+          "Rezervasyon nerelisin?",
+          "Rezervasyon ne iş yapıyorsun?"
+        ]
+      },
+      {
+        "sprecher": "Rezeptionist",
+        "tr": "Reservation! İngilizce konuşuyor musunuz?",
+        "de": "„Reservation“! Sprechen Sie Englisch?"
+      },
+      {
+        "sprecher": "Sophie",
+        "tr": "Evet, ama Türkçe öğreniyorum!",
+        "de": "Ja, aber ich lerne Türkisch!",
+        "ich": true,
+        "falsch": [
+          "Hayır, ama Türkçe anlamıyorum!",
+          "Evet, ama Türkçe öğreniyorsun!"
+        ]
+      },
+      {
+        "sprecher": "Rezeptionist",
+        "tr": "Harika! O zaman Türkçe konuşalım – yavaş yavaş.",
+        "de": "Super! Dann sprechen wir Türkisch – schön langsam."
+      }
+    ],
+    "fragen": [
+      {
+        "frage": "Welches Wort kennt Sophie nicht?",
+        "optionen": [
+          "rezervasyon",
+          "akşam",
+          "Türkçe"
+        ],
+        "richtig": 0
+      },
+      {
+        "frage": "Worum bittet Sophie zuerst?",
+        "optionen": [
+          "langsamer zu sprechen",
+          "Englisch zu sprechen",
+          "lauter zu sprechen"
+        ],
+        "richtig": 0
+      },
+      {
+        "frage": "Welche Sprache sprechen die beiden am Ende?",
+        "optionen": [
+          "Türkisch",
+          "Englisch",
+          "Deutsch"
+        ],
+        "richtig": 0
+      }
+    ]
+  },
+  {
+    "id": "u02-d5",
+    "titel": "Verwechslung im Café",
+    "situation": "Im Café. Ein Mann hält dich für jemand anderen. Du bist Anna.",
+    "zeilen": [
+      {
+        "sprecher": "Mann",
+        "tr": "Merhaba! Sen Elif'sin, değil mi?",
+        "de": "Hallo! Du bist Elif, oder?"
+      },
+      {
+        "sprecher": "Anna",
+        "tr": "Hayır, ben Elif değilim. Ben Anna.",
+        "de": "Nein, ich bin nicht Elif. Ich bin Anna.",
+        "ich": true,
+        "falsch": [
+          "Evet, ben Elif'im.",
+          "Hayır, sen Elif değilsin."
+        ]
+      },
+      {
+        "sprecher": "Mann",
+        "tr": "Ah, özür dilerim! Siz Türk değilsiniz, değil mi?",
+        "de": "Ach, Entschuldigung! Sie sind keine Türkin, oder?"
+      },
+      {
+        "sprecher": "Anna",
+        "tr": "Hayır, Türk değilim. Almanım.",
+        "de": "Nein, ich bin keine Türkin. Ich bin Deutsche.",
+        "ich": true,
+        "falsch": [
+          "Hayır, Türk değilsiniz. Almansınız.",
+          "Evet, Türküm. Alman değilim."
+        ]
+      },
+      {
+        "sprecher": "Mann",
+        "tr": "Türkçeniz çok iyi! Siz öğretmen misiniz?",
+        "de": "Ihr Türkisch ist sehr gut! Sind Sie Lehrerin?"
+      },
+      {
+        "sprecher": "Anna",
+        "tr": "Hayır, öğretmen değilim. Öğrenciyim.",
+        "de": "Nein, ich bin keine Lehrerin. Ich bin Studentin.",
+        "ich": true,
+        "falsch": [
+          "Hayır, öğretmen değilsiniz. Öğrencisiniz.",
+          "Evet, öğretmenim. Öğrenci değilim."
+        ]
+      },
+      {
+        "sprecher": "Mann",
+        "tr": "Harika! Ben de Murat. Memnun oldum!",
+        "de": "Super! Ich bin übrigens Murat. Freut mich!"
+      },
+      {
+        "sprecher": "Anna",
+        "tr": "Ben de memnun oldum!",
+        "de": "Freut mich auch!",
+        "ich": true,
+        "falsch": [
+          "Hoş bulduk!",
+          "Afiyet olsun!"
+        ]
+      }
+    ],
+    "fragen": [
+      {
+        "frage": "Für wen hält der Mann Anna zuerst?",
+        "optionen": [
+          "für Elif",
+          "für eine Lehrerin",
+          "für eine Kellnerin"
+        ],
+        "richtig": 0
+      },
+      {
+        "frage": "Woher kommt Anna?",
+        "optionen": [
+          "aus Deutschland",
+          "aus der Türkei",
+          "aus Österreich"
+        ],
+        "richtig": 0
+      },
+      {
+        "frage": "Was ist Anna?",
+        "optionen": [
+          "Studentin",
+          "Lehrerin",
+          "Ärztin"
+        ],
+        "richtig": 0
+      }
+    ]
+  }
+]

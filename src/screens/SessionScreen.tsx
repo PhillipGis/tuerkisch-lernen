@@ -8,7 +8,6 @@ import { PHASEN_INFO, testQuote, type Phase } from '../lib/session'
 import { stopSprechen } from '../lib/speech'
 import { useStore, type SessionArt } from '../store'
 
-const ZIEL_SEK = 20 * 60
 
 function mmss(sek: number) {
   return `${Math.floor(sek / 60)}:${String(sek % 60).padStart(2, '0')}`
@@ -66,7 +65,8 @@ export function SessionScreen({ art }: { art: SessionArt }) {
 
   const step = s.steps[s.index]
   const gesamtSek = s.aktivSek + offen.current
-  const phasen: Phase[] = art === 'test' ? ['test'] : (['wiederholung', 'neu', 'anwenden'] as Phase[]).filter((p) => s.steps.some((x) => x.phase === p))
+  const phasen: Phase[] = art === 'test' ? ['test'] : (['wiederholung', 'neu', 'anwenden', 'bonus'] as Phase[]).filter((p) => s.steps.some((x) => x.phase === p))
+  const zielSek = phasen.reduce((sum, p) => sum + PHASEN_INFO[p].minuten * 60, 0)
 
   return (
     <div className="session">
@@ -97,12 +97,12 @@ export function SessionScreen({ art }: { art: SessionArt }) {
         </div>
         <div className="timer" title="Lernzeit heute in dieser Session">
           ⏱ {mmss(Math.min(gesamtSek, 99 * 60))}
-          {art === 'taeglich' && <div className="timer-balken"><div style={{ width: `${Math.min(100, (gesamtSek / ZIEL_SEK) * 100)}%` }} /></div>}
+          {art === 'taeglich' && <div className="timer-balken"><div style={{ width: `${Math.min(100, (gesamtSek / zielSek) * 100)}%` }} /></div>}
         </div>
       </header>
       {step.nochmal && <div className="nochmal-hinweis">🔁 Zweite Chance</div>}
       <main className="session-inhalt">
-        <ExerciseView key={step.key} ex={step.ex} onDone={(e, q) => store.antwort(art, step, e, q)} />
+        <ExerciseView key={step.key} ex={step.ex} onDone={(e, q, d) => store.antwort(art, step, e, q, d)} />
       </main>
     </div>
   )

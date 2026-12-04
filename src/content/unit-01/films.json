@@ -1,0 +1,166 @@
+[
+  {
+    "id": "u01-f01",
+    "titel": "Guten Morgen – und gute Nacht!",
+    "film": "Die Truman Show",
+    "jahr": 1998,
+    "inspiration": "Truman Burbank verlässt jeden Morgen sein Haus und grüßt die Nachbarn mit seinem Spruch – ohne zu ahnen, dass sein ganzes Leben eine Fernsehshow ist. Du bist Truman.",
+    "zitat": { "original": "Good morning! And in case I don't see ya: good afternoon, good evening and good night!", "tr": "Günaydın! Ha, bir de görüşemezsek diye: iyi günler, iyi akşamlar ve iyi geceler!", "de": "Guten Morgen! Und falls wir uns nicht sehen: guten Tag, guten Abend und gute Nacht!" },
+    "zeilen": [
+      { "sprecher": "Truman", "tr": "Günaydın!", "de": "Guten Morgen!", "ich": true, "falsch": ["İyi geceler!", "Güle güle!"] },
+      { "sprecher": "Nachbarn", "tr": "Günaydın, Truman!", "de": "Guten Morgen, Truman!" },
+      { "sprecher": "Truman", "tr": "Ha, bir de görüşemezsek diye: iyi günler, iyi akşamlar ve iyi geceler!", "de": "Ach, und falls wir uns nicht sehen: guten Tag, guten Abend und gute Nacht!", "ich": true, "falsch": ["Ha, bir de: günaydın, günaydın, günaydın!", "Ha, bir de: güle güle ve hoşça kal!"] },
+      { "sprecher": "Nachbarn", "tr": "Ha ha! Güle güle, Truman!", "de": "Ha ha! Tschüss, Truman!" },
+      { "sprecher": "Truman", "tr": "Hoşça kalın!", "de": "Tschüss (euch allen)!", "ich": true, "falsch": ["Güle güle!", "Günaydın!"] }
+    ],
+    "umgangssprache": [
+      { "tr": "Ha, bir de …", "de": "Ach, und noch …", "erklaerung": "Typischer Einstieg, wenn einem noch schnell etwas einfällt." },
+      { "tr": "Hoşça kalın!", "de": "Tschüss! (zu mehreren)", "erklaerung": "Mit -ın am Ende sagst du es zu mehreren Personen oder höflich. Zu einer Person: hoşça kal." }
+    ],
+    "pruefen": "„görüşemezsek diye“ als Übersetzung von „in case I don't see you“ – natürlich?"
+  },
+  {
+    "id": "u01-f02",
+    "titel": "Keine Sorgen!",
+    "film": "Der König der Löwen",
+    "jahr": 1994,
+    "inspiration": "Der junge Löwe Simba ist traurig und allein. Das Erdmännchen Timon und das Warzenschwein Pumbaa muntern ihn mit ihrem Lebensmotto auf. Du bist Simba.",
+    "zitat": { "original": "Hakuna Matata – it means no worries!", "tr": "Hakuna Matata – yani: dert etme!", "de": "Hakuna Matata – das heißt: keine Sorgen!" },
+    "zeilen": [
+      { "sprecher": "Timon", "tr": "Hey ufaklık! Ne haber?", "de": "Hey, Kleiner! Was geht?" },
+      { "sprecher": "Simba", "tr": "İdare eder …", "de": "Es geht so …", "ich": true, "falsch": ["Günaydın, ufaklık!", "Çok teşekkür ederim!"] },
+      { "sprecher": "Timon", "tr": "Boş ver! Hakuna Matata!", "de": "Vergiss es! Hakuna Matata!" },
+      { "sprecher": "Simba", "tr": "Hakuna ne?", "de": "Hakuna was?", "ich": true, "falsch": ["Hakuna kim?", "Hakuna, iyi geceler!"] },
+      { "sprecher": "Pumbaa", "tr": "Hakuna Matata! Yani: dert etme!", "de": "Hakuna Matata! Das heißt: Mach dir keine Sorgen!" },
+      { "sprecher": "Timon", "tr": "Şimdi nasılsın?", "de": "Und jetzt, wie geht's dir?" },
+      { "sprecher": "Simba", "tr": "Çok iyiyim, teşekkürler!", "de": "Mir geht's sehr gut, danke!", "ich": true, "falsch": ["İyi akşamlar, teşekkürler!", "Ben de güle güle!"] }
+    ],
+    "umgangssprache": [
+      { "tr": "Ne haber?", "de": "Was geht? / Wie läuft's?", "erklaerung": "Locker unter Freunden. Typische Antwort: „İyilik, senden?“ – Gut, und bei dir?" },
+      { "tr": "Boş ver!", "de": "Vergiss es! / Egal!", "erklaerung": "Hörst du im Alltag ständig – zum Trösten oder Abwinken." },
+      { "tr": "Dert etme!", "de": "Mach dir keine Sorgen!", "erklaerung": "dert = Kummer, Sorge." },
+      { "tr": "ufaklık", "de": "Kleiner / Kleine", "erklaerung": "Liebevoll für Kinder (von ufak = klein)." }
+    ],
+    "pruefen": "„Hakuna ne?“ als witzige Rückfrage – klingt das natürlich?"
+  },
+  {
+    "id": "u01-f03",
+    "titel": "Mein Name ist Gump",
+    "film": "Forrest Gump",
+    "jahr": 1994,
+    "inspiration": "Forrest Gump sitzt an einer Bushaltestelle auf einer Bank, stellt sich Fremden vor und erzählt ihnen seine Lebensgeschichte – mit einer Schachtel Pralinen auf dem Schoß. Du bist Forrest.",
+    "zitat": { "original": "My momma always said life was like a box of chocolates.", "tr": "Annem hep derdi ki: Hayat bir kutu çikolata gibidir.", "de": "Meine Mama hat immer gesagt: Das Leben ist wie eine Schachtel Pralinen." },
+    "zeilen": [
+      { "sprecher": "Forrest", "tr": "Merhaba. Benim adım Forrest. Forrest Gump.", "de": "Hallo. Ich heiße Forrest. Forrest Gump.", "ich": true, "falsch": ["Merhaba. Adın ne, Forrest?", "Hoşça kal. Benim adım ne?"] },
+      { "sprecher": "Frau", "tr": "Memnun oldum.", "de": "Freut mich." },
+      { "sprecher": "Forrest", "tr": "Çikolata ister misiniz?", "de": "Möchten Sie eine Praline?", "ich": true, "falsch": ["Adınız çikolata mı?", "Çikolata, iyi geceler!"] },
+      { "sprecher": "Frau", "tr": "Hayır, teşekkürler.", "de": "Nein, danke." },
+      { "sprecher": "Forrest", "tr": "Annem hep derdi ki: Hayat bir kutu çikolata gibidir.", "de": "Meine Mama hat immer gesagt: Das Leben ist wie eine Schachtel Pralinen.", "ich": true, "falsch": ["Annem hep derdi ki: Hayat bir çay gibidir.", "Annem hep derdi ki: Günaydın, çikolata!"] }
+    ],
+    "umgangssprache": [
+      { "tr": "Annem hep derdi ki …", "de": "Meine Mama hat immer gesagt …", "erklaerung": "„ki“ leitet hier das Zitat ein – wie ein Doppelpunkt." },
+      { "tr": "… ister misiniz?", "de": "Möchten Sie …?", "erklaerung": "Höflich etwas anbieten. Zu Freunden: … ister misin?" }
+    ]
+  },
+  {
+    "id": "u01-f04",
+    "titel": "Bitte, noch etwas mehr",
+    "film": "Oliver!",
+    "jahr": 1968,
+    "inspiration": "Im Waisenhaus bekommen die Kinder nur eine Kelle dünne Suppe. Der kleine Oliver traut sich als Einziger, um mehr zu bitten – ein Skandal! Du bist Oliver.",
+    "zitat": { "original": "Please, sir, I want some more.", "tr": "Lütfen efendim, biraz daha istiyorum.", "de": "Bitte, Sir, ich möchte noch etwas mehr." },
+    "zeilen": [
+      { "sprecher": "Koch", "tr": "Al bakalım, çorban!", "de": "Da, deine Suppe!" },
+      { "sprecher": "Oliver", "tr": "Teşekkür ederim.", "de": "Danke.", "ich": true, "falsch": ["Rica ederim.", "Bir şey değil."] },
+      { "sprecher": "Oliver", "tr": "Lütfen efendim, biraz daha istiyorum.", "de": "Bitte, Sir, ich möchte noch etwas mehr.", "ich": true, "falsch": ["Rica ederim efendim, biraz daha.", "Özür dilerim efendim, hoşça kal."] },
+      { "sprecher": "Koch", "tr": "Neee? Biraz daha mı?!", "de": "Waaas? Noch mehr?!" },
+      { "sprecher": "Oliver", "tr": "Evet … lütfen.", "de": "Ja … bitte.", "ich": true, "falsch": ["Hayır, teşekkürler.", "Tamam, güle güle."] }
+    ],
+    "umgangssprache": [
+      { "tr": "efendim", "de": "mein Herr / meine Dame", "erklaerung": "Sehr höflich. Am Telefon heißt „Efendim?“ einfach „Ja, bitte?“ – und wenn du etwas nicht verstanden hast: „Efendim?“ = „Wie bitte?“" },
+      { "tr": "Al bakalım!", "de": "Da, nimm!", "erklaerung": "Locker beim Überreichen." },
+      { "tr": "biraz daha", "de": "noch ein bisschen", "erklaerung": "biraz = ein bisschen, daha = noch / mehr." }
+    ]
+  },
+  {
+    "id": "u01-f05",
+    "titel": "Der Beginn einer Freundschaft",
+    "film": "Casablanca",
+    "jahr": 1942,
+    "inspiration": "Am Ende des Films gehen Rick und der französische Polizeichef Louis gemeinsam in den Nebel des Flughafens – und beschließen, ab jetzt zusammenzuhalten. Du bist Rick.",
+    "zitat": { "original": "Louis, I think this is the beginning of a beautiful friendship.", "tr": "Louis, sanırım bu güzel bir arkadaşlığın başlangıcı.", "de": "Louis, ich glaube, das ist der Beginn einer wunderbaren Freundschaft." },
+    "zeilen": [
+      { "sprecher": "Louis", "tr": "Rick, sen ve ben … biz arkadaş mıyız?", "de": "Rick, du und ich … sind wir Freunde?" },
+      { "sprecher": "Rick", "tr": "Evet, Louis. Biz arkadaşız.", "de": "Ja, Louis. Wir sind Freunde.", "ich": true, "falsch": ["Hayır, onlar arkadaş.", "Evet, Louis. Sen öğretmen."] },
+      { "sprecher": "Louis", "tr": "Ama sen Amerikalısın, ben Fransızım …", "de": "Aber du bist Amerikaner, ich bin Franzose …" },
+      { "sprecher": "Rick", "tr": "Louis, sanırım bu güzel bir arkadaşlığın başlangıcı.", "de": "Louis, ich glaube, das ist der Beginn einer wunderbaren Freundschaft.", "ich": true, "falsch": ["Louis, sanırım bu güzel bir çay.", "Louis, iyi geceler ve hoşça kal."] }
+    ],
+    "umgangssprache": [
+      { "tr": "sanırım", "de": "ich glaube / vermutlich", "erklaerung": "Sehr häufig, um etwas weicher zu sagen." },
+      { "tr": "dost", "de": "enger Freund / enge Freundin", "erklaerung": "Stärker als arkadaş – ein Freund fürs Leben." },
+      { "tr": "kanka", "de": "Kumpel / Bro", "erklaerung": "Jugendsprache unter guten Freunden (von kan kardeş = Blutsbruder)." }
+    ]
+  },
+  {
+    "id": "u01-f06",
+    "titel": "Hoppla – Orangensaft!",
+    "film": "Notting Hill",
+    "jahr": 1999,
+    "inspiration": "Buchhändler William rempelt auf der Straße einen Filmstar an und schüttet ihr seinen Orangensaft übers T-Shirt. Er wohnt gleich um die Ecke und bietet ihr an, sich bei ihm frisch zu machen. Du bist William.",
+    "zeilen": [
+      { "sprecher": "William", "tr": "Eyvah! Özür dilerim! Çok özür dilerim!", "de": "Oh nein! Entschuldigung! Es tut mir so leid!", "ich": true, "falsch": ["Eyvah! Afiyet olsun!", "Eyvah! Hoş geldiniz!"] },
+      { "sprecher": "Anna", "tr": "Tamam, tamam …", "de": "Schon gut, schon gut …" },
+      { "sprecher": "William", "tr": "Evim burada. Çay? Kahve? Su?", "de": "Ich wohne gleich hier. Tee? Kaffee? Wasser?", "ich": true, "falsch": ["Evim burada. Güle güle!", "Okulum burada. İyi geceler!"] },
+      { "sprecher": "Anna", "tr": "Bir su, lütfen.", "de": "Ein Wasser, bitte." },
+      { "sprecher": "William", "tr": "Tabii! Buyurun.", "de": "Natürlich! Bitte schön.", "ich": true, "falsch": ["Rica ederim! Hoşça kal.", "Hayır! Pardon."] },
+      { "sprecher": "Anna", "tr": "Teşekkürler.", "de": "Danke." }
+    ],
+    "umgangssprache": [
+      { "tr": "Eyvah!", "de": "Oh nein! / Mist!", "erklaerung": "Der Ausruf, wenn ein Missgeschick passiert." },
+      { "tr": "Tamam, tamam.", "de": "Schon gut, schon gut.", "erklaerung": "Doppelt gesagt wirkt es beruhigend." },
+      { "tr": "Çok özür dilerim.", "de": "Es tut mir sehr leid.", "erklaerung": "Mit çok wird die Entschuldigung stärker." }
+    ]
+  },
+  {
+    "id": "u01-f07",
+    "titel": "Gestrandet am Flughafen",
+    "film": "Terminal",
+    "jahr": 2004,
+    "inspiration": "Viktor Navorski landet in New York – doch sein Pass ist plötzlich ungültig. Er spricht kaum die Landessprache und muss monatelang im Flughafen leben. Hier ein erstes Gespräch an der Passkontrolle, nur eben auf Türkisch. Du bist Viktor.",
+    "zeilen": [
+      { "sprecher": "Beamtin", "tr": "Pasaport, lütfen. Nerelisiniz?", "de": "Den Pass, bitte. Woher kommen Sie?" },
+      { "sprecher": "Viktor", "tr": "Krakozhyalıyım.", "de": "Ich komme aus Krakozhia.", "ich": true, "falsch": ["Krakozhya kim?", "Krakozhya, güle güle."] },
+      { "sprecher": "Beamtin", "tr": "Türkçe biliyor musunuz?", "de": "Können Sie Türkisch?" },
+      { "sprecher": "Viktor", "tr": "Biraz … çok az.", "de": "Ein bisschen … sehr wenig.", "ich": true, "falsch": ["Evet, Almanca.", "Hayır, teşekkürler, güle güle."] },
+      { "sprecher": "Beamtin", "tr": "Anlıyorum. Hoş geldiniz … galiba.", "de": "Verstehe. Willkommen … wohl." },
+      { "sprecher": "Viktor", "tr": "Hoş bulduk! Teşekkür ederim!", "de": "Danke! Vielen Dank!", "ich": true, "falsch": ["Hoş geldin! Teşekkür ederim!", "Güle güle! Hoş geldiniz!"] }
+    ],
+    "umgangssprache": [
+      { "tr": "çok az", "de": "sehr wenig", "erklaerung": "Achtung: nicht „çok biraz“ – „sehr ein bisschen“ geht auf Türkisch genauso wenig wie auf Deutsch." },
+      { "tr": "galiba", "de": "wohl / anscheinend", "erklaerung": "Drückt aus, dass man sich nicht ganz sicher ist." },
+      { "tr": "Anlamıyorum.", "de": "Ich verstehe nicht.", "erklaerung": "Gold wert für Anfänger! Das Gegenteil: Anlıyorum. = Ich verstehe." }
+    ],
+    "pruefen": "Schreibweise des Fantasielandes „Krakozhia“ auf Türkisch (Krakozhyalı) – passt das so?"
+  },
+  {
+    "id": "u01-f08",
+    "titel": "Willkommen in der echten Welt",
+    "film": "Matrix",
+    "jahr": 1999,
+    "inspiration": "Neo wacht zum ersten Mal in der echten Welt auf. Morpheus begrüßt ihn an Bord seines Schiffes – mit einem Satz, den jeder Filmfan kennt. Du bist Neo.",
+    "zitat": { "original": "Welcome to the real world.", "tr": "Gerçek dünyaya hoş geldin.", "de": "Willkommen in der wirklichen Welt." },
+    "zeilen": [
+      { "sprecher": "Morpheus", "tr": "Gerçek dünyaya hoş geldin, Neo.", "de": "Willkommen in der wirklichen Welt, Neo." },
+      { "sprecher": "Neo", "tr": "Hoş bulduk …?", "de": "Danke …?", "ich": true, "falsch": ["Hoş geldin …?", "Afiyet olsun …?"] },
+      { "sprecher": "Morpheus", "tr": "Buyur, yemeğin. Afiyet olsun.", "de": "Bitte, dein Essen. Guten Appetit." },
+      { "sprecher": "Neo", "tr": "Sağ ol.", "de": "Danke.", "ich": true, "falsch": ["Güle güle.", "Hoş bulduk."] },
+      { "sprecher": "Morpheus", "tr": "Yarın görüşürüz. Kendine iyi bak, Neo.", "de": "Bis morgen. Pass auf dich auf, Neo." },
+      { "sprecher": "Neo", "tr": "Tabii. Görüşürüz!", "de": "Klar. Bis dann!", "ich": true, "falsch": ["Hoş geldin. Görüşürüz!", "Afiyet olsun, Morpheus!"] }
+    ],
+    "umgangssprache": [
+      { "tr": "Hoş bulduk!", "de": "(Antwort auf „Willkommen!“)", "erklaerung": "In der Türkei antwortet man auf „Hoş geldin!“ immer so – sogar in der Matrix. 😉" },
+      { "tr": "Güç seninle olsun!", "de": "Möge die Macht mit dir sein!", "erklaerung": "Aus Star Wars – gleiches Muster wie afiyet olsun: „… olsun“ = „möge … sein“." },
+      { "tr": "Kolay gelsin!", "de": "Frohes Schaffen!", "erklaerung": "Sagt man zu jemandem, der gerade arbeitet. Sehr typisch türkisch!" }
+    ]
+  }
+]
